@@ -1,0 +1,383 @@
+{
+  "ES2002a.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2002a.Mix-Headset.wav",
+    "sha256": "9c76866990fcc8b84006dc32d273ad99df439090b748ebe72103bb78c3216ee7"
+  },
+  "ES2002b.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002b/audio/ES2002b.Mix-Headset.wav",
+    "sha256": "977fbf6cd473cfb1984b41755762eea4d7ffdad3fb15adcfdebcb8842163ec66"
+  },
+  "ES2002c.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2002c.Mix-Headset.wav",
+    "sha256": "8aa5dca8a0d31aaa596ecec8e0d7d8df1646fd4328d2740b287650d8012412df"
+  },
+  "ES2002d.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2002d/audio/ES2002d.Mix-Headset.wav",
+    "sha256": "b8e0c2d0df9fccfcfab8e5d148f399a679bd2d90299c2262194b9db941749374"
+  },
+  "ES2003a.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003a/audio/ES2003a.Mix-Headset.wav",
+    "sha256": "41cf861afafc20e70061c6cc82b2cb1c620d630be6d13361da928f04fc00beea"
+  },
+  "ES2003b.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003b/audio/ES2003b.Mix-Headset.wav",
+    "sha256": "71ba1c132d1957bd9b20f4c0ccae8b05ebf2399302b451897624a6de9611032f"
+  },
+  "ES2003c.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003c/audio/ES2003c.Mix-Headset.wav",
+    "sha256": "828faf52f14ae584c299c35009fa519b4780bfcc2c966288eebb6af091ef0fd7"
+  },
+  "ES2003d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003d/audio/ES2003d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2003d/audio/ES2003d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2003d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2003d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "c0657bd0ac840244d3e94f52323e4f01702d3e76ed752eeb239fd45481eb7108"
+  },
+  "ES2004a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/ES2004a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004a/audio/ES2004a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "3e2560b19bee6952c7c7ce041b0f1ea8a7ea9468044c4eea79d2a2c67e24ab0f"
+  },
+  "ES2004b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/ES2004b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004b/audio/ES2004b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "ad0cf07c42b1694ccf7bea8f1a37348d9cfab194787abc7d050b29ba56e365c8"
+  },
+  "ES2004c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/ES2004c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004c/audio/ES2004c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "47dc9bd2e3b1d174842091ae9e1fe765218f0c87658b17d6469c404e03ec2ac5"
+  },
+  "ES2004d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/ES2004d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2004d/audio/ES2004d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2004d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "3cfce3297ebb7faeb53c02727eea5e9f2c76e9ed4b62db3b03d73e66836e91f3"
+  },
+  "ES2005a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005a/audio/ES2005a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005a/audio/ES2005a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "ac33e7b18ae72931e65dc279af4b129370ad62ca6ed64299b9e35f356e3f8ed8"
+  },
+  "ES2005b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005b/audio/ES2005b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005b/audio/ES2005b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "c96d83f955852773353861c880f0898d95d916d22e1caf4dd9df2ac572f1a281"
+  },
+  "ES2005c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005c/audio/ES2005c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005c/audio/ES2005c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "f70fc24dcd7fa67a5a5aabedc546af5bfc0d2df34632eb3266abf26c98cdae26"
+  },
+  "ES2005d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005d/audio/ES2005d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2005d/audio/ES2005d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2005d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "6a3d4dae9540e7f4847c33124dbfc51ad3916bb5dfae9ee3cde9c280e717a4da"
+  },
+  "ES2006a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006a/audio/ES2006a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006a/audio/ES2006a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "1b1a0b273f2f589abc8788b6f9a2ba5ae343c2aa71fc425f48c8b79ce1406eef"
+  },
+  "ES2006b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006b/audio/ES2006b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006b/audio/ES2006b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "6305a877557fd4687f79a44475e7ee843a79e495846e76e854f2c26d4a5d4b07"
+  },
+  "ES2006c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006c/audio/ES2006c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006c/audio/ES2006c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "d7d9a3005908f8616938f3be6ed0fa0c4a629085aded85f4aa212a06449c6f04"
+  },
+  "ES2006d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006d/audio/ES2006d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2006d/audio/ES2006d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2006d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "94749fc7e8a6e0957d56d83c9021cd94052889ed40049a55a061b29f2e00c3d4"
+  },
+  "ES2007a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007a/audio/ES2007a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007a/audio/ES2007a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "57a4e0015ca37f9d6fa5c7ce91e78538b772a80234ed774009e8c7c3e89908a1"
+  },
+  "ES2007b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007b/audio/ES2007b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007b/audio/ES2007b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "d7d2207b7bc504d3121ef02c074af23ae8a88fdc627a47d768ab619137c807fa"
+  },
+  "ES2007c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007c/audio/ES2007c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007c/audio/ES2007c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "20978cecd99cb9f17b9cf61e3a929c9ddf617a4e42926454043350462f3eda4f"
+  },
+  "ES2007d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007d/audio/ES2007d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2007d/audio/ES2007d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2007d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "dda3c37a0d6a19775deb8347c2ad19223d5e2aa510795856abbc7c4bab1210f2"
+  },
+  "ES2008a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008a/audio/ES2008a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008a/audio/ES2008a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "65fcfc924e9bdb0388cbc3242a17bda88291ebc638f486e39a9ede78e92cb1e6"
+  },
+  "ES2008b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008b/audio/ES2008b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008b/audio/ES2008b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "8aa976aa242e895775857b028db2ca5c5f56a2a2d8a096adc81cc82a9c4b6ba4"
+  },
+  "ES2008c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008c/audio/ES2008c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008c/audio/ES2008c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "99d48ed73a4602a34a507133a65dcacf1159d89be16ae72b264a8897a5436fce"
+  },
+  "ES2008d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008d/audio/ES2008d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2008d/audio/ES2008d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2008d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "5df7d9e5286802d79ccc5d8930eed7179b14ed2d2b1788e3da547da20b115e74"
+  },
+  "ES2009a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009a/audio/ES2009a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009a/audio/ES2009a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "472adcae2cff535a251469bf5a9647ac9166de0f1bc049ce24504104cae9b1fc"
+  },
+  "ES2009b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009b/audio/ES2009b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009b/audio/ES2009b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "7bef2999aa6dc63c516f8ef4260a0e6354cb63bf0fd34df894af6f716f78c359"
+  },
+  "ES2009c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009c/audio/ES2009c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009c/audio/ES2009c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "350661f98c86a8a5973f1131e36444d93c0f44d07db5b12e174a49cb97f620a4"
+  },
+  "ES2009d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009d/audio/ES2009d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2009d/audio/ES2009d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2009d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "b5ef423361ce67c804042ec479c6aeaf2cb8c19f73a779d61fabb7501e9e9b10"
+  },
+  "ES2010a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010a/audio/ES2010a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010a/audio/ES2010a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "bd188f52a76a0eb2cf1036b3179fff8ed1d075e6f90bc4b0e035e069816ed180"
+  },
+  "ES2010b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010b/audio/ES2010b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010b/audio/ES2010b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "d26a677fe959bfa3d4a56462a930878c975446abf5c217fb2ec0bbc8d260fdf6"
+  },
+  "ES2010c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010c/audio/ES2010c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2010c/audio/ES2010c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "2cbb3b8876e61687c1b804e4ce5055bf5acc07720ab2eeccda4a5f95c4c4dfb3"
+  },
+  "ES2010d.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2010d.Mix-Headset.wav",
+    "sha256": "0435f583b7ffa7055e7c5a884ed6eafcbfcb3b4f4fe6f04a16e34f7e04c2455e"
+  },
+  "ES2011a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011a/audio/ES2011a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011a/audio/ES2011a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "130bc4218891a5b4cdbedcd716c94cd062f6ea13b2c19b77fe9d82e4023e1c78"
+  },
+  "ES2011b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011b/audio/ES2011b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011b/audio/ES2011b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "63459ac9811903fe49f79982e9155b457425fa62c5f1f47d4047f512cd348c83"
+  },
+  "ES2011c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011c/audio/ES2011c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011c/audio/ES2011c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "8c2d75e76817ab770ccab71e48e1d41e62729992e6f928bf2a6a8a4bd381e111"
+  },
+  "ES2011d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011d/audio/ES2011d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2011d/audio/ES2011d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2011d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "8f4f6d823d691037c04a9f7f0bb6ffa3db512d85aa69245144a55d55cfe4f102"
+  },
+  "ES2012a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012a/audio/ES2012a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012a/audio/ES2012a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "73c9779d2d78c9cea65e8f3b4eca8ab523a97ba2e5392e002828b520cd875e88"
+  },
+  "ES2012b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012b/audio/ES2012b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012b/audio/ES2012b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "9039ab2b729bd2429ae2d464a7fed50efeaf4022255f945828c66b0f8426f667"
+  },
+  "ES2012c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012c/audio/ES2012c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012c/audio/ES2012c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2012c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "3be7c659956c09ed1a32730f1a3b9924a2d379dc7058a5966c0d74d933fde506"
+  },
+  "ES2012d.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2012d/audio/ES2012d.Mix-Headset.wav",
+    "sha256": "39fcde566e2d1bc7ec40a31dec19251cc253aac54be94713e68eea3008af4f8d"
+  },
+  "ES2013a.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013a/audio/ES2013a.Mix-Headset.wav",
+    "sha256": "96fd96fce2c735b75e370f626c06ea149d2a57b249528e1c6cfda17d32d0c0ff"
+  },
+  "ES2013b.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013b/audio/ES2013b.Mix-Headset.wav",
+    "sha256": "09931b8ded46208fe9906b71e09b41fdeabbd7965bb17f48f67f39b3c2bc0c2b"
+  },
+  "ES2013c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013c/audio/ES2013c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013c/audio/ES2013c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2013c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2013c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "f31e8d004236d4d36eb5d5ac826db1c2d93417d510a9746d5f548d660c5b4179"
+  },
+  "ES2013d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013d/audio/ES2013d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2013d/audio/ES2013d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2013d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2013d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "f6c59242b0808b6a6cf8e12ff8d79e38b4fb0f13426fe09329b47dad8d93e9e5"
+  },
+  "ES2014a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014a/audio/ES2014a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014a/audio/ES2014a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "9d29e308566b8c7be4c328f4a2998e371e5f506384f111042ec91b465f7f792c"
+  },
+  "ES2014b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014b/audio/ES2014b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014b/audio/ES2014b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "472969899eb229d56e4c68576dd641afecae1a2300591d3be1c8561f6a41d79d"
+  },
+  "ES2014c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014c/audio/ES2014c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014c/audio/ES2014c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "36a475ae5febcbbfa28bdf847afe2c1c49bf22e910145fde5709ea16fd9b0720"
+  },
+  "ES2014d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014d/audio/ES2014d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2014d/audio/ES2014d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2014d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "5293a8197d393e61b06d4c5ea1bf3b340a8a77178ba6facacd6be32bd6978005"
+  },
+  "ES2015a.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015a/audio/ES2015a.Mix-Headset.wav",
+    "sha256": "918aeaf28fe9025378f33e089f44f29906842c0b247b1b775e709673801212dd"
+  },
+  "ES2015b.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015b/audio/ES2015b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015b/audio/ES2015b.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015b.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015b.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "261e76702792b499779743e4b83a6caadb181d5dbcd3202d99fc058be6d70f00"
+  },
+  "ES2015c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015c/audio/ES2015c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015c/audio/ES2015c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "50999075fa47769474ecb2b39629db674f0b2a33ca5368df6af07ea106253dcb"
+  },
+  "ES2015d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015d/audio/ES2015d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2015d/audio/ES2015d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2015d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "0e7a2c371f73c461bfca6244f491760fa76047f7b64dc74cbecfff67af921222"
+  },
+  "ES2016a.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016a/audio/ES2016a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016a/audio/ES2016a.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016a.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016a.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "152c6970818df773e0c44de1da077288f0d966f9a22530819ed1b4400353d128"
+  },
+  "ES2016b.Mix-Headset.wav": {
+    "source": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016b.Mix-Headset.wav",
+    "sha256": "bb2e6f082fa82e5cb0edb39d5fdd99911589c5f40add575f7ffabc3b7178effd"
+  },
+  "ES2016c.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016c/audio/ES2016c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016c/audio/ES2016c.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016c.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016c.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "8885f3d72b9f15b20002ef15491545af7c7339e650f9b245cfb8d7fc5f8c20a0"
+  },
+  "ES2016d.Mix-Headset.wav": {
+    "source": "ggfox00000/dia-AMICorpus-all",
+    "revision": "a249db53de253a3a0a864c93a51d613159dfec7c",
+    "official_error": "https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016d/audio/ES2016d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/ES2016d/audio/ES2016d.Mix-Headset.wav; https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016d.Mix-Headset.wav: 503 Server Error: Service Unavailable for url: https://groups.inf.ed.ac.uk/ami/AMICorpusMirror/amicorpus/HeadsetAudio/ES2016d.Mix-Headset.wav",
+    "official_byte_match_verified": false,
+    "sha256": "ffadb2cd9ad3d090463f3da0071931276bdfdbd6a1d8a26b230df5e0da98a244"
+  }
+}

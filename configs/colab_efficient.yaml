@@ -1,0 +1,19 @@
+profile: kaggle_full
+base_model: openai/whisper-small.en
+seed: 42
+epochs: 1
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+lora_targets: decoder q_proj and v_proj
+batch: auto_1_or_2
+effective_batch: 16
+learning_rate: 0.00002
+weight_decay: 0.01
+warmup_ratio: 0.05
+precision: fp16
+checkpoint_interval_optimizer_steps: 25
+selection: full_validation_meeting_wer_midpoint_and_final
+validation_baseline: true
+asr_max_chunk_seconds: 15
+return_timestamps: false

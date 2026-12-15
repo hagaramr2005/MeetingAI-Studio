@@ -1,0 +1,6 @@
+profile: smoke_test
+train_clips: 2
+validation_clips: 2
+batch: 1
+optimizer_steps: 2
+resume_after_step: 1
