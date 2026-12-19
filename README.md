@@ -28,7 +28,7 @@ The repository includes the full inference source, a trained LoRA adapter, a rep
 
 | **28.30% WER** | **17.59% Relative WER Reduction** | **83.01% Speaker Agreement** |
 | :---: | :---: | :---: |
-| Fine-tuned on 8 held-out meetings | Compared with Whisper-small.en baseline | Label-matched diarization |
+| Fine-tuned model evaluated on 8 held-out meetings | Compared with Whisper-small.en baseline | Label-matched diarization |
 
 </div>
 
@@ -159,7 +159,7 @@ flowchart TD
 | Training | 44 | 12,092 | 13.17 |
 | Validation | 8 | 1,988 | 2.48 |
 | Held-out test | 8 | 3,691 | 4.15 |
-| **Total** | **60** | **17,771** | **19.80** |
+| **Total** | **60** | **17,771** | **19.79** |
 
 [Split IDs](dataset_splits/manifests/split_ids.json) · [Dataset statistics](dataset_splits/manifests/dataset_statistics.json) · [Acquisition provenance](dataset_splits/acquisition_sources.json)
 
