@@ -12,7 +12,7 @@ Alexandria National University · Speech Recognition Final Project
 ![Streamlit](https://img.shields.io/badge/Streamlit-Interactive%20Studio-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![AMI](https://img.shields.io/badge/AMI-60%20Meetings-45627B?style=flat-square)
 
-[Quick Start](#quick-start) · [Architecture](#system-architecture) · [Results](#experimental-results) · [Examples](#audio-examples) · [Team](#team-members)
+[Demo Video](#demo-video) · [Quick Start](#quick-start) · [Architecture](#system-architecture) · [Results](#experimental-results) · [Examples](#audio-examples) · [Team](#team-members)
 
 </div>
 
@@ -32,7 +32,13 @@ The repository includes the full inference source, a trained LoRA adapter, a rep
 
 </div>
 
-### Features
+## Demo Video
+
+[**Download the full MeetingAI Studio demonstration (MP4)**](https://github.com/hagaramr2005/MeetingAI-Studio/releases/download/v1.0.0/MeetingAI_Studio_Demo.mp4)
+
+The original screen recording is available in the [final submission release](https://github.com/hagaramr2005/MeetingAI-Studio/releases/tag/v1.0.0). The self-contained [Kaggle notebook](training/meeting-ai.ipynb) contains the reproducible training workflow.
+
+## Features
 
 - Transcribe WAV and MP3 with baseline and fine-tuned English Whisper models.
 - Detect spoken language per chunk with multilingual Whisper, or translate speech into English.
