@@ -1,0 +1,608 @@
+{
+  "expected": 60,
+  "valid": 60,
+  "actual_files": [
+    "ES2002a.Mix-Headset.wav",
+    "ES2002b.Mix-Headset.wav",
+    "ES2002c.Mix-Headset.wav",
+    "ES2002d.Mix-Headset.wav",
+    "ES2003a.Mix-Headset.wav",
+    "ES2003b.Mix-Headset.wav",
+    "ES2003c.Mix-Headset.wav",
+    "ES2003d.Mix-Headset.wav",
+    "ES2004a.Mix-Headset.wav",
+    "ES2004b.Mix-Headset.wav",
+    "ES2004c.Mix-Headset.wav",
+    "ES2004d.Mix-Headset.wav",
+    "ES2005a.Mix-Headset.wav",
+    "ES2005b.Mix-Headset.wav",
+    "ES2005c.Mix-Headset.wav",
+    "ES2005d.Mix-Headset.wav",
+    "ES2006a.Mix-Headset.wav",
+    "ES2006b.Mix-Headset.wav",
+    "ES2006c.Mix-Headset.wav",
+    "ES2006d.Mix-Headset.wav",
+    "ES2007a.Mix-Headset.wav",
+    "ES2007b.Mix-Headset.wav",
+    "ES2007c.Mix-Headset.wav",
+    "ES2007d.Mix-Headset.wav",
+    "ES2008a.Mix-Headset.wav",
+    "ES2008b.Mix-Headset.wav",
+    "ES2008c.Mix-Headset.wav",
+    "ES2008d.Mix-Headset.wav",
+    "ES2009a.Mix-Headset.wav",
+    "ES2009b.Mix-Headset.wav",
+    "ES2009c.Mix-Headset.wav",
+    "ES2009d.Mix-Headset.wav",
+    "ES2010a.Mix-Headset.wav",
+    "ES2010b.Mix-Headset.wav",
+    "ES2010c.Mix-Headset.wav",
+    "ES2010d.Mix-Headset.wav",
+    "ES2011a.Mix-Headset.wav",
+    "ES2011b.Mix-Headset.wav",
+    "ES2011c.Mix-Headset.wav",
+    "ES2011d.Mix-Headset.wav",
+    "ES2012a.Mix-Headset.wav",
+    "ES2012b.Mix-Headset.wav",
+    "ES2012c.Mix-Headset.wav",
+    "ES2012d.Mix-Headset.wav",
+    "ES2013a.Mix-Headset.wav",
+    "ES2013b.Mix-Headset.wav",
+    "ES2013c.Mix-Headset.wav",
+    "ES2013d.Mix-Headset.wav",
+    "ES2014a.Mix-Headset.wav",
+    "ES2014b.Mix-Headset.wav",
+    "ES2014c.Mix-Headset.wav",
+    "ES2014d.Mix-Headset.wav",
+    "ES2015a.Mix-Headset.wav",
+    "ES2015b.Mix-Headset.wav",
+    "ES2015c.Mix-Headset.wav",
+    "ES2015d.Mix-Headset.wav",
+    "ES2016a.Mix-Headset.wav",
+    "ES2016b.Mix-Headset.wav",
+    "ES2016c.Mix-Headset.wav",
+    "ES2016d.Mix-Headset.wav"
+  ],
+  "recordings": [
+    {
+      "meeting_id": "ES2002a",
+      "filename": "ES2002a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1272.64,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 40724524
+    },
+    {
+      "meeting_id": "ES2002b",
+      "filename": "ES2002b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2279.7546875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 72952194
+    },
+    {
+      "meeting_id": "ES2002c",
+      "filename": "ES2002c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2423.68,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 77557804
+    },
+    {
+      "meeting_id": "ES2002d",
+      "filename": "ES2002d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2624.170625,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 83973504
+    },
+    {
+      "meeting_id": "ES2003a",
+      "filename": "ES2003a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1139.765375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 36472536
+    },
+    {
+      "meeting_id": "ES2003b",
+      "filename": "ES2003b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2109.813375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 67514072
+    },
+    {
+      "meeting_id": "ES2003c",
+      "filename": "ES2003c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2256.928,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 72221740
+    },
+    {
+      "meeting_id": "ES2003d",
+      "filename": "ES2003d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2351.029375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 75232984
+    },
+    {
+      "meeting_id": "ES2004a",
+      "filename": "ES2004a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1049.3546875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 33579394
+    },
+    {
+      "meeting_id": "ES2004b",
+      "filename": "ES2004b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2345.493375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 75055832
+    },
+    {
+      "meeting_id": "ES2004c",
+      "filename": "ES2004c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2334.368,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 74699820
+    },
+    {
+      "meeting_id": "ES2004d",
+      "filename": "ES2004d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2222.2906875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 71113346
+    },
+    {
+      "meeting_id": "ES2005a",
+      "filename": "ES2005a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 477.877375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 15292120
+    },
+    {
+      "meeting_id": "ES2005b",
+      "filename": "ES2005b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2313.2586875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 74024322
+    },
+    {
+      "meeting_id": "ES2005c",
+      "filename": "ES2005c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2295.904,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 73468972
+    },
+    {
+      "meeting_id": "ES2005d",
+      "filename": "ES2005d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1731.1786875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 55397762
+    },
+    {
+      "meeting_id": "ES2006a",
+      "filename": "ES2006a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1284.341375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 41098968
+    },
+    {
+      "meeting_id": "ES2006b",
+      "filename": "ES2006b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2183.125375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 69860056
+    },
+    {
+      "meeting_id": "ES2006c",
+      "filename": "ES2006c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2181.685375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 69813976
+    },
+    {
+      "meeting_id": "ES2006d",
+      "filename": "ES2006d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1967.445375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 62958296
+    },
+    {
+      "meeting_id": "ES2007a",
+      "filename": "ES2007a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1206.304,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 38601772
+    },
+    {
+      "meeting_id": "ES2007b",
+      "filename": "ES2007b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1685.344,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 53931052
+    },
+    {
+      "meeting_id": "ES2007c",
+      "filename": "ES2007c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2377.408,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 76077100
+    },
+    {
+      "meeting_id": "ES2007d",
+      "filename": "ES2007d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1249.5146875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 39984514
+    },
+    {
+      "meeting_id": "ES2008a",
+      "filename": "ES2008a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1043.36,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 33387564
+    },
+    {
+      "meeting_id": "ES2008b",
+      "filename": "ES2008b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2231.6586875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 71413122
+    },
+    {
+      "meeting_id": "ES2008c",
+      "filename": "ES2008c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2102.6213125,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 67283926
+    },
+    {
+      "meeting_id": "ES2008d",
+      "filename": "ES2008d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2625.824,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 84026412
+    },
+    {
+      "meeting_id": "ES2009a",
+      "filename": "ES2009a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1402.208,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 44870700
+    },
+    {
+      "meeting_id": "ES2009b",
+      "filename": "ES2009b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1435.328,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 45930540
+    },
+    {
+      "meeting_id": "ES2009c",
+      "filename": "ES2009c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1956.928,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 62621740
+    },
+    {
+      "meeting_id": "ES2009d",
+      "filename": "ES2009d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2114.944,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 67678252
+    },
+    {
+      "meeting_id": "ES2010a",
+      "filename": "ES2010a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 644.288,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 20617260
+    },
+    {
+      "meeting_id": "ES2010b",
+      "filename": "ES2010b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1751.9786875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 56063362
+    },
+    {
+      "meeting_id": "ES2010c",
+      "filename": "ES2010c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1837.76,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 58808364
+    },
+    {
+      "meeting_id": "ES2010d",
+      "filename": "ES2010d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 969.221375,
+      "sample_rate": 16000,
+      "channels": 2,
+      "bytes": 62030212
+    },
+    {
+      "meeting_id": "ES2011a",
+      "filename": "ES2011a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1113.845375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 35643096
+    },
+    {
+      "meeting_id": "ES2011b",
+      "filename": "ES2011b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1581.269375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 50600664
+    },
+    {
+      "meeting_id": "ES2011c",
+      "filename": "ES2011c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1616.064,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 51714092
+    },
+    {
+      "meeting_id": "ES2011d",
+      "filename": "ES2011d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1982.325375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 63434456
+    },
+    {
+      "meeting_id": "ES2012a",
+      "filename": "ES2012a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1104.533375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 35345112
+    },
+    {
+      "meeting_id": "ES2012b",
+      "filename": "ES2012b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2239.6666875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 71669378
+    },
+    {
+      "meeting_id": "ES2012c",
+      "filename": "ES2012c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2208.693375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 70678232
+    },
+    {
+      "meeting_id": "ES2012d",
+      "filename": "ES2012d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 949.653375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 30388952
+    },
+    {
+      "meeting_id": "ES2013a",
+      "filename": "ES2013a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 825.173375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 26405592
+    },
+    {
+      "meeting_id": "ES2013b",
+      "filename": "ES2013b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2128.629375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 68116184
+    },
+    {
+      "meeting_id": "ES2013c",
+      "filename": "ES2013c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2358.1226875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 75459970
+    },
+    {
+      "meeting_id": "ES2013d",
+      "filename": "ES2013d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1898.56,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 60753964
+    },
+    {
+      "meeting_id": "ES2014a",
+      "filename": "ES2014a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1149.013375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 36768472
+    },
+    {
+      "meeting_id": "ES2014b",
+      "filename": "ES2014b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2319.893375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 74236632
+    },
+    {
+      "meeting_id": "ES2014c",
+      "filename": "ES2014c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2273.525375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 72752856
+    },
+    {
+      "meeting_id": "ES2014d",
+      "filename": "ES2014d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2911.36,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 93163564
+    },
+    {
+      "meeting_id": "ES2015a",
+      "filename": "ES2015a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1146.56,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 36689964
+    },
+    {
+      "meeting_id": "ES2015b",
+      "filename": "ES2015b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2294.8586875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 73435522
+    },
+    {
+      "meeting_id": "ES2015c",
+      "filename": "ES2015c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2135.893375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 68348632
+    },
+    {
+      "meeting_id": "ES2015d",
+      "filename": "ES2015d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1931.5626875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 61810050
+    },
+    {
+      "meeting_id": "ES2016a",
+      "filename": "ES2016a.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1384.189375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 44294104
+    },
+    {
+      "meeting_id": "ES2016b",
+      "filename": "ES2016b.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2412.224,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 77191212
+    },
+    {
+      "meeting_id": "ES2016c",
+      "filename": "ES2016c.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 2308.3946875,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 73868674
+    },
+    {
+      "meeting_id": "ES2016d",
+      "filename": "ES2016d.Mix-Headset.wav",
+      "status": "valid",
+      "duration": 1523.253375,
+      "sample_rate": 16000,
+      "channels": 1,
+      "bytes": 48744152
+    }
+  ]
+}

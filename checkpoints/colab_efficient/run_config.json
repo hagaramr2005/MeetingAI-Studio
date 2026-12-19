@@ -1,0 +1,19 @@
+{
+  "protocol": "retrain-v3",
+  "learning_rate": 2e-05,
+  "base": "openai/whisper-small.en",
+  "profile": "colab_efficient",
+  "batch": 2,
+  "accum": 8,
+  "steps": 756,
+  "train_sha": "9ac23ffd1dff27fa10d6c87d2f223f4072b7fc7833b3e70915f6f28e4753a1a6",
+  "validation_sha": "1a5d0a7f9872b5f9ec92ef0aa62bab589da45fbd67e34985da98e6b4e18a3238",
+  "seed": 42,
+  "precision": "fp16",
+  "rank": 8,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "4.48.3",
+    "peft": "0.14.0"
+  }
+}

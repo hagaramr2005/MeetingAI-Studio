@@ -1,0 +1,6175 @@
+{
+  "meeting_id": "ES2014c",
+  "model": "fine_tuned",
+  "duration": 2273.525375,
+  "segments": [
+    {
+      "start": 12.15,
+      "end": 12.655,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 21.52,
+      "end": 21.995,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 23.939999999999998,
+      "end": 27.075,
+      "text": "bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 27.25,
+      "end": 29.665,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 29.869999999999997,
+      "end": 30.945,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 31.07,
+      "end": 36.635,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 37.05,
+      "end": 37.905,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 38.24,
+      "end": 40.665,
+      "text": "uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 41.87,
+      "end": 43.095,
+      "text": "okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 43.71,
+      "end": 45.915,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 45.97,
+      "end": 46.375,
+      "text": "Thanks",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 46.58,
+      "end": 48.005,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 49.01,
+      "end": 50.015,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 50.199999999999996,
+      "end": 50.615,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 51.39,
+      "end": 56.305,
+      "text": "Um, you know if you're not sure if you signed off a page",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 56.61,
+      "end": 57.165,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 57.559999999999995,
+      "end": 59.595,
+      "text": "Sure I'll just kinda press",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 59.769999999999996,
+      "end": 60.125,
+      "text": "the ball",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 60.21,
+      "end": 61.435,
+      "text": "see what happens",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 61.87,
+      "end": 62.315,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 63.17,
+      "end": 64.135,
+      "text": "That's right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 64.75,
+      "end": 65.585,
+      "text": "hi there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 65.78,
+      "end": 66.445,
+      "text": "bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 70.62,
+      "end": 71.405,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 72.85000000000001,
+      "end": 73.205,
+      "text": ".",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 74.49000000000001,
+      "end": 77.595,
+      "text": "one two",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 78.21000000000001,
+      "end": 78.645,
+      "text": "Thank you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 78.93,
+      "end": 80.025,
+      "text": "I",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 81.69000000000001,
+      "end": 82.195,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 82.54,
+      "end": 82.945,
+      "text": "Thank you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 84.11,
+      "end": 85.235,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 89.91000000000001,
+      "end": 90.365,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 91.03,
+      "end": 91.945,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 93.58000000000001,
+      "end": 94.025,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 103.76,
+      "end": 104.955,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 109.86,
+      "end": 111.245,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 111.88000000000001,
+      "end": 112.325,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 112.53,
+      "end": 114.355,
+      "text": "Right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 117.95,
+      "end": 119.935,
+      "text": "conceptual design meeting",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 120.57000000000001,
+      "end": 120.935,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 121.19000000000001,
+      "end": 122.055,
+      "text": "Right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 123.74000000000001,
+      "end": 125.565,
+      "text": "Okay so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 129.07,
+      "end": 129.905,
+      "text": "Right well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 130.23000000000002,
+      "end": 131.065,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 131.12,
+      "end": 137.645,
+      "text": "from the last meeting was trying to send you the minutes but uh didn't work out too well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 137.87,
+      "end": 138.515,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 139.25,
+      "end": 141.535,
+      "text": "maybe in sort of um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 143.3,
+      "end": 146.885,
+      "text": "quick summary of the last uh meeting I can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 148.09,
+      "end": 149.565,
+      "text": "quickly it gives you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 152.81,
+      "end": 154.485,
+      "text": "what we had",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 155.56,
+      "end": 157.085,
+      "text": "Oh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 158.32,
+      "end": 158.955,
+      "text": "Right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 159.14000000000001,
+      "end": 159.595,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 164.13,
+      "end": 165.375,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 165.72,
+      "end": 167.405,
+      "text": "I haven't closed the down there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 167.91,
+      "end": 170.635,
+      "text": "Right, so we had the fact that we're gonna have the the logo",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 170.8,
+      "end": 173.725,
+      "text": "uh the company a little in its uh color scheme",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 174.38,
+      "end": 175.955,
+      "text": "corporate done to the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 176.18,
+      "end": 177.915,
+      "text": "the device the remote device",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 178.08,
+      "end": 179.945,
+      "text": "we had uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 180.14000000000001,
+      "end": 182.535,
+      "text": "made our decisions about um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 184.58,
+      "end": 186.795,
+      "text": "I made our decisions about uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 189.89000000000001,
+      "end": 192.895,
+      "text": "advice itself that it's gonna be simple to make it uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 193.92000000000002,
+      "end": 195.565,
+      "text": "and then we'll just complete the project in time",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 196.20000000000002,
+      "end": 197.275,
+      "text": "we're gonna have uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 197.99,
+      "end": 199.215,
+      "text": "factory two pages",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 199.38,
+      "end": 201.505,
+      "text": "the front page which had the uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 201.64000000000001,
+      "end": 204.045,
+      "text": "features that the the customers most wanted",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 204.63,
+      "end": 207.485,
+      "text": "and then the uh the backup features on the second page",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 208.44,
+      "end": 209.945,
+      "text": "so that it could uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 212.72,
+      "end": 214.815,
+      "text": "Mute the technical requirements",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 214.9,
+      "end": 219.325,
+      "text": "and the customers wouldn't have to look at them too often only as and when required",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 219.78,
+      "end": 220.395,
+      "text": "so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 224.02,
+      "end": 226.645,
+      "text": "So basically what decisions uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 227.01000000000002,
+      "end": 228.785,
+      "text": "Have we uh made",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 229.22,
+      "end": 231.535,
+      "text": "uh have there been any uh changes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 231.95000000000002,
+      "end": 235.265,
+      "text": "I think we will have a presentation again so we'll go through those and then then",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 235.45000000000002,
+      "end": 236.995,
+      "text": "three presentations yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 237.3,
+      "end": 238.825,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 239.06,
+      "end": 240.405,
+      "text": "Yep fine",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 240.98000000000002,
+      "end": 242.555,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 244.65,
+      "end": 245.955,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 247.71,
+      "end": 248.725,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 249.25,
+      "end": 250.625,
+      "text": "See if I make this little more smoothly",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 250.91,
+      "end": 251.435,
+      "text": "and the last",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 252.22,
+      "end": 253.985,
+      "text": "uh uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 257.08,
+      "end": 257.965,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 259.03999999999996,
+      "end": 259.845,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 260.59999999999997,
+      "end": 261.725,
+      "text": ".",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 268.4,
+      "end": 270.135,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 272.34,
+      "end": 273.145,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 276.15,
+      "end": 277.055,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 277.59,
+      "end": 278.575,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 279.65,
+      "end": 281.245,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 284.17999999999995,
+      "end": 285.125,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 285.84,
+      "end": 286.515,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 287.60999999999996,
+      "end": 288.645,
+      "text": "Okay all right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 288.76,
+      "end": 289.145,
+      "text": "bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 289.21999999999997,
+      "end": 290.065,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 291.88,
+      "end": 292.985,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 293.28,
+      "end": 294.725,
+      "text": "basically the uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 294.96999999999997,
+      "end": 296.335,
+      "text": "for the um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 297.71999999999997,
+      "end": 300.645,
+      "text": "for the components design um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 301.41999999999996,
+      "end": 302.535,
+      "text": "Next step is",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 303.06,
+      "end": 311.655,
+      "text": "basically the the way the remotes gonna work is still the same idea as before we still have the user interface which is all the buttons we're gonna incorporate",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 311.73999999999995,
+      "end": 313.095,
+      "text": "then there is a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 313.17999999999995,
+      "end": 315.535,
+      "text": "Chip and still the sender",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 316.12,
+      "end": 319.105,
+      "text": "So um yes this this is up there including the powers",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 319.23999999999995,
+      "end": 319.925,
+      "text": "supply as well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 320.38,
+      "end": 322.895,
+      "text": "and I'll go into my findings in each of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 323.47999999999996,
+      "end": 324.145,
+      "text": "These areas",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 325.07,
+      "end": 330.165,
+      "text": "First in the power supply we have the option of just the standard battery",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 330.78,
+      "end": 331.465,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 333.17999999999995,
+      "end": 334.515,
+      "text": "There's a dynamo",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 335.34,
+      "end": 338.855,
+      "text": "If you think of kinda like the the old torches which you wind up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 339.33,
+      "end": 340.285,
+      "text": "I like no idea",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 340.34,
+      "end": 341.095,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 341.95,
+      "end": 343.065,
+      "text": "There's a kinetic",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 343.65999999999997,
+      "end": 344.255,
+      "text": "option",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 344.35999999999996,
+      "end": 347.135,
+      "text": "which is I think if you've seen those new watches which you kind of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 347.33,
+      "end": 353.245,
+      "text": "you power up by waving around um it just requires a small amount of movement which would mean the batteries wouldn't have to be replaced",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 353.41999999999996,
+      "end": 356.075,
+      "text": "Um, that's one option but I think that was gonna cost a little more",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 356.21,
+      "end": 357.995,
+      "text": "and then the solar cells",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 358.34,
+      "end": 358.985,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 359.29999999999995,
+      "end": 360.125,
+      "text": "That's a fine love",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 361.32,
+      "end": 362.565,
+      "text": "for the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 362.78999999999996,
+      "end": 363.875,
+      "text": "We have",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 364.03999999999996,
+      "end": 366.755,
+      "text": "um an integrated push button which says",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 366.84999999999997,
+      "end": 374.645,
+      "text": "Oh just to say all these uh um supplied by real reaction So I guess for the ease of for quickness needs we should take them from",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 375.02,
+      "end": 376.475,
+      "text": "at least like one of these options",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 376.97999999999996,
+      "end": 377.715,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 378.13,
+      "end": 380.305,
+      "text": "So for the buttons there's an integrated push button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 380.5,
+      "end": 384.305,
+      "text": "which i guess is just the same as the standard ones it says it's uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 384.52,
+      "end": 387.115,
+      "text": "It's in the to uh the button and mouse",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 387.97999999999996,
+      "end": 390.125,
+      "text": "for normal for like a like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 391.13,
+      "end": 392.945,
+      "text": "um there's a scroll wheel",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 393.81,
+      "end": 394.655,
+      "text": "wishes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 394.9,
+      "end": 395.715,
+      "text": "you know the new mouse",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 395.96999999999997,
+      "end": 399.365,
+      "text": "scut like the center section which you can scroll up and down which may be for the volume",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 399.45,
+      "end": 400.625,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 400.78,
+      "end": 401.235,
+      "text": "to you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 402.16999999999996,
+      "end": 403.695,
+      "text": "See you later um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 404.02,
+      "end": 410.165,
+      "text": "One issue for the buttons is depending on which material we use if we use rubber buttons then it requires a rubber case",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 410.63,
+      "end": 412.325,
+      "text": "So we'll have to go into consideration",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 412.98999999999995,
+      "end": 416.855,
+      "text": "um Moving on to the princes What would be the cost do do we know",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 416.96,
+      "end": 417.965,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 418.28999999999996,
+      "end": 420.675,
+      "text": "that's on the night i think the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 420.72999999999996,
+      "end": 421.125,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 421.26,
+      "end": 423.375,
+      "text": "There wasn't too much difference in the cost but",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 423.81,
+      "end": 426.595,
+      "text": "they relate to the actual buns but it does affect the printed circuit board",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 426.96999999999997,
+      "end": 428.635,
+      "text": "um which is next section",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 429.10999999999996,
+      "end": 437.725,
+      "text": "basically for the circuit board which is the middle let's just see up down there the chips like the like the workings of the actual um of the remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 438.39,
+      "end": 442.175,
+      "text": "The firm supplies are simple, irregular and in advance",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 442.95,
+      "end": 443.925,
+      "text": "I'm Sir Capoord",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 444.32,
+      "end": 446.065,
+      "text": "and there's different sizes according to each",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 446.4,
+      "end": 449.245,
+      "text": "So if we got the scroll wheel for one of the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 449.39,
+      "end": 451.395,
+      "text": "That would require a slightly more advance",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 451.83,
+      "end": 454.265,
+      "text": "say a couple of things if we just had a standard",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 454.78999999999996,
+      "end": 456.195,
+      "text": "um push button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 456.94,
+      "end": 460.915,
+      "text": "Um one final thing we came over for some information on the speech recognition",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 461.21999999999997,
+      "end": 464.405,
+      "text": "There's a small unit available through the company",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 464.88,
+      "end": 465.485,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 465.69,
+      "end": 467.205,
+      "text": "which obviously would be next to Kost",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 467.48999999999995,
+      "end": 469.855,
+      "text": "but it wouldn't affect the size of the remote too much",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 470.10999999999996,
+      "end": 470.705,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 471.28999999999996,
+      "end": 475.945,
+      "text": "And I guess that would require a more advanced circuit board so there is an extra price in that sense",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 476.56,
+      "end": 478.395,
+      "text": "there isn't something extra cost in that sense",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 478.96,
+      "end": 480.565,
+      "text": "I'm going to my personal preferences",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 481.04999999999995,
+      "end": 484.895,
+      "text": "um I thought possibly for power we could use kinetics",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 485.76,
+      "end": 488.165,
+      "text": "Um, which is the idea of the watch is",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 488.37,
+      "end": 492.055,
+      "text": "Um You move you move the remote around to power it up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 492.60999999999996,
+      "end": 495.915,
+      "text": "And this would avoid the batteries running out home to replace batteries",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 496.27,
+      "end": 497.045,
+      "text": "and such like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 497.75,
+      "end": 498.495,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 499.25,
+      "end": 500.385,
+      "text": "for the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 500.78999999999996,
+      "end": 503.105,
+      "text": "I thought we'd probably get away with just having the standard",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 503.64,
+      "end": 506.035,
+      "text": "and push buttons rather than the scroll wheel",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 507.15999999999997,
+      "end": 509.565,
+      "text": "um and for the circuit board",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 509.83,
+      "end": 513.455,
+      "text": "Again depends on which features we want in the actual in the remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 513.87,
+      "end": 516.525,
+      "text": "So if we wanted the scroll wheel and wanted the voice recognition",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 516.6,
+      "end": 518.765,
+      "text": "um then we'd have to get a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 518.98,
+      "end": 520.285,
+      "text": "and more costly circuit board",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 521.31,
+      "end": 522.335,
+      "text": "That's it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 524.1,
+      "end": 525.285,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 528.14,
+      "end": 529.405,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 531.1899999999999,
+      "end": 535.985,
+      "text": "So with the printed circuit board you were going for the um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 536.42,
+      "end": 548.405,
+      "text": "it it kinda depends um if we can have a speech recognition we'd have to probably get in advance when I'm guessing mmhmm but I don't know so that is something we'll have to get into um but are we going for right um that's the last decision for all of us",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 548.72,
+      "end": 549.555,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 550.4599999999999,
+      "end": 553.875,
+      "text": "So we're able to make that decision now in a sense that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 554.23,
+      "end": 559.415,
+      "text": "This is the point at which we're discussing that issue so would it not be best to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 560.38,
+      "end": 567.675,
+      "text": "rather than I mean one way is to do each of the presentations and then make decisions going back to the various presentations as they were",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 568.15,
+      "end": 572.715,
+      "text": "the other way would be to do the presentation and then make the decision at that point in time",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 572.77,
+      "end": 573.455,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 573.8199999999999,
+      "end": 575.375,
+      "text": "yeah that's probably a better one to just go",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 575.8299999999999,
+      "end": 576.325,
+      "text": "way",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 576.74,
+      "end": 581.165,
+      "text": "because at that point then you've got the details up there so if we wanted to know for instance that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 582.77,
+      "end": 593.715,
+      "text": "The scroll for you required the regular or what required advance then if we're able to see that down then we could make the decision at that point in time and then that would be the end of that issue is that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 594.23,
+      "end": 595.265,
+      "text": "Makes sense",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 595.87,
+      "end": 597.635,
+      "text": "um I have a lot of the information that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 597.8199999999999,
+      "end": 598.785,
+      "text": "It might not be very clear",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 601.9599999999999,
+      "end": 603.855,
+      "text": "Unless you want to plug it back into yours",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 604.27,
+      "end": 605.035,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 606.1,
+      "end": 607.205,
+      "text": "Okay, see ya",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 607.43,
+      "end": 608.525,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 608.59,
+      "end": 609.485,
+      "text": "There we go",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 609.72,
+      "end": 610.225,
+      "text": "Bye bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 612.3199999999999,
+      "end": 613.455,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 613.9399999999999,
+      "end": 614.445,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 616.38,
+      "end": 617.975,
+      "text": "Mmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 618.75,
+      "end": 626.445,
+      "text": "As I say it only specified that we need a more advanced circuit board for the scroll wheel didn't uh voice recognition came as a set of piece of information",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 626.98,
+      "end": 631.465,
+      "text": "Now the scroll crew required the regular so the yeah if you let down then",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 631.5799999999999,
+      "end": 638.015,
+      "text": "hmm just this bit of the bomb which I've highlighted but the score requires a mina minimally uh regular chip",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 638.54,
+      "end": 639.785,
+      "text": "Wishes in the higher post range",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 640.5,
+      "end": 641.725,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 642.16,
+      "end": 649.695,
+      "text": "The display requires an advance chip, the display requires an advance chip which in turn is more expensive",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 650.84,
+      "end": 651.345,
+      "text": "and I've been",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 653.54,
+      "end": 654.155,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 655.14,
+      "end": 658.035,
+      "text": "and never did that push button just requires a simple chip",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 658.1,
+      "end": 659.005,
+      "text": "so that would keep the price",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 659.63,
+      "end": 662.145,
+      "text": "down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 663.0,
+      "end": 663.715,
+      "text": "School Wheel is",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 663.78,
+      "end": 664.235,
+      "text": "maybe a bit",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 664.92,
+      "end": 665.435,
+      "text": "kind of bull",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 666.15,
+      "end": 668.085,
+      "text": "I've got um pictures well I've seen pic",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 668.18,
+      "end": 669.205,
+      "text": "as we lookin to stick it off",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 669.26,
+      "end": 669.885,
+      "text": "side of it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 670.22,
+      "end": 671.225,
+      "text": "Right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 672.31,
+      "end": 676.475,
+      "text": "Okay, simple push button and that would show so we're going for",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 676.76,
+      "end": 677.135,
+      "text": "bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 677.49,
+      "end": 678.425,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 679.48,
+      "end": 680.085,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 680.4599999999999,
+      "end": 684.065,
+      "text": "Prancerboard is um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 685.87,
+      "end": 686.935,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 690.1999999999999,
+      "end": 691.275,
+      "text": "to be confident",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 691.41,
+      "end": 692.815,
+      "text": "well we're going for the simple one",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 693.11,
+      "end": 693.695,
+      "text": "Yes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 694.14,
+      "end": 697.815,
+      "text": "Super push button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 698.56,
+      "end": 702.925,
+      "text": "uh um there was basically what we said before the idea that you were recording a set",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 703.05,
+      "end": 705.035,
+      "text": "message and then it picks up that message",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 705.26,
+      "end": 706.125,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 706.1899999999999,
+      "end": 707.155,
+      "text": "and replies to you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 707.6899999999999,
+      "end": 709.645,
+      "text": "So it is basically the concept we discussed before",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 709.7099999999999,
+      "end": 711.195,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 711.72,
+      "end": 714.375,
+      "text": "but then we don't know for sure whether",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 714.63,
+      "end": 720.425,
+      "text": "It was requiring more complicated circuit board I guessing it would but unless you got like the deaf and information maybe we should go and watch this and not",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 720.53,
+      "end": 721.525,
+      "text": "Other than",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 721.8299999999999,
+      "end": 728.685,
+      "text": "So we go for the simple push button So effectively we're going for the simple printed circuit board are we or are we going for the regular",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 729.86,
+      "end": 732.285,
+      "text": "Um if it's just the push button and it just needs the simple",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 732.5799999999999,
+      "end": 733.145,
+      "text": "Mm-hmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 733.68,
+      "end": 734.055,
+      "text": "but",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 735.77,
+      "end": 739.005,
+      "text": "is there any other I mean okay that's true for the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 739.36,
+      "end": 742.865,
+      "text": "for for that element but we have to take all of them in",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 743.11,
+      "end": 745.345,
+      "text": "L elements into consideration",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 745.84,
+      "end": 748.695,
+      "text": "And so if there is one element that requires",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 749.47,
+      "end": 752.215,
+      "text": "the more expensive one or say the regular one",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 752.66,
+      "end": 755.585,
+      "text": "or the more advanced then that would have to be the same for all of them",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 756.13,
+      "end": 756.815,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 756.9399999999999,
+      "end": 757.715,
+      "text": "I suppose we need",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 757.8199999999999,
+      "end": 760.565,
+      "text": "We need to find out what circuit board that requires",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 761.02,
+      "end": 763.205,
+      "text": "maybe before we need to make a decision",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 763.78,
+      "end": 764.965,
+      "text": "All right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 765.41,
+      "end": 765.815,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 766.0799999999999,
+      "end": 769.135,
+      "text": "It doesn't seem to send out a signal to the tele it just",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 770.1899999999999,
+      "end": 771.815,
+      "text": "parrot just reply",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 771.89,
+      "end": 775.465,
+      "text": "Mmhmm Maybe that would be something",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 775.62,
+      "end": 786.795,
+      "text": "No Okay so we'd have a simple circuit board and that would be an extra that would be an additional to it Yeah Yeah And I don't think it could really perform any of the remote functions with it Because the example that they've given me is good morning coffee",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 787.3299999999999,
+      "end": 790.775,
+      "text": "good morning jewel mmhmm it might be useful to see like where are you remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 790.9399999999999,
+      "end": 791.725,
+      "text": "Here I am",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 792.2099999999999,
+      "end": 795.525,
+      "text": "I think that's maybe as far as that one",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 795.59,
+      "end": 796.165,
+      "text": "Good goal",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 796.4,
+      "end": 797.145,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 797.88,
+      "end": 800.925,
+      "text": "Yeah that makes sense so we'd stick with a simple circuit board and then think",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 801.01,
+      "end": 803.265,
+      "text": "speech recognition is next",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 803.5,
+      "end": 805.025,
+      "text": "Yeah just as a fun way to find it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 806.0699999999999,
+      "end": 811.095,
+      "text": "Simple circuit board simple push button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 814.14,
+      "end": 815.455,
+      "text": "okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 816.03,
+      "end": 820.575,
+      "text": "Can I say something? Kinetic, you were wanting to go for the kinetic power supply",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 820.75,
+      "end": 823.455,
+      "text": "um yeah i thought so just for",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 823.61,
+      "end": 825.255,
+      "text": "just for ease and not having to replace a batch",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 825.52,
+      "end": 826.555,
+      "text": "Mmhmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 827.42,
+      "end": 829.665,
+      "text": "And how does it get uh charged up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 830.01,
+      "end": 830.915,
+      "text": "is um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 831.4499999999999,
+      "end": 832.385,
+      "text": "I think it works the base",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 832.48,
+      "end": 834.405,
+      "text": "they have some kinda ball bearings inside",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 834.65,
+      "end": 835.415,
+      "text": "There's um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 835.76,
+      "end": 837.345,
+      "text": "is someone watches with you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 837.4399999999999,
+      "end": 838.595,
+      "text": "you kind of you shake",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 838.7099999999999,
+      "end": 839.305,
+      "text": "Power that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 839.74,
+      "end": 842.215,
+      "text": "Somehow the mechanism inside powers out",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 842.37,
+      "end": 843.065,
+      "text": "your movements",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 843.1899999999999,
+      "end": 845.995,
+      "text": "So you'd move the remote around a little bit and then that powers up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 846.74,
+      "end": 847.435,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 847.52,
+      "end": 850.095,
+      "text": "So the speech recognition was",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 850.27,
+      "end": 854.065,
+      "text": "Are we going for a speech requisition now? Because that required the advanced",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 854.26,
+      "end": 856.535,
+      "text": "Um I think it would be helpful to find it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 856.63,
+      "end": 857.645,
+      "text": "But I don't think it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 858.17,
+      "end": 863.575,
+      "text": "But yeah I think do we say it didn't affect the circuit board it just affected Yeah just for the call and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 863.77,
+      "end": 866.935,
+      "text": "I had speech recognition requires advanced or court",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 867.09,
+      "end": 869.895,
+      "text": "I don't know that's what I thought but maybe maybe it doesn't",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 870.42,
+      "end": 871.675,
+      "text": "Oh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 871.81,
+      "end": 875.615,
+      "text": "okay speech recognition you reckon then",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 875.8,
+      "end": 878.715,
+      "text": "is is is is just addition thing simple",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 879.55,
+      "end": 883.485,
+      "text": "and so we would want it in as an extra because it doesn't appear to cost too much",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 883.79,
+      "end": 884.645,
+      "text": "Would that be",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 885.7099999999999,
+      "end": 886.195,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 888.42,
+      "end": 889.565,
+      "text": "Okay, sha'pasantinu",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 892.17,
+      "end": 894.925,
+      "text": "that it wouldn't really cost anymore would it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 896.13,
+      "end": 897.315,
+      "text": "That's sad",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 898.93,
+      "end": 899.955,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 900.65,
+      "end": 905.285,
+      "text": "Actually I don't think it really says anything about the cost but it says that it's already in the coffee machine",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 906.54,
+      "end": 907.075,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 908.05,
+      "end": 913.935,
+      "text": "like it's already i see we would cost extra bit maybe we'll find out how much that does",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 914.18,
+      "end": 919.465,
+      "text": "And then after change Change on everything at the last minute",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 919.59,
+      "end": 920.035,
+      "text": "Thank you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 921.59,
+      "end": 923.665,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 924.99,
+      "end": 925.955,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 930.03,
+      "end": 930.495,
+      "text": "uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 932.0799999999999,
+      "end": 932.705,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 933.35,
+      "end": 936.175,
+      "text": "Okay so very brief presentation um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 938.38,
+      "end": 941.985,
+      "text": "from looking at the remotes are out there at the minute none of them are particularly",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 942.1,
+      "end": 942.825,
+      "text": "um so you can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 943.89,
+      "end": 944.465,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 944.8,
+      "end": 946.965,
+      "text": "I haven't actually got the examples of the scroll button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 947.62,
+      "end": 948.695,
+      "text": "um but there's some",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 948.75,
+      "end": 950.475,
+      "text": "curved cases that you can see",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 950.9,
+      "end": 954.365,
+      "text": "uh a range of sizes uh all of them have quite a lot of buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 955.16,
+      "end": 957.015,
+      "text": "Um they seem to just have the rubber button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 958.66,
+      "end": 959.475,
+      "text": "Stop moving",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 960.43,
+      "end": 960.985,
+      "text": "sorry",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 961.15,
+      "end": 967.815,
+      "text": "It just seems to be skipping on with it Yeah I phoned that and then you just went and tried and get it back",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 968.3,
+      "end": 970.445,
+      "text": "Ah it's alright um there wasn't much more to see about that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 970.93,
+      "end": 971.725,
+      "text": "I'm just rambling",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 972.75,
+      "end": 973.315,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 973.91,
+      "end": 979.945,
+      "text": "some of the remotes that I looked at one of the models that did actually have voice recognition where you could um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 980.31,
+      "end": 981.705,
+      "text": "Where it was connected",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 981.85,
+      "end": 982.905,
+      "text": "to the remote control function",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 983.65,
+      "end": 985.125,
+      "text": "and uh it was quite uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 985.54,
+      "end": 987.945,
+      "text": "uh swish model where it can control",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 988.03,
+      "end": 989.245,
+      "text": "uh four devices",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 989.3,
+      "end": 992.745,
+      "text": "TV cable satellite video DVD audio",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 993.37,
+      "end": 995.065,
+      "text": "um so that's a bit of competition",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 995.4599999999999,
+      "end": 996.785,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 997.81,
+      "end": 1003.625,
+      "text": "I mean maybe it's better not to try and compete with that sort of thing and just to market it as a completely different um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1003.92,
+      "end": 1004.305,
+      "text": "Mm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1004.54,
+      "end": 1006.635,
+      "text": "like different view pointers the kind of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1006.8299999999999,
+      "end": 1008.635,
+      "text": "find the new lost control rather than",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1009.11,
+      "end": 1010.035,
+      "text": "trying to compete with the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1011.03,
+      "end": 1012.385,
+      "text": "Um the scroll buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1012.9599999999999,
+      "end": 1014.275,
+      "text": "as you've already mentioned um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1015.34,
+      "end": 1016.165,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1016.22,
+      "end": 1018.735,
+      "text": "those examples of those but they don't look as slick",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1019.0,
+      "end": 1019.845,
+      "text": "as oda moh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1020.5,
+      "end": 1022.285,
+      "text": "and his new read advantage and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1022.6899999999999,
+      "end": 1024.685,
+      "text": "because it impacts on other",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1024.93,
+      "end": 1026.375,
+      "text": "on the priceon the materials in the price",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1026.6100000000001,
+      "end": 1027.085,
+      "text": "That's not great",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1027.89,
+      "end": 1031.615,
+      "text": "So as you were saying the scroll buttons Yeah there was",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1031.9,
+      "end": 1034.235,
+      "text": "A specialist type of reward that we could think about",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1034.5300000000002,
+      "end": 1035.085,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1035.23,
+      "end": 1035.985,
+      "text": "Mm hmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1036.8300000000002,
+      "end": 1040.395,
+      "text": "Those children's remote where um they just had a very limited",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1040.71,
+      "end": 1043.585,
+      "text": "range of buttons in the world bright and colorful",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1043.91,
+      "end": 1044.645,
+      "text": "And um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1044.72,
+      "end": 1045.325,
+      "text": "yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1045.8500000000001,
+      "end": 1048.505,
+      "text": "you could program them so that they could only look at certain channels",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1048.96,
+      "end": 1049.705,
+      "text": "Mmhmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1049.9,
+      "end": 1052.015,
+      "text": "Um but I don't know if that's really in our field",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1052.3000000000002,
+      "end": 1055.765,
+      "text": "I guess I guess we're going for the biggest market and maybe not a bit",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1056.72,
+      "end": 1058.685,
+      "text": "Was it specified that we went for the biggest?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1059.0900000000001,
+      "end": 1070.055,
+      "text": "well or to go for the international market rather than a local market but that that wouldn't necessarily preclude the one thing that you can often do with products is you can uh make",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1070.7800000000002,
+      "end": 1073.585,
+      "text": "small modifications to have your basic model",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1073.73,
+      "end": 1075.785,
+      "text": "which you would sell at whatever",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1075.8700000000001,
+      "end": 1080.235,
+      "text": "and then you could have additional features in you know like a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1080.2900000000002,
+      "end": 1084.785,
+      "text": "you have model 1, model 2 and model 3 and therefore you can subdivide your market up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1084.88,
+      "end": 1087.675,
+      "text": "but that's really more in your field",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1087.99,
+      "end": 1090.945,
+      "text": "Maybe the children most be like a a next step but maybe",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1091.27,
+      "end": 1098.115,
+      "text": "yeah well you could add on for an extra package but on this basic one I'm reckoning that we're going for the basic model",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1098.2800000000002,
+      "end": 1106.195,
+      "text": "to be discussed here and that uh you would have for future reference the possibility of adding in extra features at extra cost",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1107.0400000000002,
+      "end": 1108.585,
+      "text": "to take care of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1109.13,
+      "end": 1111.245,
+      "text": "specialist market segments",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1111.3000000000002,
+      "end": 1112.095,
+      "text": "Oh okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1112.98,
+      "end": 1117.405,
+      "text": "So so what are we deciding to do",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1117.89,
+      "end": 1118.535,
+      "text": "Here",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1119.42,
+      "end": 1122.015,
+      "text": "I think because there's already a very good",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1122.42,
+      "end": 1123.585,
+      "text": "Voice recognition",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1123.64,
+      "end": 1124.675,
+      "text": "Technology out there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1124.8100000000002,
+      "end": 1128.555,
+      "text": "Right Because ours might not cover the same functions that the leading brands do",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1128.92,
+      "end": 1131.325,
+      "text": "It might be a good idea to market it as a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1131.48,
+      "end": 1131.955,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1132.14,
+      "end": 1132.815,
+      "text": "find a function",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1133.6000000000001,
+      "end": 1138.645,
+      "text": "the find yeah finder function rather than as a speech function to find your remote yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1138.99,
+      "end": 1146.405,
+      "text": "Okay.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1146.76,
+      "end": 1147.325,
+      "text": "Oh yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1147.74,
+      "end": 1148.885,
+      "text": "so um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1149.3000000000002,
+      "end": 1150.555,
+      "text": "Yeah yeah Might not be comparable",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1150.6200000000001,
+      "end": 1154.525,
+      "text": "It would make it quite complicated Mmm Where um as these",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1154.69,
+      "end": 1156.575,
+      "text": "the fairly simple and then the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1156.8200000000002,
+      "end": 1157.225,
+      "text": "Mmhmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1158.01,
+      "end": 1159.735,
+      "text": "Yeah cause I think your program",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1160.18,
+      "end": 1164.315,
+      "text": "um this one yourself like to see yeah like whatever you want to your question",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1165.8400000000001,
+      "end": 1167.235,
+      "text": "Yeah I know she's quiet",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1167.3600000000001,
+      "end": 1168.725,
+      "text": "cheap device I don't know how much",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1169.24,
+      "end": 1169.695,
+      "text": "We'll be out",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1169.76,
+      "end": 1170.375,
+      "text": "put into it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1170.5700000000002,
+      "end": 1170.985,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1171.71,
+      "end": 1174.215,
+      "text": "So you'd have a finder feature rather than uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1174.67,
+      "end": 1176.455,
+      "text": "voice recognition feature",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1176.66,
+      "end": 1177.045,
+      "text": "Mm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1177.1100000000001,
+      "end": 1178.415,
+      "text": "in your tone",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1178.91,
+      "end": 1181.575,
+      "text": "Mmh and you're talking about scroll buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1181.64,
+      "end": 1182.165,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1182.5300000000002,
+      "end": 1183.895,
+      "text": "yeah I think um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1184.71,
+      "end": 1185.955,
+      "text": "I think we've decided that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1186.0400000000002,
+      "end": 1188.745,
+      "text": "it's gonna increase the cost and give real real",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1188.94,
+      "end": 1192.075,
+      "text": "and it's gonna decrease from the slickness of it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1192.3000000000002,
+      "end": 1196.165,
+      "text": "All right so we're just gonna have the the rubber buttons is that right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1196.6100000000001,
+      "end": 1197.075,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1197.27,
+      "end": 1199.505,
+      "text": "and just to be aware that there are kind of specialist",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1200.13,
+      "end": 1200.925,
+      "text": "specialist remover",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1201.21,
+      "end": 1203.405,
+      "text": "but we probably don't want to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1203.74,
+      "end": 1204.305,
+      "text": "Focus on",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1204.46,
+      "end": 1209.155,
+      "text": "like such as the child okay so not to be focused on yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1209.46,
+      "end": 1210.105,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1210.2,
+      "end": 1212.495,
+      "text": "There was a mention just as kind of a warning",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1212.69,
+      "end": 1214.175,
+      "text": "about button design",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1214.23,
+      "end": 1216.475,
+      "text": "Um just to avoid",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1216.65,
+      "end": 1218.065,
+      "text": "ambiguity",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1219.3300000000002,
+      "end": 1220.885,
+      "text": "So it gave the example of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1221.27,
+      "end": 1223.615,
+      "text": "So your volume buttons for up and down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1224.02,
+      "end": 1225.805,
+      "text": "that might both have a V on for volume",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1226.98,
+      "end": 1228.545,
+      "text": "Um let's think how they did this",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1229.88,
+      "end": 1236.115,
+      "text": "could in in flip it round at 90 degree 180 degrees and have it up and down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1236.47,
+      "end": 1237.645,
+      "text": "an upside down V",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1238.45,
+      "end": 1243.095,
+      "text": "So that would show that volume was going up whereas the one underneath would see the volume going down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1243.5900000000001,
+      "end": 1243.965,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1244.2900000000002,
+      "end": 1245.995,
+      "text": "I think the thing was that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1246.68,
+      "end": 1249.765,
+      "text": "If you decide to do this, tap triangular buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1250.42,
+      "end": 1252.545,
+      "text": "um somebody might look at this one and see",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1252.6200000000001,
+      "end": 1253.935,
+      "text": "or will this triangular button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1254.1200000000001,
+      "end": 1255.155,
+      "text": "It's pointing up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1255.3300000000002,
+      "end": 1256.725,
+      "text": "And that's the first thing that the sea",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1258.3400000000001,
+      "end": 1260.895,
+      "text": "Right Oh well no they might see",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1262.65,
+      "end": 1264.475,
+      "text": "Yeah, the mates see this pointing down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1264.75,
+      "end": 1266.895,
+      "text": "Mmhmm And think right that's gonna turn the volume down",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1267.3400000000001,
+      "end": 1267.925,
+      "text": "was",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1268.1200000000001,
+      "end": 1269.765,
+      "text": "the actual buttons pointing up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1269.89,
+      "end": 1271.445,
+      "text": "Mhmm So the function has to turn the button off",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1272.51,
+      "end": 1278.905,
+      "text": "So smooth we can have likeBe careful what you put on the buttons and be careful of the shape that you make them because they might be kind of too um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1279.24,
+      "end": 1281.665,
+      "text": "contradict and kind of shape",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1281.93,
+      "end": 1285.435,
+      "text": "So maybe we can have some volume written on the side then up and down on the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1285.52,
+      "end": 1286.115,
+      "text": "on the buzz",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1286.19,
+      "end": 1286.695,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1286.89,
+      "end": 1290.545,
+      "text": "Yeah You're gonna volume up and volume",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1290.7900000000002,
+      "end": 1291.475,
+      "text": "Volume",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1291.74,
+      "end": 1294.045,
+      "text": "Up down hmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1295.19,
+      "end": 1299.425,
+      "text": "but uh and cause the idea was to have limited to it was to have",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1300.01,
+      "end": 1304.055,
+      "text": "sizable amount of information on it yeah limited number of buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1304.5800000000002,
+      "end": 1307.635,
+      "text": "because there was 16 buttons wasn't it that yeah we're done",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1307.7,
+      "end": 1309.505,
+      "text": "Not too many",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1311.1200000000001,
+      "end": 1312.705,
+      "text": "Um and I think",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1313.0600000000002,
+      "end": 1313.915,
+      "text": "That's all that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1314.0500000000002,
+      "end": 1314.585,
+      "text": "See ya for that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1315.26,
+      "end": 1316.125,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1316.25,
+      "end": 1316.795,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1317.6000000000001,
+      "end": 1318.615,
+      "text": "Mmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1319.7800000000002,
+      "end": 1323.155,
+      "text": "um so what was the decision on the um design of the volume button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1323.8100000000002,
+      "end": 1324.335,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1326.8000000000002,
+      "end": 1329.315,
+      "text": "Oh yeah we're gonna go through the design of all the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1329.3700000000001,
+      "end": 1331.975,
+      "text": "at the moment or are we gonna I've I've got some things",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1332.0400000000002,
+      "end": 1332.485,
+      "text": "say about",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1332.63,
+      "end": 1335.525,
+      "text": "possible design things yeah okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1336.1100000000001,
+      "end": 1337.265,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1338.15,
+      "end": 1338.525,
+      "text": "Cool",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1341.17,
+      "end": 1341.625,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1348.0400000000002,
+      "end": 1348.545,
+      "text": ".",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1348.97,
+      "end": 1349.355,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1351.42,
+      "end": 1352.295,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1352.46,
+      "end": 1353.555,
+      "text": "Right um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1354.67,
+      "end": 1355.685,
+      "text": "I've been looking at some",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1355.7800000000002,
+      "end": 1356.315,
+      "text": "trend",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1357.18,
+      "end": 1358.185,
+      "text": "in",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1358.3400000000001,
+      "end": 1359.065,
+      "text": "in sort of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1360.38,
+      "end": 1360.845,
+      "text": "Fashion",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1361.2800000000002,
+      "end": 1364.535,
+      "text": "on top of doing the um research into",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1365.2800000000002,
+      "end": 1366.685,
+      "text": "the remote control market",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1366.8500000000001,
+      "end": 1370.785,
+      "text": "the the one that's the one I talked about last time that we instead of asked people about remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1370.89,
+      "end": 1371.555,
+      "text": "Trolls and what",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1372.01,
+      "end": 1372.915,
+      "text": "what was good about them what was",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1372.99,
+      "end": 1375.295,
+      "text": "what they used",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1375.4,
+      "end": 1376.855,
+      "text": "We've also been looking at",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1376.92,
+      "end": 1379.795,
+      "text": "sort of f- sort of fashions and what people are wanting out of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1380.23,
+      "end": 1385.585,
+      "text": "consumer goods at the moment so we've had people in Paris and Milan watching via fashion trends",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1386.0500000000002,
+      "end": 1387.525,
+      "text": "WOOSH",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1387.73,
+      "end": 1390.505,
+      "text": "You know go to yourself",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1390.7900000000002,
+      "end": 1393.585,
+      "text": "So just to summarize",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1393.7900000000002,
+      "end": 1397.095,
+      "text": "the most important things which came out of the remote control market investigation",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1397.96,
+      "end": 1399.255,
+      "text": "the most important thing was that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1399.3400000000001,
+      "end": 1402.265,
+      "text": "the things that have look and felt fancy rather than just funk",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1403.39,
+      "end": 1404.765,
+      "text": "And second",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1405.0600000000002,
+      "end": 1406.965,
+      "text": "There should be some technological innovation",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1407.1000000000001,
+      "end": 1407.465,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1407.5900000000001,
+      "end": 1408.905,
+      "text": "and then third and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1409.5800000000002,
+      "end": 1412.495,
+      "text": "less important than the other two that there should be an ease of use as well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1413.48,
+      "end": 1414.325,
+      "text": "And",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1414.49,
+      "end": 1421.935,
+      "text": "apparently the fashion trends are that people want sort of clothes and shoes and things with a fruit",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1422.0600000000002,
+      "end": 1422.905,
+      "text": "vegetables",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1423.02,
+      "end": 1423.525,
+      "text": "the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1423.71,
+      "end": 1429.015,
+      "text": "But um the failure of the material should be spongy",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1429.1200000000001,
+      "end": 1431.135,
+      "text": "which is contrary to last year apparently",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1431.68,
+      "end": 1432.635,
+      "text": "it must have been not",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1432.69,
+      "end": 1435.975,
+      "text": "Not speaking in the last years So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1436.0500000000002,
+      "end": 1436.555,
+      "text": "Mm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1438.3500000000001,
+      "end": 1440.765,
+      "text": "We need to emphasise the fancy design",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1441.6100000000001,
+      "end": 1443.345,
+      "text": "on on our remote control",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1444.26,
+      "end": 1449.875,
+      "text": "above all else and then also try and add in Technological In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-In-",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1450.0600000000002,
+      "end": 1451.655,
+      "text": "Find a thing with a hand clap",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1452.3700000000001,
+      "end": 1454.795,
+      "text": "And then we need to make sort of make it easy to use",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1454.94,
+      "end": 1457.305,
+      "text": "That's as a third priority",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1457.46,
+      "end": 1458.645,
+      "text": "So perhaps um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1459.1000000000001,
+      "end": 1459.485,
+      "text": "if you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1459.8300000000002,
+      "end": 1462.695,
+      "text": "few buttons and functions as we've as we've discussed",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1463.45,
+      "end": 1467.925,
+      "text": "and then maybe find a way to incorporate these trends so that we sort of capture people's imagination",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1468.75,
+      "end": 1471.515,
+      "text": "So maybe we could make the buttons shaped like fruit and veg",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1471.99,
+      "end": 1472.835,
+      "text": "Mmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1472.99,
+      "end": 1475.295,
+      "text": "The buttons could be spongy",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1476.2,
+      "end": 1479.215,
+      "text": "uh somehow maybe we can make them out of rubber rather than sort of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1479.69,
+      "end": 1480.575,
+      "text": "Hard plastic",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1481.1200000000001,
+      "end": 1484.685,
+      "text": "And then sort of even whackier than that we could maybe have a fruit or vegetable",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1484.75,
+      "end": 1485.715,
+      "text": "Shaped remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1486.0,
+      "end": 1487.795,
+      "text": "say in the shape of a banana or",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1488.17,
+      "end": 1488.945,
+      "text": "something like that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1489.3500000000001,
+      "end": 1491.275,
+      "text": "Right so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1491.74,
+      "end": 1494.735,
+      "text": "Maybe a banana or a courgette",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1495.0900000000001,
+      "end": 1495.675,
+      "text": ".",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1495.89,
+      "end": 1498.665,
+      "text": "hahaha",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1499.0900000000001,
+      "end": 1499.505,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1499.8500000000001,
+      "end": 1502.355,
+      "text": "how how far we actually want to go along instead of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1502.47,
+      "end": 1503.355,
+      "text": "follow the trend",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1503.97,
+      "end": 1505.775,
+      "text": "Do you think the trends are",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1505.97,
+      "end": 1508.435,
+      "text": "particularly important for this type of gadget or",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1508.91,
+      "end": 1509.425,
+      "text": "Oh it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1509.77,
+      "end": 1511.625,
+      "text": "you know do they not matter that much",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1511.7900000000002,
+      "end": 1516.755,
+      "text": "I think if you start making the buttons fruit shaped it might make it more complicated to use",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1517.0400000000002,
+      "end": 1530.165,
+      "text": "Well you were just talking about you've got to be careful about how you shape your buttons because you're gonna miss direct people and I would have thought the functionality because the people get cheesed off by things by having to read instructions etc so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1531.45,
+      "end": 1531.995,
+      "text": "maybe just",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1532.1000000000001,
+      "end": 1533.865,
+      "text": "one button see the standby button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1534.3400000000001,
+      "end": 1536.365,
+      "text": "is quite kinda separate from all the other function",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1536.46,
+      "end": 1543.645,
+      "text": "Okay No Yeah Stand by button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1543.8100000000002,
+      "end": 1548.315,
+      "text": "No, that, that, that incorporates the trend both at the same time not confusing people",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1548.74,
+      "end": 1549.385,
+      "text": "If you're",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1549.6000000000001,
+      "end": 1551.005,
+      "text": "looking for functionality",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1551.41,
+      "end": 1559.315,
+      "text": "But what are they gonna be next year? What are they gonna be next year?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1559.42,
+      "end": 1560.655,
+      "text": "But but the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1560.74,
+      "end": 1565.665,
+      "text": "But okay but you you can incorporate that if you change all the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1565.89,
+      "end": 1570.595,
+      "text": "Then you've got the problem that this year's fruit and veg next year's uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1570.93,
+      "end": 1573.685,
+      "text": "I was gonna say animals or elephants or whatever",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1574.14,
+      "end": 1582.245,
+      "text": "That means you're constantly changing your production schedule and you've got to make different molds and everything else so that's not a good idea I would I would suggest",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1582.6200000000001,
+      "end": 1584.975,
+      "text": "sort of time scale we're thinking of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1585.2,
+      "end": 1591.165,
+      "text": "selling the product over it so i don't know i mean it just seems realistic that the remote control market isn't the kind of thing which takes in",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1591.47,
+      "end": 1594.375,
+      "text": "Yeah yeah yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1594.98,
+      "end": 1596.175,
+      "text": "maybe more universal",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1596.6000000000001,
+      "end": 1598.925,
+      "text": "Well I suppose as long as it's quite a subtle design",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1599.6100000000001,
+      "end": 1600.395,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1600.71,
+      "end": 1602.835,
+      "text": "we can make it maybe we can apply it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Unknown Speaker"
+    },
+    {
+      "start": 1603.65,
+      "end": 1609.195,
+      "text": "Oh the the the the the it's the spongey feels something we could think about um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1609.67,
+      "end": 1610.125,
+      "text": "Wow",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1610.41,
+      "end": 1610.795,
+      "text": "Yep",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1611.0400000000002,
+      "end": 1612.775,
+      "text": "Maybe saw the rapid design we could",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1613.51,
+      "end": 1620.755,
+      "text": "Was that in the sort of fashion sense that this or was the spongy feel was that uh sort of fashion it was wasn't it yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1621.3400000000001,
+      "end": 1623.195,
+      "text": "So the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1624.02,
+      "end": 1624.745,
+      "text": "as well as button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1625.24,
+      "end": 1625.665,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1627.68,
+      "end": 1629.875,
+      "text": "Um and that you can make them",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1630.5400000000002,
+      "end": 1632.505,
+      "text": "curved or double curved and that would be",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1632.5700000000002,
+      "end": 1636.565,
+      "text": "the kind of thing that's exiting well oh yeah yeah one of the things if you had robot buttons and you had to have a robot case",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1637.38,
+      "end": 1640.265,
+      "text": "Mmhmm Oh no no no sorry it's a VU so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1640.8000000000002,
+      "end": 1643.415,
+      "text": "Uh rubber double curved case and you must use rubberbasket",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1643.95,
+      "end": 1648.045,
+      "text": "that's the way around if you have the rubber case then you have to have the rubber buttons to go with it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1651.19,
+      "end": 1656.375,
+      "text": "Rubber buttons require rubber case scrolling",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1656.8000000000002,
+      "end": 1657.315,
+      "text": "to have everything",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1657.52,
+      "end": 1657.895,
+      "text": "bye bye",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1658.44,
+      "end": 1659.155,
+      "text": "That's right yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1659.77,
+      "end": 1665.525,
+      "text": "The main problem is how how frequently do the fashions change because in essence in the production",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1665.8700000000001,
+      "end": 1669.675,
+      "text": "you want things to stay you want to basically mint them out",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1669.8500000000001,
+      "end": 1670.785,
+      "text": "because if you got",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1671.72,
+      "end": 1673.155,
+      "text": "Fashion changes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1673.5600000000002,
+      "end": 1674.935,
+      "text": "and that you're incorporating",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1675.3000000000002,
+      "end": 1677.265,
+      "text": "then it means that your stock",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1677.7800000000002,
+      "end": 1683.035,
+      "text": "is um is last year's stock and therefore you're selling it or having to sell it at discounted rate",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1683.3200000000002,
+      "end": 1685.355,
+      "text": "which you wouldn't want to do whereas if you kept",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1685.42,
+      "end": 1686.185,
+      "text": "the product",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1686.65,
+      "end": 1689.825,
+      "text": "the same but you could have a difference from year to year",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1690.19,
+      "end": 1692.635,
+      "text": "uh it seems to me that you could incorporate a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1692.8600000000001,
+      "end": 1696.945,
+      "text": "fashion statement if you like rather than changing the whole",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1697.14,
+      "end": 1699.715,
+      "text": "getting caboodle you're just changing",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1700.19,
+      "end": 1701.325,
+      "text": "one aspect like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1701.6100000000001,
+      "end": 1704.385,
+      "text": "Like the standby button or something like that and especially",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1704.8500000000001,
+      "end": 1706.425,
+      "text": "because then you could make it something that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1706.75,
+      "end": 1710.365,
+      "text": "I suppose we maybe are limited if I were you select to put the logo on the edge",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1710.7,
+      "end": 1714.005,
+      "text": "Well, you might be limited in space that yes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1714.1100000000001,
+      "end": 1720.505,
+      "text": "Well you two are obviously gonna find out fairly quickly when you move over to your kit modeling stage as to uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1721.18,
+      "end": 1734.315,
+      "text": "how much how much how much how pliable has plasticine",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1734.72,
+      "end": 1735.755,
+      "text": "to incorporating protection",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1736.7,
+      "end": 1740.255,
+      "text": "whatever that would just think of this in class make it more complicated",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1740.73,
+      "end": 1743.955,
+      "text": "So you're talking there about uh changing",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1745.77,
+      "end": 1750.905,
+      "text": "changing the casing yeah the actual sort of the look from the outside so the buttons would stay the same",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1751.2,
+      "end": 1753.145,
+      "text": "and the general function of the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1753.2900000000002,
+      "end": 1754.565,
+      "text": "I'm about to say the same but then you can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1754.63,
+      "end": 1756.085,
+      "text": "change the the way it looks",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1756.5400000000002,
+      "end": 1759.905,
+      "text": "Yeah and then you could have Oh but you still would have to have the logo",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1760.0,
+      "end": 1760.925,
+      "text": "on every new key",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1760.99,
+      "end": 1764.045,
+      "text": "Yeah that's yeah but you could have like pink cases for girls and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1764.3200000000002,
+      "end": 1779.31,
+      "text": "Yeah, you you could do a color change so therefore you yeah yeah I mean that's effectively what they did with the the mobile phones was to have some in blue some in red some in rather than all in black or you know which four do you want as long as it's black",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1779.31,
+      "end": 1780.015,
+      "text": "to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1780.7800000000002,
+      "end": 1786.805,
+      "text": "So",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1786.94,
+      "end": 1792.195,
+      "text": "Yes, oh that's true now",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1792.38,
+      "end": 1798.445,
+      "text": "Well not necessarily because you could have your company uh we're meant to be finishing up",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1798.5600000000002,
+      "end": 1805.945,
+      "text": "you could have your company badge and lo I mean a lot of um computers for instance like like on the one you've got there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1806.14,
+      "end": 1809.235,
+      "text": "It actually has a sort of um stick on but",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1809.3100000000002,
+      "end": 1811.885,
+      "text": "so what you would all you would really need",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1812.3200000000002,
+      "end": 1814.375,
+      "text": "whether you know whether the case can be",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1814.63,
+      "end": 1820.185,
+      "text": "well any colour could be any colour but that badge would then have to stick out on top of it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1820.26,
+      "end": 1821.345,
+      "text": "so that um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1821.66,
+      "end": 1822.885,
+      "text": "in a sense",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1823.27,
+      "end": 1825.455,
+      "text": "with a with a logo like that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1825.8100000000002,
+      "end": 1827.925,
+      "text": "because it's on a white background",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1828.0700000000002,
+      "end": 1832.385,
+      "text": "The only colour that it might not stick out some well on would be a white casing",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1832.8200000000002,
+      "end": 1842.205,
+      "text": "because you you know you sort of you're badging it in fact a lot of companies get somebody else to make them and literally just badge them themselves with their own uh badge over the top",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1842.47,
+      "end": 1849.355,
+      "text": "and in fact the way they've got that there even if you had that on a white which is the predominant color of the uh the windows",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1849.73,
+      "end": 1850.475,
+      "text": "bad",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1850.75,
+      "end": 1861.635,
+      "text": "you'd still be able to see it clearly from you know white casing uh product so whoever we'd have a big enough market uh have this kind of like secondary market of selling the cases",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1862.1100000000001,
+      "end": 1862.635,
+      "text": "might be",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1863.8500000000001,
+      "end": 1865.265,
+      "text": "Well if it's for young people",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1866.0600000000002,
+      "end": 1867.545,
+      "text": "um like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1867.65,
+      "end": 1871.815,
+      "text": "phone generation that sort of thing will probably go down well and the market research has been on that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1871.91,
+      "end": 1872.295,
+      "text": "side of the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1873.0900000000001,
+      "end": 1876.325,
+      "text": "Yeah I mean it's people say that it's the look",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1876.6000000000001,
+      "end": 1879.305,
+      "text": "They want a fancy looking thing bomb",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1879.42,
+      "end": 1879.845,
+      "text": "yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1880.15,
+      "end": 1884.185,
+      "text": "I'm not convinced on whether having changeable covers would be something that people buy in",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1884.24,
+      "end": 1884.855,
+      "text": "take",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1885.0600000000002,
+      "end": 1890.425,
+      "text": "I think with the mobiles it's the you know it's a communication device people see you with it all about",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1890.5900000000001,
+      "end": 1895.485,
+      "text": "Yeah I suppose where you could keep the remote It's in in the house isn't it Yeah I suppose",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1896.38,
+      "end": 1898.315,
+      "text": "Okay so if we just went for one collab",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1898.49,
+      "end": 1899.525,
+      "text": "uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1899.8000000000002,
+      "end": 1903.925,
+      "text": "So don't change case Change case color",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1904.0400000000002,
+      "end": 1906.575,
+      "text": "and we're sort of saying no",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1906.7800000000002,
+      "end": 1907.505,
+      "text": "to that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1907.97,
+      "end": 1909.235,
+      "text": "Do we decide on the rubber case?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1909.6200000000001,
+      "end": 1911.665,
+      "text": "the sponge you feel I did we think that that might",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1912.0,
+      "end": 1912.895,
+      "text": "go as a trans",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1913.64,
+      "end": 1914.165,
+      "text": "Well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1914.5400000000002,
+      "end": 1916.595,
+      "text": "It was different last year, the trend was different last",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1916.65,
+      "end": 1917.225,
+      "text": "apparently",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1917.51,
+      "end": 1917.955,
+      "text": "it was not",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1918.02,
+      "end": 1920.145,
+      "text": "not a spruchie film but",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1922.0400000000002,
+      "end": 1925.345,
+      "text": "I don't know whether the trend will change I don't know whether it's from those things that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1926.5300000000002,
+      "end": 1927.595,
+      "text": "like sort of having all",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1928.88,
+      "end": 1930.895,
+      "text": "keys that that probably would go out of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1931.0900000000001,
+      "end": 1934.335,
+      "text": "fashion very quickly whereas yeah just the fact that it was a rubber case",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1934.39,
+      "end": 1935.455,
+      "text": "probably less",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1935.64,
+      "end": 1940.615,
+      "text": "Less of something more than something you're gonna end up hating in a year",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1941.26,
+      "end": 1941.665,
+      "text": "Thanks",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1941.8200000000002,
+      "end": 1946.195,
+      "text": "No no if you're going for fashion trends like that they they you'd have to have interchangeable cases",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1946.8400000000001,
+      "end": 1952.575,
+      "text": "so that you could or because otherwise someone's gonna have to buy a complete new remote rather than just a case",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1952.8600000000001,
+      "end": 1955.085,
+      "text": "Mmhmm Maybe this seems to make sense to vu-",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1955.3400000000001,
+      "end": 1958.375,
+      "text": "maybe stick with the standard rubber case and then have the standard rubber best",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1959.48,
+      "end": 1962.015,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1962.25,
+      "end": 1963.185,
+      "text": "the curvature",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1963.25,
+      "end": 1963.675,
+      "text": "of the key",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1964.0,
+      "end": 1966.445,
+      "text": "is flat for a single curve and this double curve",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1967.3000000000002,
+      "end": 1967.725,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1968.98,
+      "end": 1976.115,
+      "text": "I'm not exactly sure what these things are like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1976.22,
+      "end": 1985.035,
+      "text": "When you say when you say double curve what exactly does that mean",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1985.0900000000001,
+      "end": 1988.375,
+      "text": "I'm not exactly sure. Okay. Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1988.8300000000002,
+      "end": 1989.595,
+      "text": "I'll show ya",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1990.6100000000001,
+      "end": 1991.425,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1991.91,
+      "end": 1993.095,
+      "text": "The remorse that I've got",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1993.3300000000002,
+      "end": 1995.575,
+      "text": "See you how uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Unknown Speaker"
+    },
+    {
+      "start": 1996.8500000000001,
+      "end": 1997.265,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1998.0800000000002,
+      "end": 1999.475,
+      "text": "see how uh the one",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1999.75,
+      "end": 2004.575,
+      "text": "Oh I'm not fucking on my side so no one one thing to consider",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2004.67,
+      "end": 2006.685,
+      "text": "One thing to consider is that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2006.88,
+      "end": 2008.755,
+      "text": "in some ways you want um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2008.8600000000001,
+      "end": 2023.41,
+      "text": "but having a fairly standard case it means they can all fit together on top of each other therefore for storage purposes and shops and the like and it makes it easier and you can if you can store them up on top of each other whereas if you do um fancy things with it you then got to put it in a can uh a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2023.41,
+      "end": 2025.785,
+      "text": "packaging books that that does that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2026.8000000000002,
+      "end": 2028.225,
+      "text": "and the cost of packaging",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2028.52,
+      "end": 2032.425,
+      "text": "could be quite important vis-a-vis the total cost of the product yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2032.5600000000002,
+      "end": 2033.105,
+      "text": "Hmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2033.47,
+      "end": 2037.125,
+      "text": "So we should go through quickly and just work out what we've decided on then we have to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2037.5,
+      "end": 2039.365,
+      "text": "So but eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh eh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2039.6200000000001,
+      "end": 2050.595,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2050.86,
+      "end": 2054.105,
+      "text": "It comes up slightly in there That's why I was trying to work out",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2054.92,
+      "end": 2058.085,
+      "text": "But um it is a kind of sleeker look if you've got curves in there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2058.3,
+      "end": 2061.745,
+      "text": "So do you want to go for curves more curves",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2061.9,
+      "end": 2070.075,
+      "text": "we're meant to be we're meant to be finishing this meeting in about a minute or so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2070.15,
+      "end": 2076.965,
+      "text": "Okay, curve to double curve to its single curve So did we decide on the kinetic power supply?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2077.5,
+      "end": 2080.665,
+      "text": "Yeah, I think I know more on that. Yeah. That's a good idea. Um.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2081.21,
+      "end": 2082.055,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2084.12,
+      "end": 2085.355,
+      "text": "and the rubber push but",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2085.53,
+      "end": 2086.735,
+      "text": "Yes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2088.37,
+      "end": 2089.405,
+      "text": "of a buttons in case",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2091.53,
+      "end": 2092.045,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2092.14,
+      "end": 2092.565,
+      "text": "I would",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2092.7400000000002,
+      "end": 2097.105,
+      "text": "don't really know much about the class schema logo yet do we but possibly a sticker",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2097.4700000000003,
+      "end": 2098.805,
+      "text": "Yeah yeah we'll still have the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2099.17,
+      "end": 2102.425,
+      "text": "Are we gonna go for the simple circuit board just to keep the cast on",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2102.7400000000002,
+      "end": 2105.625,
+      "text": "I think I think we can by by not having anything too complicated",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2105.85,
+      "end": 2110.965,
+      "text": "Yeah, and the voice recognition we're gonna use that car word just to find it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2111.92,
+      "end": 2113.325,
+      "text": "Yes",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2113.82,
+      "end": 2118.795,
+      "text": "Yeah. That's what we could always decide against if something comes up. That's just something to, something to leave out.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2121.02,
+      "end": 2121.585,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2122.7000000000003,
+      "end": 2123.935,
+      "text": "and then are we going for sort of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2124.32,
+      "end": 2124.925,
+      "text": "one button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2125.1800000000003,
+      "end": 2126.695,
+      "text": "James like a fruit",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2126.76,
+      "end": 2128.915,
+      "text": "Yeah that sounds",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2129.21,
+      "end": 2131.125,
+      "text": "Like you wouldn't do too much harm in a couple of years",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2131.44,
+      "end": 2133.195,
+      "text": "what sort of shape do you want",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2134.9700000000003,
+      "end": 2147.675,
+      "text": "So we've got spongy feel buttons as well have we as well as or was that that's rubber buttons yeah so it's rubber button so it's not really spongy feel buttons it's just rubber buttons yeah with a rubber case right",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2148.85,
+      "end": 2152.145,
+      "text": "and the standby button is going to be different yeah okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2153.51,
+      "end": 2155.885,
+      "text": "um I think an apple would be a good recognizable",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2156.67,
+      "end": 2157.835,
+      "text": "If you start getting the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2157.92,
+      "end": 2158.805,
+      "text": "kinda all bejines and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2159.06,
+      "end": 2163.585,
+      "text": "Okay so what what shape are we making the standby button",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2163.69,
+      "end": 2164.225,
+      "text": "couple",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2164.3,
+      "end": 2166.165,
+      "text": "Apple Apple, oh well sorry",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2166.69,
+      "end": 2167.375,
+      "text": "Sure, I've worn it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2167.73,
+      "end": 2170.005,
+      "text": "We will go for that. Anyone got any suggestions?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2170.1800000000003,
+      "end": 2172.905,
+      "text": "Quite a big one as well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2173.1,
+      "end": 2173.525,
+      "text": "Well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2173.58,
+      "end": 2174.335,
+      "text": "Take care.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2175.13,
+      "end": 2176.715,
+      "text": "Oh that could be red",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2176.94,
+      "end": 2177.805,
+      "text": "Could be right off",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2178.04,
+      "end": 2178.505,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2179.61,
+      "end": 2182.685,
+      "text": "I don't mind a red apple yeah cause",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2182.87,
+      "end": 2184.805,
+      "text": "wanna incorporate a bit of colour if we can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2185.62,
+      "end": 2191.595,
+      "text": "Once we find out yeah and then we're gonna you're gonna work on keeping the best in design quite simple just like the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2192.9100000000003,
+      "end": 2194.745,
+      "text": "Just wicking up what we're gonna do for the next time",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2196.44,
+      "end": 2197.075,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2197.7400000000002,
+      "end": 2198.935,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2199.9100000000003,
+      "end": 2201.545,
+      "text": "Yeah that seems pretty straightforward",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2202.28,
+      "end": 2202.995,
+      "text": "because most of them will just",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2203.08,
+      "end": 2203.505,
+      "text": "kind of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2204.37,
+      "end": 2205.885,
+      "text": "Milly circular or",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2206.03,
+      "end": 2206.745,
+      "text": "like very plain",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2206.87,
+      "end": 2207.425,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2207.52,
+      "end": 2207.875,
+      "text": "Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2209.8,
+      "end": 2210.295,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2213.02,
+      "end": 2215.075,
+      "text": "Sorry what was that last thing again there",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2215.2000000000003,
+      "end": 2217.815,
+      "text": "uh just to keep the shape of the button simple",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2218.53,
+      "end": 2220.325,
+      "text": "Right way of",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2220.4900000000002,
+      "end": 2223.355,
+      "text": "much option on that I thought you were going for a single curve and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2224.12,
+      "end": 2225.435,
+      "text": "uh just the uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2225.7200000000003,
+      "end": 2226.655,
+      "text": "shape of the buttons",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 2227.19,
+      "end": 2228.205,
+      "text": "Alright",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2228.92,
+      "end": 2233.625,
+      "text": "And yeah just keeping the sort of labeling and labeling of them fairly simple as well",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2234.1800000000003,
+      "end": 2234.685,
+      "text": "yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2234.77,
+      "end": 2235.785,
+      "text": "So self",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 2236.82,
+      "end": 2239.515,
+      "text": "Alright so shape of buttons simple",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2244.9300000000003,
+      "end": 2245.305,
+      "text": "Mm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2248.32,
+      "end": 2250.455,
+      "text": "Okay so",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2251.25,
+      "end": 2252.175,
+      "text": "That's that I guess",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2252.6800000000003,
+      "end": 2257.365,
+      "text": "Would you now go away and get these things sorted out? I guess you two are on plasticine duty",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2257.6800000000003,
+      "end": 2259.265,
+      "text": "or whatever",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2259.92,
+      "end": 2262.245,
+      "text": "Okay so um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 2265.6600000000003,
+      "end": 2266.075,
+      "text": "Mmhmm",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2266.57,
+      "end": 2267.055,
+      "text": "till the end",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2268.03,
+      "end": 2268.785,
+      "text": "Looks like it",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2269.34,
+      "end": 2270.195,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2270.86,
+      "end": 2271.695,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 2271.81,
+      "end": 2273.525375,
+      "text": "Okay",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    }
+  ]
+}

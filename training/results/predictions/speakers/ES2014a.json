@@ -1,0 +1,2080 @@
+{
+  "signature": {
+    "audio": "9d29e308566b8c7be4c328f4a2998e371e5f506384f111042ec91b465f7f792c",
+    "count": 4,
+    "protocol": "v1-ecapa-kmeans-vad2.5"
+  },
+  "duration": 1149.013375,
+  "turns": [
+    {
+      "start": 0.16,
+      "end": 4.755,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 6.58,
+      "end": 8.455,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 8.455,
+      "end": 11.455,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 11.455,
+      "end": 12.205,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 12.205,
+      "end": 12.955,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 12.955,
+      "end": 15.954999999999998,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 15.954999999999998,
+      "end": 17.335,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 17.389999999999997,
+      "end": 23.745,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 24.279999999999998,
+      "end": 27.654999999999998,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 27.654999999999998,
+      "end": 28.995,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 29.099999999999998,
+      "end": 30.195,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 30.549999999999997,
+      "end": 31.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 32.46,
+      "end": 32.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 34.12,
+      "end": 36.735,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 37.019999999999996,
+      "end": 38.894999999999996,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 38.894999999999996,
+      "end": 40.275,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 40.559999999999995,
+      "end": 43.035,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 44.91,
+      "end": 46.675,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 48.4,
+      "end": 49.5225,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 49.5225,
+      "end": 50.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 51.339999999999996,
+      "end": 52.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 53.76,
+      "end": 54.165,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 54.28,
+      "end": 56.775,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 57.19,
+      "end": 57.975,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 60.23,
+      "end": 60.585,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 60.67,
+      "end": 61.795,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 62.449999999999996,
+      "end": 63.035,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 64.03,
+      "end": 66.185,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 66.33000000000001,
+      "end": 66.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 66.84,
+      "end": 68.285,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 69.02000000000001,
+      "end": 69.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 70.24000000000001,
+      "end": 71.045,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 71.33000000000001,
+      "end": 73.095,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 73.72,
+      "end": 75.885,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 75.99000000000001,
+      "end": 76.525,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 76.88000000000001,
+      "end": 77.895,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 81.37,
+      "end": 84.035,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 84.96000000000001,
+      "end": 86.745,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 86.80000000000001,
+      "end": 87.495,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 90.04,
+      "end": 92.255,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 92.52000000000001,
+      "end": 93.885,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 95.81,
+      "end": 97.5975,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 97.5975,
+      "end": 98.635,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 99.51,
+      "end": 104.195,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 104.77000000000001,
+      "end": 107.39500000000001,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 107.39500000000001,
+      "end": 110.205,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 110.32000000000001,
+      "end": 113.095,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 113.25,
+      "end": 116.295,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 116.46000000000001,
+      "end": 121.725,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 121.81,
+      "end": 122.725,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 124.49000000000001,
+      "end": 124.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 125.62,
+      "end": 127.065,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 127.39,
+      "end": 130.855,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 132.49,
+      "end": 135.865,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 135.865,
+      "end": 139.885,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 140.0,
+      "end": 141.70749999999998,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 141.70749999999998,
+      "end": 142.665,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 143.46,
+      "end": 144.265,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 145.83,
+      "end": 147.605,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 148.3,
+      "end": 148.755,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 156.8,
+      "end": 158.295,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 158.65,
+      "end": 161.105,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 161.63,
+      "end": 164.995,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 165.15,
+      "end": 165.575,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 165.86,
+      "end": 166.615,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 167.75,
+      "end": 171.355,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 172.57,
+      "end": 175.845,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 176.76000000000002,
+      "end": 177.905,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 178.73000000000002,
+      "end": 180.605,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 181.64000000000001,
+      "end": 185.665,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 186.04,
+      "end": 187.365,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 187.86,
+      "end": 188.385,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 188.93,
+      "end": 192.955,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 193.55,
+      "end": 196.425,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 197.01000000000002,
+      "end": 197.545,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 197.75,
+      "end": 199.085,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 200.19,
+      "end": 204.065,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 204.16,
+      "end": 206.265,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 206.99,
+      "end": 212.295,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 212.78,
+      "end": 213.415,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 213.65,
+      "end": 214.215,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 215.64000000000001,
+      "end": 216.125,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 217.33,
+      "end": 220.085,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 221.46,
+      "end": 225.825,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 226.1,
+      "end": 226.805,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 227.69,
+      "end": 228.305,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 228.53,
+      "end": 228.925,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 229.13,
+      "end": 231.465,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 231.65,
+      "end": 234.215,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 234.43,
+      "end": 236.555,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 239.13,
+      "end": 246.985,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 247.78,
+      "end": 248.575,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 249.09,
+      "end": 249.895,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 250.34,
+      "end": 251.035,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 251.39000000000001,
+      "end": 253.725,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 254.13,
+      "end": 255.575,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 255.68,
+      "end": 257.055,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 257.28,
+      "end": 258.905,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 259.34999999999997,
+      "end": 261.895,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 262.22999999999996,
+      "end": 264.85499999999996,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 264.85499999999996,
+      "end": 266.805,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 267.96,
+      "end": 272.455,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 272.66999999999996,
+      "end": 275.535,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 276.10999999999996,
+      "end": 277.455,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 277.7,
+      "end": 285.235,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 286.10999999999996,
+      "end": 286.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 287.82,
+      "end": 288.945,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 288.945,
+      "end": 289.695,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 289.695,
+      "end": 291.945,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 291.945,
+      "end": 295.375,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 295.53,
+      "end": 297.405,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 297.405,
+      "end": 299.655,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 299.655,
+      "end": 301.905,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 301.905,
+      "end": 303.695,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 304.60999999999996,
+      "end": 305.185,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 305.23999999999995,
+      "end": 309.36499999999995,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 309.36499999999995,
+      "end": 310.11499999999995,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 310.11499999999995,
+      "end": 311.61499999999995,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 311.61499999999995,
+      "end": 313.86499999999995,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 313.86499999999995,
+      "end": 316.055,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 316.39,
+      "end": 317.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 317.21,
+      "end": 317.945,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 319.26,
+      "end": 322.105,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 322.60999999999996,
+      "end": 323.485,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 323.85999999999996,
+      "end": 325.835,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 326.03,
+      "end": 327.425,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 327.72999999999996,
+      "end": 328.225,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 328.56,
+      "end": 329.475,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 331.15,
+      "end": 333.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 335.35999999999996,
+      "end": 337.125,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 338.09999999999997,
+      "end": 338.975,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 339.29999999999995,
+      "end": 341.685,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 342.03,
+      "end": 342.505,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 342.65,
+      "end": 345.695,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 345.84999999999997,
+      "end": 347.435,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 347.62,
+      "end": 348.895,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 349.08,
+      "end": 350.205,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 350.205,
+      "end": 351.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 351.705,
+      "end": 356.615,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 356.71999999999997,
+      "end": 357.335,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 357.53999999999996,
+      "end": 358.185,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 359.60999999999996,
+      "end": 361.725,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 362.75,
+      "end": 366.125,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 366.125,
+      "end": 368.355,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 368.56,
+      "end": 373.165,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 373.21999999999997,
+      "end": 374.34499999999997,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 374.34499999999997,
+      "end": 375.84499999999997,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 375.84499999999997,
+      "end": 380.265,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 380.38,
+      "end": 381.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 383.32,
+      "end": 388.945,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 388.945,
+      "end": 390.445,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 390.445,
+      "end": 391.665,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 392.07,
+      "end": 392.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 392.78,
+      "end": 394.145,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 394.58,
+      "end": 395.705,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 395.705,
+      "end": 397.705,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 397.84999999999997,
+      "end": 398.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 399.47999999999996,
+      "end": 401.615,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 402.25,
+      "end": 403.375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 403.375,
+      "end": 406.845,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 407.26,
+      "end": 412.025,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 412.89,
+      "end": 415.515,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 415.515,
+      "end": 416.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 416.92999999999995,
+      "end": 418.255,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 422.96,
+      "end": 423.835,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 423.9,
+      "end": 424.875,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 425.09999999999997,
+      "end": 428.47499999999997,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 428.47499999999997,
+      "end": 430.72499999999997,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 430.72499999999997,
+      "end": 432.955,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 433.03,
+      "end": 435.555,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 436.12,
+      "end": 437.245,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 437.245,
+      "end": 438.735,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 438.83,
+      "end": 439.535,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 442.38,
+      "end": 443.345,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 443.90999999999997,
+      "end": 444.905,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 445.02,
+      "end": 448.945,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 450.09999999999997,
+      "end": 453.755,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 453.85999999999996,
+      "end": 456.48499999999996,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 456.48499999999996,
+      "end": 457.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 457.75,
+      "end": 458.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 459.64,
+      "end": 461.605,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 462.34999999999997,
+      "end": 462.875,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 462.96999999999997,
+      "end": 465.235,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 465.34,
+      "end": 467.215,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 469.33,
+      "end": 469.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 470.84999999999997,
+      "end": 473.705,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 473.96,
+      "end": 477.255,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 479.66999999999996,
+      "end": 480.325,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 480.98999999999995,
+      "end": 481.385,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 482.44,
+      "end": 484.025,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 485.53,
+      "end": 488.665,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 488.94,
+      "end": 489.985,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 490.48999999999995,
+      "end": 491.295,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 493.17999999999995,
+      "end": 493.965,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 494.94,
+      "end": 495.295,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 495.84,
+      "end": 497.715,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 497.715,
+      "end": 499.275,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 500.54999999999995,
+      "end": 501.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 502.57,
+      "end": 504.665,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 504.77,
+      "end": 507.385,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 507.92999999999995,
+      "end": 511.355,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 511.77,
+      "end": 513.365,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 513.56,
+      "end": 516.705,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 517.0,
+      "end": 518.085,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 518.18,
+      "end": 520.015,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 520.3199999999999,
+      "end": 525.425,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 525.59,
+      "end": 530.9075,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 530.9075,
+      "end": 531.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 532.56,
+      "end": 535.195,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 536.05,
+      "end": 537.825,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 538.31,
+      "end": 538.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 539.12,
+      "end": 540.115,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 540.23,
+      "end": 544.555,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 545.18,
+      "end": 546.865,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 548.9599999999999,
+      "end": 558.525,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 558.68,
+      "end": 563.385,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 563.77,
+      "end": 564.535,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 566.89,
+      "end": 568.805,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 570.79,
+      "end": 571.455,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 574.29,
+      "end": 575.765,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 576.3299999999999,
+      "end": 580.515,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 580.9,
+      "end": 584.565,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 585.0699999999999,
+      "end": 588.845,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 589.55,
+      "end": 590.315,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 590.4,
+      "end": 591.635,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 591.97,
+      "end": 595.835,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 596.25,
+      "end": 596.925,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 597.79,
+      "end": 609.355,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 610.88,
+      "end": 613.215,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 613.9499999999999,
+      "end": 615.715,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 615.9,
+      "end": 617.625,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 617.7099999999999,
+      "end": 625.5849999999999,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 625.5849999999999,
+      "end": 627.955,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 628.25,
+      "end": 629.2375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 629.2375,
+      "end": 630.225,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 630.65,
+      "end": 631.245,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 631.98,
+      "end": 632.835,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 633.01,
+      "end": 636.875,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 637.06,
+      "end": 639.415,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 639.7099999999999,
+      "end": 640.265,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 641.62,
+      "end": 643.405,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 645.0799999999999,
+      "end": 647.275,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 648.49,
+      "end": 649.345,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 649.85,
+      "end": 654.215,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 654.61,
+      "end": 659.485,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 659.485,
+      "end": 661.245,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 661.3199999999999,
+      "end": 662.015,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 662.85,
+      "end": 668.585,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 669.43,
+      "end": 672.955,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 673.14,
+      "end": 675.205,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 676.88,
+      "end": 678.225,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 678.49,
+      "end": 679.695,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 680.1899999999999,
+      "end": 684.195,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 684.97,
+      "end": 689.075,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 689.34,
+      "end": 690.665,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 691.87,
+      "end": 694.195,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 696.84,
+      "end": 700.745,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 701.16,
+      "end": 703.185,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 703.65,
+      "end": 705.305,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 705.38,
+      "end": 708.755,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 709.9399999999999,
+      "end": 711.6675,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 711.6675,
+      "end": 712.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 716.3199999999999,
+      "end": 719.235,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 719.78,
+      "end": 720.595,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 720.8299999999999,
+      "end": 721.325,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 721.97,
+      "end": 723.375,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 724.05,
+      "end": 729.285,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 729.41,
+      "end": 731.155,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 731.6,
+      "end": 734.985,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 735.1899999999999,
+      "end": 736.915,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 737.11,
+      "end": 738.985,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 738.985,
+      "end": 740.425,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 740.6899999999999,
+      "end": 744.855,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 745.1899999999999,
+      "end": 747.375,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 747.72,
+      "end": 750.575,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 750.9,
+      "end": 752.725,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 753.15,
+      "end": 757.535,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 758.74,
+      "end": 761.685,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 761.9499999999999,
+      "end": 762.715,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 762.91,
+      "end": 764.455,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 765.76,
+      "end": 767.415,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 767.6999999999999,
+      "end": 771.425,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 771.87,
+      "end": 772.705,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 776.4599999999999,
+      "end": 779.0849999999999,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 779.0849999999999,
+      "end": 781.135,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 781.22,
+      "end": 783.705,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 783.87,
+      "end": 784.885,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 786.09,
+      "end": 787.725,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 788.26,
+      "end": 789.435,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 789.64,
+      "end": 790.345,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 790.9399999999999,
+      "end": 791.7375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 791.7375,
+      "end": 792.535,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 792.8299999999999,
+      "end": 795.705,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 795.89,
+      "end": 798.025,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 798.91,
+      "end": 802.805,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 802.97,
+      "end": 805.955,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 806.39,
+      "end": 807.865,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 808.14,
+      "end": 809.565,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 810.5699999999999,
+      "end": 812.855,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 814.04,
+      "end": 819.635,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 820.37,
+      "end": 826.675,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 827.17,
+      "end": 828.215,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 828.4599999999999,
+      "end": 829.145,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 830.64,
+      "end": 832.795,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 834.53,
+      "end": 836.395,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 837.68,
+      "end": 838.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 839.25,
+      "end": 841.125,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 841.125,
+      "end": 850.885,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 851.38,
+      "end": 852.605,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 853.6999999999999,
+      "end": 854.625,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 854.9399999999999,
+      "end": 859.275,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 859.5799999999999,
+      "end": 862.525,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 862.8199999999999,
+      "end": 863.845,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 863.9599999999999,
+      "end": 869.425,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 869.65,
+      "end": 872.395,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 873.04,
+      "end": 875.875,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 876.43,
+      "end": 879.805,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 879.805,
+      "end": 880.555,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 880.555,
+      "end": 882.055,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 882.055,
+      "end": 886.555,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 886.555,
+      "end": 892.985,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 893.05,
+      "end": 896.275,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 896.59,
+      "end": 897.595,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 897.9499999999999,
+      "end": 901.135,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 901.5699999999999,
+      "end": 903.195,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 903.3299999999999,
+      "end": 908.985,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 909.52,
+      "end": 910.875,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 910.9599999999999,
+      "end": 911.925,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 912.28,
+      "end": 913.035,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 913.2099999999999,
+      "end": 915.125,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 915.66,
+      "end": 916.835,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 918.4399999999999,
+      "end": 921.285,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 921.5799999999999,
+      "end": 930.9549999999999,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 930.9549999999999,
+      "end": 938.2974999999999,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 938.2974999999999,
+      "end": 939.265,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 939.79,
+      "end": 941.105,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 941.6899999999999,
+      "end": 942.785,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 943.25,
+      "end": 945.575,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 945.77,
+      "end": 949.335,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 949.4399999999999,
+      "end": 951.865,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 952.3,
+      "end": 956.415,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 956.67,
+      "end": 958.275,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 958.42,
+      "end": 960.055,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 960.39,
+      "end": 964.415,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 964.92,
+      "end": 968.225,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 968.43,
+      "end": 973.135,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 973.36,
+      "end": 973.935,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 974.4499999999999,
+      "end": 975.285,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 975.53,
+      "end": 983.365,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 984.12,
+      "end": 985.165,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 986.17,
+      "end": 988.045,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 988.6,
+      "end": 989.265,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 989.6899999999999,
+      "end": 990.325,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 990.5799999999999,
+      "end": 992.615,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 994.17,
+      "end": 994.735,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 994.93,
+      "end": 998.485,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 998.55,
+      "end": 1000.695,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1000.89,
+      "end": 1002.375,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1003.0799999999999,
+      "end": 1004.375,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1005.48,
+      "end": 1006.035,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1007.9,
+      "end": 1009.025,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1009.025,
+      "end": 1009.775,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1009.775,
+      "end": 1010.525,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1010.525,
+      "end": 1011.275,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1011.275,
+      "end": 1014.245,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1020.87,
+      "end": 1021.265,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1022.85,
+      "end": 1023.375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1023.63,
+      "end": 1024.665,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1024.8300000000002,
+      "end": 1025.465,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1025.64,
+      "end": 1026.765,
+      "speaker": "Speaker 04"
+    },
+    {
+      "start": 1026.765,
+      "end": 1032.595,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1032.69,
+      "end": 1034.085,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1035.52,
+      "end": 1037.3175,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1037.3175,
+      "end": 1038.365,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1038.5900000000001,
+      "end": 1038.955,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1039.6100000000001,
+      "end": 1044.485,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1044.9,
+      "end": 1045.335,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1045.49,
+      "end": 1046.125,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1046.92,
+      "end": 1047.395,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1047.8200000000002,
+      "end": 1048.425,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1049.7800000000002,
+      "end": 1050.585,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1053.43,
+      "end": 1054.855,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1056.6100000000001,
+      "end": 1057.445,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1061.0500000000002,
+      "end": 1061.435,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1062.6100000000001,
+      "end": 1063.7350000000001,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1063.7350000000001,
+      "end": 1068.625,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1069.26,
+      "end": 1073.125,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1073.51,
+      "end": 1074.735,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1074.8200000000002,
+      "end": 1077.035,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1077.3500000000001,
+      "end": 1083.195,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1083.71,
+      "end": 1084.595,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1085.02,
+      "end": 1086.155,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1086.21,
+      "end": 1087.045,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1087.27,
+      "end": 1094.175,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1094.71,
+      "end": 1096.015,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1096.16,
+      "end": 1097.415,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1098.2800000000002,
+      "end": 1099.245,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1099.65,
+      "end": 1100.045,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1100.15,
+      "end": 1105.075,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1105.22,
+      "end": 1108.175,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1109.01,
+      "end": 1114.885,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1115.0,
+      "end": 1118.105,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1118.3000000000002,
+      "end": 1122.975,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1123.97,
+      "end": 1128.085,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1128.89,
+      "end": 1130.335,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1130.5800000000002,
+      "end": 1131.155,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1131.3300000000002,
+      "end": 1132.055,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 1132.2,
+      "end": 1133.235,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1133.49,
+      "end": 1138.935,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1139.18,
+      "end": 1142.495,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1142.73,
+      "end": 1143.805,
+      "speaker": "Speaker 03"
+    },
+    {
+      "start": 1143.8600000000001,
+      "end": 1145.625,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1146.4,
+      "end": 1147.505,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 1147.8400000000001,
+      "end": 1149.013375,
+      "speaker": "Speaker 02"
+    }
+  ]
+}

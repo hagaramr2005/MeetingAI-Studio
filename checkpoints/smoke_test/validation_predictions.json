@@ -1,0 +1,22 @@
+{
+  "references": [
+    "Okay well I think we're ready to begin Right my name's Adam Duguid we're here because of real reaction um we have in the",
+    "Ebenezer Ademesoye Would you like me to spell that"
+  ],
+  "hypotheses": [
+    " Okay, well, I think we're ready to begin. Right. My name's Adam Jugud. We're here because of real reaction. We have an",
+    " Ebenezer at Demisoy. Would you like me to support it?"
+  ],
+  "rows": [
+    {
+      "meeting_id": "ES2003a",
+      "reference": "Okay well I think we're ready to begin Right my name's Adam Duguid we're here because of real reaction um we have in the",
+      "hypothesis": " Okay, well, I think we're ready to begin. Right. My name's Adam Jugud. We're here because of real reaction. We have an"
+    },
+    {
+      "meeting_id": "ES2003a",
+      "reference": "Ebenezer Ademesoye Would you like me to spell that",
+      "hypothesis": " Ebenezer at Demisoy. Would you like me to support it?"
+    }
+  ]
+}

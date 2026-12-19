@@ -1,0 +1,70 @@
+[0.00–14.62] Speaker 01: English conversation between two friends
+[15.62–17.66] Speaker 02: Hey James, how are you?
+[18.75–20.23] Speaker 01: Oh my god, Emma
+[20.36–21.29] Speaker 01: I am good
+[21.35–22.14] Speaker 01: How are you?
+[23.24–25.30] Speaker 02: Hey James, how are you?
+[26.41–27.89] Speaker 01: Oh my god, Emma
+[28.02–28.95] Speaker 01: I am good
+[29.01–29.80] Speaker 01: How are you?
+[30.91–32.22] Speaker 02: I am amazing
+[33.31–35.05] Speaker 01: Great! Take the seat
+[35.14–36.63] Speaker 01: This seat is empty
+[37.78–39.09] Speaker 02: I am amazing
+[40.23–41.97] Speaker 01: Great, take the seat
+[42.06–43.55] Speaker 01: This seat is empty
+[44.67–46.53] Speaker 02: Long time, now see?
+[47.64–49.88] Speaker 01: Yeah, been busy with college
+[49.97–51.09] Speaker 01: What about you?
+[52.17–54.03] Speaker 02: Long time, now see
+[55.16–57.40] Speaker 01: Yeah, been busy with college
+[57.48–58.60] Speaker 01: What about you?
+[59.69–62.69] Speaker 02: Same, I have been busy with college too
+[62.76–64.08] Speaker 02: What are you doing now?
+[65.18–67.47] Speaker 01: I just finished my graduation
+[67.54–68.70] Speaker 01: What are you doing?
+[69.79–72.78] Speaker 02: Same, I have been busy with college too
+[72.86–74.17] Speaker 02: What are you doing now?
+[75.27–77.56] Speaker 01: I just finished my graduation
+[77.63–78.78] Speaker 01: What are you doing?
+[79.88–83.14] Speaker 02: I am doing homeopathy at a nearby college
+[84.22–87.31] Speaker 01: That's nice, how come you are on this train today?
+[88.39–91.66] Speaker 02: I am doing homeopathy at a nearby college
+[92.73–95.83] Speaker 01: That's nice, how come you are on this train today?
+[96.93–102.47] Speaker 02: My college is here so I travel every day by this train. How come you are here today?
+[103.58–108.78] Speaker 01: We had our convocation today, so everyone had to come and collect their degree.
+[109.89–115.44] Speaker 02: My college is here so I travel every day by this train. How come you are here today?
+[116.52–121.73] Speaker 01: We had our convocation today, so everyone had to come and collect their degree.
+[122.84–125.14] Speaker 02: Oh! Congratulations!
+[126.24–132.87] Speaker 01: Thank you, I have been traveling by this train throughout my graduation years and it is one of the best trains
+[133.95–136.25] Speaker 02: Oh, congratulations!
+[137.33–143.96] Speaker 01: Thank you, I have been traveling by this train throughout my graduation years and it is one of the best trains
+[145.03–150.32] Speaker 02: Yeah I know, it is always empty, and we always get a seat for ourselves
+[151.41–155.76] Speaker 01: This is the exact reason I used to board this train all the time
+[156.88–162.16] Speaker 02: Yeah I know, it is always empty, and we always get a seat for ourselves
+[163.24–167.59] Speaker 01: This is the exact reason I used to board this train all the time
+[168.73–171.09] Speaker 02: after being tired for the whole day
+[171.15–174.19] Speaker 02: It is a relief to board an empty train
+[175.29–177.12] Speaker 01: I know that feeling, hey
+[177.21–179.06] Speaker 01: What about your homeopathy?
+[179.22–181.46] Speaker 01: When is your course coming to an end?
+[182.58–184.94] Speaker 02: after being tired for the whole day
+[185.00–188.04] Speaker 02: It is a relief to board an empty train
+[189.12–190.97] Speaker 01: I know that feeling, hey
+[191.05–192.91] Speaker 01: What about your homeopathy?
+[193.06–195.29] Speaker 01: When is your course coming to an end?
+[196.38–205.62] Speaker 02: Oh, it is going to take another year. I also have to intern compulsorily and only then I and other students will get a degree.
+[206.71–208.62] Speaker 01: One more year to go
+[209.74–212.44] Speaker 02: Oh, it is going to take another year
+[212.50–219.00] Speaker 02: I also have to in turn, compulsorily, and only then I, and other students, will get a degree.
+[220.09–221.99] Speaker 01: One more year to go
+[223.07–225.12] Speaker 02: Yeah, I hope it goes well
+[226.21–228.43] Speaker 01: Don't worry, it will go well.
+[229.52–231.56] Speaker 02: Yeah, I hope it goes well
+[232.63–234.84] Speaker 01: Don't worry, it will go well.
+[235.93–240.88] Speaker 02: I think the train has reached. It was good meeting you after a long time
+[241.98–249.04] Speaker 01: Yeah, it was nice to see you too. Anyway, we will meet soon, till then, all the best and take care, bye.
+[250.17–255.12] Speaker 02: I think the train has reached. It was good meeting you after a long time
+[256.21–263.26] Speaker 01: Yeah, it was nice to see you too. Anyway, we will meet soon, till then, all the best and take care, bye.
+[264.35–268.33] Speaker 02: Yeah, I'll see you soon, you take care too, bye
+[268.49–273.61] Speaker 01: music

@@ -1,0 +1,443 @@
+{
+  "meeting_id": "demo_audio",
+  "model": "fine_tuned",
+  "asr_model": "openai/whisper-small.en",
+  "duration": 60.0,
+  "sample_rate": 16000,
+  "vad": [
+    {
+      "segment_id": "V00000",
+      "start": 0,
+      "end": 14.615,
+      "duration": 14.615
+    },
+    {
+      "segment_id": "V00001",
+      "start": 15.620000000000001,
+      "end": 17.665,
+      "duration": 2.044999999999998
+    },
+    {
+      "segment_id": "V00002",
+      "start": 18.75,
+      "end": 20.215,
+      "duration": 1.4649999999999999
+    },
+    {
+      "segment_id": "V00003",
+      "start": 20.36,
+      "end": 21.285,
+      "duration": 0.9250000000000007
+    },
+    {
+      "segment_id": "V00004",
+      "start": 21.349999999999998,
+      "end": 22.145,
+      "duration": 0.7950000000000017
+    },
+    {
+      "segment_id": "V00005",
+      "start": 23.24,
+      "end": 25.295,
+      "duration": 2.0550000000000033
+    },
+    {
+      "segment_id": "V00006",
+      "start": 26.41,
+      "end": 27.885,
+      "duration": 1.4750000000000014
+    },
+    {
+      "segment_id": "V00007",
+      "start": 28.02,
+      "end": 28.945,
+      "duration": 0.9250000000000007
+    },
+    {
+      "segment_id": "V00008",
+      "start": 29.009999999999998,
+      "end": 29.805,
+      "duration": 0.7950000000000017
+    },
+    {
+      "segment_id": "V00009",
+      "start": 30.91,
+      "end": 32.215,
+      "duration": 1.3050000000000033
+    },
+    {
+      "segment_id": "V00010",
+      "start": 33.309999999999995,
+      "end": 35.045,
+      "duration": 1.7350000000000065
+    },
+    {
+      "segment_id": "V00011",
+      "start": 35.14,
+      "end": 36.635,
+      "duration": 1.4949999999999974
+    },
+    {
+      "segment_id": "V00012",
+      "start": 37.78,
+      "end": 39.085,
+      "duration": 1.3049999999999997
+    },
+    {
+      "segment_id": "V00013",
+      "start": 40.23,
+      "end": 41.965,
+      "duration": 1.7350000000000065
+    },
+    {
+      "segment_id": "V00014",
+      "start": 42.059999999999995,
+      "end": 43.555,
+      "duration": 1.4950000000000045
+    },
+    {
+      "segment_id": "V00015",
+      "start": 44.67,
+      "end": 46.535,
+      "duration": 1.8649999999999949
+    },
+    {
+      "segment_id": "V00016",
+      "start": 47.64,
+      "end": 49.885,
+      "duration": 2.2449999999999974
+    },
+    {
+      "segment_id": "V00017",
+      "start": 49.97,
+      "end": 51.095,
+      "duration": 1.125
+    },
+    {
+      "segment_id": "V00018",
+      "start": 52.17,
+      "end": 54.035,
+      "duration": 1.8649999999999949
+    },
+    {
+      "segment_id": "V00019",
+      "start": 55.16,
+      "end": 57.395,
+      "duration": 2.2350000000000065
+    },
+    {
+      "segment_id": "V00020",
+      "start": 57.48,
+      "end": 58.605,
+      "duration": 1.125
+    },
+    {
+      "segment_id": "V00021",
+      "start": 59.69,
+      "end": 60.0,
+      "duration": 0.3100000000000023
+    }
+  ],
+  "speaker_turns": [
+    {
+      "start": 0,
+      "end": 9.375,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 9.375,
+      "end": 13.125,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 13.125,
+      "end": 14.615,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 15.620000000000001,
+      "end": 17.665,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 18.75,
+      "end": 20.215,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 20.36,
+      "end": 21.285,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 21.349999999999998,
+      "end": 22.145,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 23.24,
+      "end": 25.295,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 26.41,
+      "end": 27.885,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 28.02,
+      "end": 28.945,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 29.009999999999998,
+      "end": 29.805,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 30.91,
+      "end": 32.215,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 33.309999999999995,
+      "end": 35.045,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 35.14,
+      "end": 36.635,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 37.78,
+      "end": 39.085,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 40.23,
+      "end": 41.965,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 42.059999999999995,
+      "end": 43.555,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 44.67,
+      "end": 46.535,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 47.64,
+      "end": 49.885,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 49.97,
+      "end": 51.095,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 52.17,
+      "end": 54.035,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 55.16,
+      "end": 57.395,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 57.48,
+      "end": 58.605,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 59.69,
+      "end": 60.0,
+      "speaker": "Speaker 02"
+    }
+  ],
+  "segments": [
+    {
+      "start": 0,
+      "end": 14.615,
+      "text": "English conversation between two friends",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 15.620000000000001,
+      "end": 17.665,
+      "text": "Hey James, how are you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 18.75,
+      "end": 20.215,
+      "text": "Oh my god, Emma",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 20.36,
+      "end": 21.285,
+      "text": "I am good",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 21.349999999999998,
+      "end": 22.145,
+      "text": "How are you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 23.24,
+      "end": 25.295,
+      "text": "Hey James, how are you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 26.41,
+      "end": 27.885,
+      "text": "Oh my god, Emma",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 28.02,
+      "end": 28.945,
+      "text": "I am good",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 29.009999999999998,
+      "end": 29.805,
+      "text": "How are you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 30.91,
+      "end": 32.215,
+      "text": "I am amazing",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 33.309999999999995,
+      "end": 35.045,
+      "text": "Great! Take the seat!",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 35.14,
+      "end": 36.635,
+      "text": "This seat is empty",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 37.78,
+      "end": 39.085,
+      "text": "I am amazing",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 40.23,
+      "end": 41.965,
+      "text": "Great, take the seat",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 42.059999999999995,
+      "end": 43.555,
+      "text": "This seat is empty",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 44.67,
+      "end": 46.535,
+      "text": "Long time, now see?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 47.64,
+      "end": 49.885,
+      "text": "Yeah, been busy with college",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 49.97,
+      "end": 51.095,
+      "text": "What about you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 52.17,
+      "end": 54.035,
+      "text": "Long time, now see",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 55.16,
+      "end": 57.395,
+      "text": "Yeah, been busy with college",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 57.48,
+      "end": 58.605,
+      "text": "What about you?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 59.69,
+      "end": 60.0,
+      "text": "say",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk",
+      "speaker": "Speaker 02"
+    }
+  ],
+  "energy_threshold": 0.004355300895402494,
+  "speech_seconds": 44.93500000000002
+}

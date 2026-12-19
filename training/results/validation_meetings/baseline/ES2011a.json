@@ -1,0 +1,2453 @@
+{
+  "signature": {
+    "audio": "130bc4218891a5b4cdbedcd716c94cd062f6ea13b2c19b77fe9d82e4023e1c78",
+    "adapter": null,
+    "protocol": "v3-text-only-greedy-vad15-no-dedup"
+  },
+  "duration": 1113.845375,
+  "segments": [
+    {
+      "start": 0,
+      "end": 1.395,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1.89,
+      "end": 3.265,
+      "text": "When you guys are working on",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 15.040000000000001,
+      "end": 16.475,
+      "text": "Mm-hmm.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 16.74,
+      "end": 17.095,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 17.95,
+      "end": 18.555,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 20.139999999999997,
+      "end": 22.785,
+      "text": "I think we should move that thing into the right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 25.09,
+      "end": 25.855,
+      "text": "Mm.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 27.169999999999998,
+      "end": 28.675,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 29.82,
+      "end": 31.575,
+      "text": "Well, I'm going to say...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 31.939999999999998,
+      "end": 32.455,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 34.26,
+      "end": 35.555,
+      "text": "Here we go.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 37.089999999999996,
+      "end": 40.095,
+      "text": "Welcome everybody.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 41.35,
+      "end": 43.065,
+      "text": "I'm Abigail Claflin.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 43.25,
+      "end": 44.625,
+      "text": "You can call me Abby.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 46.339999999999996,
+      "end": 46.925,
+      "text": "Let's see.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 47.55,
+      "end": 48.445,
+      "text": "PowerPoint.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 48.64,
+      "end": 49.325,
+      "text": "That's not it.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 50.12,
+      "end": 50.685,
+      "text": "There we go.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 50.96,
+      "end": 52.785,
+      "text": "So this is our kickoff.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 53.22,
+      "end": 54.135,
+      "text": "meeting.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 55.46,
+      "end": 56.915,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 58.44,
+      "end": 61.985,
+      "text": "And I guess we should all get acquainted.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 62.08,
+      "end": 64.375,
+      "text": "Should we all introduce ourselves?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 64.97,
+      "end": 66.685,
+      "text": "Hi, I'm Chiara and...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 67.10000000000001,
+      "end": 67.755,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 67.88000000000001,
+      "end": 69.385,
+      "text": "marketing expert.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 70.0,
+      "end": 74.115,
+      "text": "Would you like me to talk about my aims at the moment or would you like me to just...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 74.62,
+      "end": 88.78,
+      "text": "I think we'll get around to that. Just introduction. I forgot to say I'm the project manager, but I figured you all knew that already.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 88.78,
+      "end": 93.145,
+      "text": "I'm Stephanie and I am the user interface designer.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 93.86,
+      "end": 96.435,
+      "text": "I'm Krista and I'm the industrial designer.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 98.17,
+      "end": 99.345,
+      "text": "So.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 99.86,
+      "end": 101.955,
+      "text": "Here's our agenda for today.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 102.15,
+      "end": 104.855,
+      "text": "We're going to do some tool training.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 105.2,
+      "end": 106.795,
+      "text": "project plan and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 106.98,
+      "end": 107.855,
+      "text": "Discuss.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 108.83000000000001,
+      "end": 109.665,
+      "text": "Then close.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 109.81,
+      "end": 110.585,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 110.79,
+      "end": 111.465,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 111.92,
+      "end": 112.875,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 113.28,
+      "end": 114.225,
+      "text": "So.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 115.49000000000001,
+      "end": 127.015,
+      "text": "So our aim is to produce remote control that is original, trendy, and user-friendly. And to do this, we have to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 128.71,
+      "end": 131.105,
+      "text": "There's certain things we have to",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 131.22,
+      "end": 135.645,
+      "text": "consider about functional aspects and conceptual design of the thing.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 135.73000000000002,
+      "end": 136.925,
+      "text": "So.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 137.15,
+      "end": 137.625,
+      "text": "All right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 137.87,
+      "end": 139.045,
+      "text": "Get to that.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 139.44,
+      "end": 140.835,
+      "text": "Oh, there it is, right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 141.18,
+      "end": 145.075,
+      "text": "functional design, conceptual design, and detailed design.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 145.23000000000002,
+      "end": 149.555,
+      "text": "Throughout our next couple of meetings, we'll be covering these things.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 150.73000000000002,
+      "end": 155.025,
+      "text": "So we're going to try out our whiteboard.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 156.93,
+      "end": 157.515,
+      "text": "If",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 157.74,
+      "end": 160.575,
+      "text": "We'll all draw our favorite animal.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 160.79,
+      "end": 161.225,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 161.47,
+      "end": 164.215,
+      "text": "to sum up the characteristics of that animal.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 166.74,
+      "end": 168.985,
+      "text": "So you wanted to draw it and then talk about it or?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 169.14000000000001,
+      "end": 169.845,
+      "text": "Just try it.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 171.98000000000002,
+      "end": 172.865,
+      "text": "I think both.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 173.07,
+      "end": 178.975,
+      "text": "Yeah, both. Who starts? You have to decide who starts a lot of that.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 179.08,
+      "end": 179.695,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 179.93,
+      "end": 180.375,
+      "text": "No.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 180.57,
+      "end": 182.465,
+      "text": "and he volunteers.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 182.65,
+      "end": 187.525,
+      "text": "If anyone know it, they want to draw. I've got to think about it for a second.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 190.82,
+      "end": 197.475,
+      "text": "Does it have to be functional, trendy, and user friendly? I don't think so.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 199.96,
+      "end": 201.305,
+      "text": "Okay, I'll draw one.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 201.48000000000002,
+      "end": 202.455,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 203.32,
+      "end": 205.115,
+      "text": "Make sure I have all of my things here.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 207.52,
+      "end": 208.555,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 209.99,
+      "end": 210.695,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 211.15,
+      "end": 211.825,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 213.34,
+      "end": 214.175,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 218.20000000000002,
+      "end": 219.275,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 220.61,
+      "end": 221.615,
+      "text": "Oh.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 223.16,
+      "end": 224.655,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 225.07,
+      "end": 225.435,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 225.58,
+      "end": 227.045,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 227.23000000000002,
+      "end": 228.345,
+      "text": "Bye.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 228.57,
+      "end": 229.105,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 229.70000000000002,
+      "end": 230.515,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 230.65,
+      "end": 231.365,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 232.23000000000002,
+      "end": 233.565,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 235.53,
+      "end": 235.895,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 236.04,
+      "end": 236.655,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 238.03,
+      "end": 241.895,
+      "text": "Okay, my favorite animal is...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 242.70000000000002,
+      "end": 243.585,
+      "text": "See?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 244.70000000000002,
+      "end": 245.575,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 246.05,
+      "end": 246.465,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 247.98000000000002,
+      "end": 249.385,
+      "text": "Boom.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 249.87,
+      "end": 252.355,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 253.70000000000002,
+      "end": 254.195,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 255.59,
+      "end": 256.765,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 257.12,
+      "end": 258.205,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 261.66999999999996,
+      "end": 262.235,
+      "text": "Oops.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 265.09,
+      "end": 266.445,
+      "text": "A dolphin.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 266.53,
+      "end": 273.495,
+      "text": "Yes! It's like planned dictionary. I guess it has a fin on top too.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 274.46999999999997,
+      "end": 275.185,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 276.40999999999997,
+      "end": 276.845,
+      "text": "KATHRYN",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 278.69,
+      "end": 288.275,
+      "text": "So what characteristics do you like about your animal? I like its tail. I think dolphins are really...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 288.90999999999997,
+      "end": 289.795,
+      "text": "uh",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 290.28,
+      "end": 291.885,
+      "text": "I don't know, they're smart and...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 291.96999999999997,
+      "end": 296.045,
+      "text": "They're cute.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 296.67999999999995,
+      "end": 301.275,
+      "text": "They like swimming, that's cool. They're graceful. They're graceful, yeah. And they're so.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 302.76,
+      "end": 305.905,
+      "text": "Yeah, they're sleek and they look intelligent and...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 306.09999999999997,
+      "end": 307.325,
+      "text": "I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 307.5,
+      "end": 315.745,
+      "text": "Guess it's the whole binocular image. I don't know how intelligent that one looks. Yeah, he doesn't look that smart.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 316.0,
+      "end": 318.265,
+      "text": "I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 318.73999999999995,
+      "end": 321.455,
+      "text": "I think it's cool the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 321.88,
+      "end": 323.005,
+      "text": "the interaction that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 323.07,
+      "end": 324.515,
+      "text": "or the things that the reasons.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 324.87,
+      "end": 326.375,
+      "text": "people seem to like, you know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 326.83,
+      "end": 335.485,
+      "text": "People are sitting on the beach and they're like, oh look, there's dolphins. But they jump around in the water and they're happy.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 337.78999999999996,
+      "end": 341.405,
+      "text": "They're mammals, but they swim.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 342.19,
+      "end": 345.455,
+      "text": "Does anybody else want to draw their animal?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 345.89,
+      "end": 349.455,
+      "text": "I suppose I could draw an animal.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 350.56,
+      "end": 351.615,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 353.2,
+      "end": 354.205,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 354.90999999999997,
+      "end": 356.265,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 356.58,
+      "end": 357.725,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 358.39,
+      "end": 363.475,
+      "text": ".",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 364.78999999999996,
+      "end": 366.285,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 367.28,
+      "end": 367.725,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 368.23999999999995,
+      "end": 369.245,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 371.89,
+      "end": 372.405,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 373.53999999999996,
+      "end": 374.165,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 375.96,
+      "end": 377.375,
+      "text": "Uh oh, there goes the 10.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 377.46999999999997,
+      "end": 378.625,
+      "text": "Phew.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 378.96,
+      "end": 381.255,
+      "text": "It's a cat.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 381.42999999999995,
+      "end": 381.915,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 382.7,
+      "end": 383.625,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 384.02,
+      "end": 384.845,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 385.96999999999997,
+      "end": 389.855,
+      "text": "I don't know, they sleep all day. Easy to draw.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 392.82,
+      "end": 393.215,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 393.87,
+      "end": 402.205,
+      "text": "Do you want to put anything? I don't know. I have a cap as well, but I've got to spare one.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 402.62,
+      "end": 403.825,
+      "text": "I use a spare one.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 404.44,
+      "end": 405.055,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 405.27,
+      "end": 405.735,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 405.79999999999995,
+      "end": 407.235,
+      "text": "but it's harder to draw.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 407.46999999999997,
+      "end": 410.715,
+      "text": "And the pen's dying.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 410.79999999999995,
+      "end": 411.725,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 413.95,
+      "end": 415.185,
+      "text": "Of course.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 415.63,
+      "end": 416.035,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 416.72999999999996,
+      "end": 418.745,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 418.95,
+      "end": 423.385,
+      "text": "I'm not ready. I'm a legs girl, but anyway.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 423.53999999999996,
+      "end": 424.715,
+      "text": "We'll do that.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 424.97999999999996,
+      "end": 426.585,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 427.28,
+      "end": 436.805,
+      "text": "And the main reason is that they're pretty. I think they're very pretty and they go well with the environment and I like the way they run and I used to do horse riding and they're just very",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 436.95,
+      "end": 439.375,
+      "text": "sort of sturdy and nice animals.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 439.63,
+      "end": 442.125,
+      "text": "And I like the way",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 442.97999999999996,
+      "end": 444.725,
+      "text": "they feel sort of under.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 445.41999999999996,
+      "end": 448.065,
+      "text": "under their hand. I think that's pretty much it.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 448.45,
+      "end": 449.335,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 449.94,
+      "end": 451.585,
+      "text": "A little bit, yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 453.35999999999996,
+      "end": 459.765,
+      "text": "This chords",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 460.4,
+      "end": 461.005,
+      "text": "Agra.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 462.58,
+      "end": 463.335,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 463.82,
+      "end": 464.205,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 464.34,
+      "end": 465.505,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 465.60999999999996,
+      "end": 465.985,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 466.31,
+      "end": 467.625,
+      "text": "Ugh.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 467.76,
+      "end": 473.435,
+      "text": "I actually haven't thought of anything yet.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 473.96999999999997,
+      "end": 476.235,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 477.56,
+      "end": 478.525,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 482.01,
+      "end": 482.805,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 484.46999999999997,
+      "end": 484.965,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 486.85999999999996,
+      "end": 490.545,
+      "text": "It's a pig.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 490.72999999999996,
+      "end": 494.875,
+      "text": "So I'm thinking we should design a remote control that's",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 495.17999999999995,
+      "end": 497.495,
+      "text": "Water resistant.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 497.59,
+      "end": 498.925,
+      "text": "strong and furry.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 499.10999999999996,
+      "end": 499.705,
+      "text": "What do you think?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 499.87,
+      "end": 500.225,
+      "text": "Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 500.46999999999997,
+      "end": 500.995,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 501.40999999999997,
+      "end": 505.005,
+      "text": "and furry. Yeah, well, like a cat, you know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 505.06,
+      "end": 508.035,
+      "text": "Textile.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 508.21,
+      "end": 510.755,
+      "text": "Let's put it there.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 510.84999999999997,
+      "end": 512.475,
+      "text": "All right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 512.63,
+      "end": 513.955,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 514.37,
+      "end": 520.465,
+      "text": "You're dragging a... you have a tail. Oh my gosh. This is disastrous.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 520.63,
+      "end": 522.855,
+      "text": "Sorry about that.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 524.4,
+      "end": 529.315,
+      "text": "Okay, so moving on.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 529.88,
+      "end": 534.335,
+      "text": "Our selling price goal is 25 euro.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 535.06,
+      "end": 535.785,
+      "text": "and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 536.13,
+      "end": 538.835,
+      "text": "Profit aim is 50 million euro.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 539.13,
+      "end": 545.515,
+      "text": "So I'm guessing that we're not actually in Scotland, we're in some European country.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 546.5,
+      "end": 551.205,
+      "text": "and we hope to sell this internationally.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 551.34,
+      "end": 555.285,
+      "text": "Sorry, can you just say that what's the what our price goes again?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 555.41,
+      "end": 558.665,
+      "text": "Selling price is 25 euro.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 558.84,
+      "end": 561.255,
+      "text": "Profit aim, 50 million.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 561.89,
+      "end": 562.815,
+      "text": "Hero?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 564.4399999999999,
+      "end": 565.385,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 567.88,
+      "end": 570.135,
+      "text": "How many should we sell then?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 570.54,
+      "end": 575.525,
+      "text": "Anyone a mathematician?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 576.18,
+      "end": 576.565,
+      "text": "move.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 576.93,
+      "end": 577.645,
+      "text": "4 million.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 577.91,
+      "end": 579.225,
+      "text": "2 million for money.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 580.1,
+      "end": 580.595,
+      "text": "I know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 580.75,
+      "end": 582.465,
+      "text": "Well, it's a profit, so...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 583.17,
+      "end": 585.535,
+      "text": "of a profit for each is top 50.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 585.6899999999999,
+      "end": 586.905,
+      "text": "I will do four million.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 590.1,
+      "end": 591.785,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 591.9399999999999,
+      "end": 592.905,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 593.24,
+      "end": 593.695,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 594.51,
+      "end": 595.015,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 595.86,
+      "end": 596.445,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 597.52,
+      "end": 598.775,
+      "text": "It is a lot.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 599.11,
+      "end": 599.595,
+      "text": "Oh.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 600.62,
+      "end": 601.135,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 602.85,
+      "end": 603.345,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 605.06,
+      "end": 606.175,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 607.27,
+      "end": 608.275,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 609.6899999999999,
+      "end": 610.365,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 610.77,
+      "end": 611.855,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 612.0699999999999,
+      "end": 612.885,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 612.9399999999999,
+      "end": 614.195,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 614.34,
+      "end": 618.285,
+      "text": "So that's a 50%.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 619.4599999999999,
+      "end": 620.825,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 621.68,
+      "end": 624.685,
+      "text": "I don't know what these mean because I didn't actually make the slideshow.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 625.84,
+      "end": 633.635,
+      "text": "Experience with remote control. So I guess we have to reflect on our experiences with remote controls to decide what",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 634.66,
+      "end": 635.385,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 635.73,
+      "end": 637.435,
+      "text": "we would like to see.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 637.54,
+      "end": 640.155,
+      "text": "and inconvenient, practical.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 641.31,
+      "end": 642.505,
+      "text": "Nice remote control.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 643.43,
+      "end": 647.895,
+      "text": "So do we have any initial ideas for...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 648.05,
+      "end": 649.185,
+      "text": "how this remote",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 649.54,
+      "end": 651.355,
+      "text": "controls should be designed.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 651.76,
+      "end": 653.435,
+      "text": "or formatted or the.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 653.78,
+      "end": 657.985,
+      "text": "the buttons it should have. I think one thing is that it should be easy to find.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 658.0799999999999,
+      "end": 661.945,
+      "text": "I was thinking that too. I think we should design something that has like a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 662.1899999999999,
+      "end": 663.005,
+      "text": "So you can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 663.31,
+      "end": 664.195,
+      "text": "like somehow like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 664.27,
+      "end": 678.525,
+      "text": "I mean you always know where your TV is so you should have a call button I've always wanted that. You can push a button on the TV. I mean you have it for the portable phone. Yeah, yeah, yeah. So you should have a call button on your television to be able to find your remote control. And even I think a little light.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 678.75,
+      "end": 692.88,
+      "text": "or even maybe a vibrating thing. I don't know, but because it's usually under the sofa. In which case you're going to be, but if it has a sort of signal which isn't only sound, I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 692.88,
+      "end": 698.265,
+      "text": "expensive maybe. I don't, yeah, I mean. Maybe coal is enough, but yeah. But like, I mean.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 699.0699999999999,
+      "end": 706.095,
+      "text": "Just, I mean, like your phone even just has sound. Like it can vibrate, it can light up and make noise and I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 709.04,
+      "end": 709.455,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 710.41,
+      "end": 711.875,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 712.8,
+      "end": 714.975,
+      "text": "What if I had something like, um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 716.16,
+      "end": 718.455,
+      "text": "just like a magnet on the back of it.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 718.93,
+      "end": 720.225,
+      "text": "and you could",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 720.91,
+      "end": 729.365,
+      "text": "I mean, just to have some place to put it besides like a base, you know, like a portable phone has a base. Yeah. Like just to have.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 729.4599999999999,
+      "end": 734.655,
+      "text": "a home for it. Yeah, I mean... Because people just stick it on top of their TV.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 734.89,
+      "end": 743.085,
+      "text": "The point of having a remote is not to have to walk over to the TV. Yeah, that's why it's always in the couch. Yeah, in the couch. I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 743.22,
+      "end": 745.355,
+      "text": "It seems like that would be hard because...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 745.6899999999999,
+      "end": 760.055,
+      "text": "You're not going to be lazy anyway. Maybe we should design couches that have the remote control. Yeah, so the project is now a couch. Even just the thing to attach it to the wall. You know, if you had a thing, a pretty object to attach to the wall, but that would really make it more expensive.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 760.13,
+      "end": 761.545,
+      "text": "But it's only a plastic.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 762.0699999999999,
+      "end": 762.635,
+      "text": "thing.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 763.63,
+      "end": 765.005,
+      "text": "Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 765.42,
+      "end": 766.175,
+      "text": "Something like that.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 766.4599999999999,
+      "end": 773.655,
+      "text": "Do you think it needs to be bigger to not lose? Or is that not the actor?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 773.88,
+      "end": 775.905,
+      "text": "And, and us.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 776.0,
+      "end": 777.255,
+      "text": "other than you need to.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 777.53,
+      "end": 780.495,
+      "text": "Not huge, but definitely not.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 780.9399999999999,
+      "end": 784.205,
+      "text": "It can't be that hard to put some kind of a noise.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 784.5799999999999,
+      "end": 787.785,
+      "text": "on it.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 788.14,
+      "end": 788.765,
+      "text": "thing.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 789.0,
+      "end": 789.505,
+      "text": "you know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 789.72,
+      "end": 804.695,
+      "text": "I don't know. Or make it mobile so it runs around. Come find you. I'm sure we could do that for 25 years.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 805.81,
+      "end": 810.475,
+      "text": "Okay, so what do we think this remote control should be?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 811.99,
+      "end": 813.605,
+      "text": "Five minutes.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 814.01,
+      "end": 815.365,
+      "text": "All right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 815.84,
+      "end": 816.945,
+      "text": "Let me see what we have left.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 818.72,
+      "end": 819.675,
+      "text": "I also think that",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 820.1999999999999,
+      "end": 826.875,
+      "text": "I shouldn't have too many buttons because I hate that one. I have too many buttons. I mean, I know it has to have enough functions, but like.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 827.37,
+      "end": 827.885,
+      "text": "I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 828.0699999999999,
+      "end": 834.495,
+      "text": "You just have like 8,000 buttons and you're like, you never use half the time.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 834.6,
+      "end": 838.895,
+      "text": "might be a little fancy, but what if it had like a little screen?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 839.15,
+      "end": 844.665,
+      "text": "It has less buttons, but it still has all the functions. That would be cool. Like the way mobile phone does. Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 845.5,
+      "end": 846.575,
+      "text": "I mean, it just seems like",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 846.66,
+      "end": 848.445,
+      "text": "So you could like...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 848.85,
+      "end": 857.925,
+      "text": "Like if you have, I don't know if you have satellite, if you have 100 channels, you can, the way you do on your radio, that you, what do you call it? Yeah, but you can program.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 858.18,
+      "end": 860.125,
+      "text": "so you can program like your favorite channels.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 860.84,
+      "end": 863.055,
+      "text": "So like if you had a",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 863.1999999999999,
+      "end": 866.925,
+      "text": "Would you have the screen on the thing or would you have it on the tele transmitting the screen?",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 866.99,
+      "end": 871.205,
+      "text": "That's something we could decide. I guess they would go together somehow. I don't know.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 871.31,
+      "end": 872.135,
+      "text": "Because",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 872.25,
+      "end": 873.325,
+      "text": "I don't know if it's...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 873.86,
+      "end": 879.315,
+      "text": "It's expensive. If you use the tele screen, because the tele is already a screen.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 879.59,
+      "end": 880.565,
+      "text": "then you can",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 880.76,
+      "end": 885.275,
+      "text": "have a programming function, really easy, sort of arrow up and down.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 885.42,
+      "end": 888.205,
+      "text": "on the remote and then use the Talios screen.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 889.6899999999999,
+      "end": 892.195,
+      "text": "But, um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 892.76,
+      "end": 899.235,
+      "text": "I'm thinking for sure something like not it's not on the button, but it's telling you what to do Yeah",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 900.75,
+      "end": 901.395,
+      "text": "Mmm.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 901.5699999999999,
+      "end": 902.985,
+      "text": "It's like you see those.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 903.17,
+      "end": 911.825,
+      "text": "You know, people, I'm thinking of like celebrity cribs kind of things when like they have all those these things at their house, you know, their entire house is so electronic.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 912.0,
+      "end": 914.335,
+      "text": "and they have this one master control that...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 914.5,
+      "end": 915.725,
+      "text": "And it's like a hand-holding.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 916.12,
+      "end": 919.625,
+      "text": "turns on everything sort of control and it has like a screen and like...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 920.09,
+      "end": 922.795,
+      "text": "So I think it should be possible to have some kind of a screen.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 922.86,
+      "end": 923.465,
+      "text": "No.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 924.0,
+      "end": 927.245,
+      "text": "It must be too expensive though.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 927.34,
+      "end": 930.505,
+      "text": "But like mobile phones have screens.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 930.6899999999999,
+      "end": 931.585,
+      "text": "Yeah, that's true.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 931.86,
+      "end": 934.605,
+      "text": "We have to remember our budget is 12.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 935.0799999999999,
+      "end": 936.815,
+      "text": "1254.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 936.97,
+      "end": 938.765,
+      "text": "to actually make the device.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 940.5799999999999,
+      "end": 947.385,
+      "text": "Well, I guess we have to get to that later. We have to see how much that would be. We can find out.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 947.5,
+      "end": 951.065,
+      "text": "Probably on the internet.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 951.62,
+      "end": 952.135,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 952.84,
+      "end": 953.545,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 953.86,
+      "end": 959.655,
+      "text": "Yeah, and the other thing you said that thing about robust and water.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 960.17,
+      "end": 966.285,
+      "text": "What was the word? Furry? Oh, I resist.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 966.36,
+      "end": 969.635,
+      "text": "Good feel. Tucked. Tucked.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 969.91,
+      "end": 971.395,
+      "text": "Good talk, Tofil.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 971.5,
+      "end": 974.465,
+      "text": "Maybe something doesn't make your hands sweat a lot.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 974.54,
+      "end": 976.875,
+      "text": "Yeah, that's quite annoying.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 977.09,
+      "end": 978.075,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 978.93,
+      "end": 979.375,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 980.66,
+      "end": 988.695,
+      "text": "Maybe just like a simple thing to have a clip of it. Like, so you can clip it to your... Yeah. Like, that's another...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 989.13,
+      "end": 989.525,
+      "text": "Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 989.63,
+      "end": 989.985,
+      "text": "clip.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 990.47,
+      "end": 991.415,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 991.5699999999999,
+      "end": 992.485,
+      "text": "Ugh.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 993.3299999999999,
+      "end": 995.205,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 995.47,
+      "end": 996.125,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 997.5799999999999,
+      "end": 998.505,
+      "text": "Umm...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 999.27,
+      "end": 1001.495,
+      "text": "We should probably start wrapping up.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1001.63,
+      "end": 1005.155,
+      "text": "We've got some initial ideas that we can all look into.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1005.38,
+      "end": 1006.055,
+      "text": "um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1006.88,
+      "end": 1011.625,
+      "text": "and come up with some new ones for the next meeting which will be in another 30 minutes.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1012.4399999999999,
+      "end": 1013.285,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1014.9,
+      "end": 1015.645,
+      "text": "So.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1017.3,
+      "end": 1017.755,
+      "text": "Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1018.16,
+      "end": 1018.875,
+      "text": "the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1019.81,
+      "end": 1030.795,
+      "text": "industrial designer. What does that stand for? It's going to be looking more into the working design so I guess you'd be looking at some of the things we discussed about screen and",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1031.3200000000002,
+      "end": 1032.075,
+      "text": "Um...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1032.23,
+      "end": 1033.205,
+      "text": "That sort of...",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1033.76,
+      "end": 1034.225,
+      "text": "thing.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1035.23,
+      "end": 1035.985,
+      "text": "the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1037.3700000000001,
+      "end": 1043.555,
+      "text": "What is that? UI? That's me. What does it stand for again? User Interface Design.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1044.1200000000001,
+      "end": 1045.735,
+      "text": "So that's going to be.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1046.39,
+      "end": 1047.085,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1047.72,
+      "end": 1051.365,
+      "text": "I guess that maybe the working design",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1051.5,
+      "end": 1052.105,
+      "text": "has",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1052.16,
+      "end": 1054.275,
+      "text": "also to do with like the physical.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1054.39,
+      "end": 1055.575,
+      "text": "If you like to.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1055.88,
+      "end": 1059.875,
+      "text": "The way it looks and the structure. Yeah.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1060.7900000000002,
+      "end": 1063.715,
+      "text": "What is technical functions? Exactly, I don't really know what.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1063.8100000000002,
+      "end": 1066.905,
+      "text": "I guess you'd have to find out.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1067.0600000000002,
+      "end": 1073.035,
+      "text": "It says on that email. It was in the email. I just don't really... I wrote down what mine was.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1074.19,
+      "end": 1078.345,
+      "text": "It said... What effect should the thing... should it have? Okay.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1078.64,
+      "end": 1085.045,
+      "text": "All right. Yeah, like in working design. OK. Be a medium between you and the talent. Yeah. All right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1085.46,
+      "end": 1088.085,
+      "text": "and how it works. Okay, all right, I'm on task.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1088.16,
+      "end": 1089.075,
+      "text": "and the",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1089.2800000000002,
+      "end": 1096.235,
+      "text": "M-A, what is this? Marketing. Marketing, right.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1096.7900000000002,
+      "end": 1099.555,
+      "text": "So we'll be working on the user requirements.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1099.7800000000002,
+      "end": 1100.385,
+      "text": "Um",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1101.21,
+      "end": 1101.835,
+      "text": "Thank you.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1102.18,
+      "end": 1105.265,
+      "text": "Yeah, okay. So I guess that wraps it up.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1106.52,
+      "end": 1110.665,
+      "text": "I'll see you all in 30 minutes.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    },
+    {
+      "start": 1112.93,
+      "end": 1113.845375,
+      "text": "I just did.",
+      "language": "en",
+      "timestamp_resolution": "vad_chunk"
+    }
+  ]
+}

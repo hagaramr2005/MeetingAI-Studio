@@ -1,0 +1,16 @@
+{
+  "adapter_sha": "cc79b26b42cb24bb9014958f97d102e77bd4a4013a4f10a063c97783e042d95b",
+  "validation_sha": "1a5d0a7f9872b5f9ec92ef0aa62bab589da45fbd67e34985da98e6b4e18a3238",
+  "predictions": [
+    {
+      "meeting_id": "ES2003a",
+      "reference": "Okay well I think we're ready to begin Right my name's Adam Duguid we're here because of real reaction um we have in the",
+      "hypothesis": " Okay, well, I think we're ready to begin. Right. My name's Adam Jugud. We're here because of real reaction. We have an"
+    },
+    {
+      "meeting_id": "ES2003a",
+      "reference": "Ebenezer Ademesoye Would you like me to spell that",
+      "hypothesis": " Ebenezer at Demisoy. Would you like me to support it?"
+    }
+  ]
+}

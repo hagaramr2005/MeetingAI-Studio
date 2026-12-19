@@ -1,0 +1,287 @@
+[0.30–7.05] Speaker 02: um
+[7.16–21.95] Speaker 03: Are we, we're not allowed to dim the lights so everyone can see that a bit better? Yeah. Okay. That's fine.
+[21.95–23.82] Speaker 03: Am I supposed to be standing up there?
+[24.09–26.95] Speaker 04: So we've got both of these clipped on
+[28.78–36.38] Speaker 04: Is she gonna answer me? Yeah I've got it Right both of you Okay
+[36.63–38.23] Speaker 02: you
+[39.19–40.84] Speaker 02: .
+[41.36–43.77] Speaker 01: Good
+[44.81–45.99] Speaker 02: uh
+[47.07–48.38] Speaker 02: Yes
+[48.55–51.85] Speaker 04: Gee, this is gonna fall off if it doesn't
+[51.99–53.28] Speaker 01: Okay, but uh
+[53.54–53.97] Speaker 02: you
+[54.14–55.70] Speaker 02: you
+[56.30–57.16] Speaker 02: you
+[58.07–59.24] Speaker 02: you
+[60.10–60.55] Speaker 02: .
+[60.79–61.53] Speaker 02: you
+[62.27–62.63] Speaker 02: you
+[63.38–64.50] Speaker 01: yepyepyep
+[64.77–65.42] Speaker 02: uh
+[65.98–67.94] Speaker 01: Mm-hmm
+[68.05–68.89] Speaker 02: you
+[69.31–71.25] Speaker 02: you
+[71.39–71.91] Speaker 02: Okay
+[72.49–73.33] Speaker 02: you
+[74.13–75.33] Speaker 02: you
+[75.57–76.83] Speaker 02: you
+[77.88–78.95] Speaker 02: you
+[79.42–80.16] Speaker 02: hmm
+[80.40–87.31] Speaker 03: Okay Hello everybody Hi I'm Sarah the project manager
+[87.82–93.33] Speaker 03: and this is our first meeting surprisingly enough okay this is our agenda
+[93.47–94.70] Speaker 03: Um
+[95.34–96.47] Speaker 01: We
+[96.59–97.23] Speaker 01: Well
+[97.34–99.94] Speaker 03: do some stuff get to know each other a bit better
+[100.02–103.75] Speaker 03: feel more comfortable with each other um then we'll go
+[104.19–105.42] Speaker 03: do tool training
+[105.48–107.56] Speaker 03: Talk about the project plan
+[108.17–110.22] Speaker 03: discuss our own ideas and everything
+[110.41–115.78] Speaker 03: um and we've got 25 minutes to do that as far as I can understand
+[116.54–121.11] Speaker 03: Now we're developing a remote control which you probably already know
+[121.31–122.22] Speaker 03: Um
+[122.28–124.39] Speaker 03: We want it to be original
+[124.73–128.02] Speaker 03: something that's people haven't thought of it's not out in the shop
+[128.71–131.84] Speaker 03: um trendy appealing to a wide market
+[131.96–132.34] Speaker 02: that
+[132.61–135.04] Speaker 03: You know, not a hunk of metal
+[135.45–136.75] Speaker 03: and user friendly
+[137.01–138.44] Speaker 03: Granny's to kids
+[139.23–141.69] Speaker 03: maybe even pooches should be able to use it
+[142.58–143.46] Speaker 03: Okay
+[143.78–146.13] Speaker 03: um first is the functional design
+[146.19–146.78] Speaker 03: Um
+[146.88–148.94] Speaker 03: This is where we all go off and do our individual work
+[149.53–156.06] Speaker 03: um what needs need to be fulfilled by the product um what effects the product has to have
+[156.58–158.57] Speaker 03: and how it's actually going to do that
+[159.33–161.03] Speaker 03: um conceptual design
+[161.74–164.13] Speaker 03: what we're thinking how it's gonna go
+[164.28–167.74] Speaker 03: and then the detailed design how we're actually gonna put it into practice and make it work
+[170.31–170.94] Speaker 01: Okay
+[171.20–171.75] Speaker 02: Right
+[171.96–172.66] Speaker 03: we're gonna
+[172.77–174.16] Speaker 03: practice with the pens
+[174.43–179.04] Speaker 03: and draw our favorite animal on the whiteboard I'll go first
+[179.35–185.90] Speaker 03: and sum up the characteristics of that animal so
+[187.43–189.75] Speaker 03: Okay
+[189.85–192.96] Speaker 03: I'll leave space for everyone else um
+[194.75–195.57] Speaker 02: you
+[198.94–199.84] Speaker 02: you
+[203.00–203.91] Speaker 02: you
+[206.74–208.00] Speaker 02: you
+[210.18–211.16] Speaker 02: you
+[213.87–215.00] Speaker 02: you
+[217.41–218.47] Speaker 02: you
+[221.08–222.09] Speaker 02: you
+[224.52–225.66] Speaker 02: you
+[227.99–229.06] Speaker 02: you
+[231.01–232.01] Speaker 02: you
+[234.15–234.88] Speaker 02: you
+[237.85–238.53] Speaker 02: you
+[242.31–244.41] Speaker 03: We're running out of glue
+[245.89–246.57] Speaker 02: you
+[246.86–247.47] Speaker 03: Okay
+[247.82–251.57] Speaker 03: I'm not gonna ask you to guess I'm going to tell you that's supposed to be a tiger
+[253.73–257.19] Speaker 03: And I see them as majestic
+[257.29–257.68] Speaker 02: Thank you
+[257.73–258.71] Speaker 02: Mm hmm
+[259.81–260.61] Speaker 03: and
+[261.27–262.86] Speaker 03: independent
+[265.06–266.83] Speaker 03: And
+[268.68–269.11] Speaker 02: pride
+[269.30–270.19] Speaker 02: you
+[272.22–272.69] Speaker 02: No
+[272.84–274.20] Speaker 03: who would like to go next
+[274.95–279.06] Speaker 01: okay
+[279.12–281.14] Unknown Speaker: got
+[282.15–282.65] Speaker 02: Subs by www.zeoranger.co.uk
+[282.90–283.56] Speaker 02: you
+[284.20–286.71] Speaker 01: Where did this come from?
+[287.62–291.40] Speaker 01: There you go, pal. Oh, yep. There you go. Thank you.
+[292.05–293.13] Speaker 02: Okay
+[293.24–296.60] Speaker 01: uh maybe you can guess what I'm trying to make
+[298.41–299.76] Speaker 02: .
+[303.08–303.88] Speaker 02: you
+[303.99–304.69] Speaker 02: you
+[306.16–308.01] Speaker 04: A kind of dog
+[308.21–309.00] Speaker 02: .
+[309.09–310.33] Speaker 01: Yep
+[310.74–311.55] Speaker 02: you
+[313.11–315.52] Speaker 01: It's actually sitting so
+[315.63–321.88] Speaker 01: Sorry? It's sitting, it's not standing Okay, I see it as one thing, it's very supportive
+[322.17–322.94] Speaker 02: you
+[324.02–330.85] Speaker 01: It's your best friend in your you can talk to a dog it can be a best friend it doesn't discriminate between you based on what you are
+[330.93–332.43] Speaker 01: Second it's
+[333.31–334.38] Speaker 01: Loyal
+[335.44–338.51] Speaker 01: and third thing its got intuition
+[340.51–349.69] Speaker 01: means dogs can some sometimes make out between a thief and a person so basically these are the three unique features I think belong to a dog
+[350.10–352.38] Speaker 01: Okay, thank you, thank you.
+[352.65–355.61] Speaker 01: Yeah okay
+[356.03–360.76] Speaker 04: Sorry Please, please leave me a space at the bottom I'm little Oh right
+[360.84–367.85] Speaker 01: Standing on a chair Well since you guys have chosen the ones I wanted to do Okay Has to go for something a bit random
+[368.73–369.83] Speaker 02: you
+[369.91–370.42] Speaker 02: you
+[370.65–384.49] Speaker 01: And also my drawing skill isn't that great Well as you can see the quality of the work today is um I think it's outstandingly good Yeah yeah Okay now I'm gonna have to change what it was originally gonna be because that looks like a beak now so
+[385.63–387.12] Speaker 02: you
+[388.19–388.98] Speaker 02: you
+[389.06–390.35] Speaker 02: you
+[390.76–392.85] Speaker 04: Crocodile
+[393.59–408.14] Speaker 01: Yeah it can be a crocodile it can be a crocodile but it was it was in at first firstly it was an attempt at a T-Rex and then it sort of changed into a pelican but it can be a croc
+[410.51–411.64] Speaker 02: you
+[413.20–414.08] Speaker 02: you
+[414.42–415.94] Speaker 02: uh
+[417.25–417.95] Speaker 02: Thank you
+[418.03–419.50] Speaker 02: you
+[420.05–425.32] Speaker 01: That's lovelyYeah and uh I'll have to think on the spot of uh things that it is
+[425.84–426.64] Speaker 01: Um
+[427.93–428.87] Speaker 01: uh
+[428.98–430.21] Speaker 01: scary
+[431.01–431.70] Speaker 02: you
+[432.41–434.56] Speaker 01: uh strong
+[434.67–435.14] Speaker 02: you
+[436.53–438.40] Speaker 02: you
+[438.51–442.81] Speaker 01: Yeah that's about it and I think uh Okay
+[443.07–446.68] Speaker 04: I'm-I'm very impressed with your artistic skills, mines are dreadful
+[447.52–451.76] Speaker 04: Oops this is now coming apart Let me just put the top in
+[451.95–452.61] Speaker 02: you
+[453.25–456.25] Speaker 04: I hope that clicks in I'll just I'll hold it on
+[456.43–457.35] Speaker 02: Okay
+[457.87–459.12] Speaker 04: Oops Oh dear
+[459.40–460.69] Speaker 04: What happened there?
+[461.05–462.07] Speaker 03: technical help
+[462.64–463.21] Speaker 02: you
+[465.32–470.38] Speaker 04: hopefully that'll stay on two-handed version okay uh
+[470.52–470.88] Speaker 02: Subs by www.zeoranger.co.uk
+[472.28–473.27] Speaker 02: you
+[474.32–478.95] Speaker 04: Again this is off the top of my head I was gonna do a big cat too um
+[479.35–484.12] Speaker 04: Oh dear, it doesn't look like what I want it to be
+[484.21–484.80] Speaker 02: you
+[486.99–488.00] Speaker 01: uh
+[488.69–492.24] Speaker 04: It's not a vampire bat honestly
+[492.81–494.83] Speaker 04: uh and somewhere there's a body behind
+[496.33–496.85] Speaker 02: you
+[497.17–511.04] Speaker 04: Okay That's my dreadful that's the worst yeah That's meant to be an eagle Right Not a seagull You can tell it's a flying animal Could have been a seagull I never thought of a seagull An eagle um again I'm thinking on my feet goodness
+[511.34–514.22] Speaker 04: I suppose they're all so independent I'd put that one down again
+[515.67–516.62] Speaker 01: da-dum
+[517.82–518.75] Speaker 04: um
+[519.78–526.07] Speaker 04: They're good at golf Indepen- Indepen- Indepen-dent, right? Did you say they're good at golf? Yeah Are they? Yeah Yeah Eagle
+[526.16–531.20] Speaker 04: Oh There you go Oh right okay I'm not good at gold I'd say they're quite free spirited
+[531.78–533.38] Speaker 04: flying around everywhere
+[534.13–534.50] Speaker 02: you
+[535.49–536.68] Speaker 04: doing their own thing
+[536.90–537.74] Speaker 02: you
+[538.26–540.67] Speaker 02: Okay
+[541.36–542.84] Speaker 04: And uh
+[543.67–545.71] Speaker 04: Birds of prey, aren't they? Oh dear
+[545.99–549.75] Speaker 04: Intrepid Intrepid
+[552.49–553.03] Speaker 02: you
+[553.38–556.39] Speaker 04: There we go. Hope that pen's gonna be okay.
+[556.71–557.75] Speaker 02: you
+[558.47–559.88] Speaker 02: but
+[560.13–561.66] Speaker 03: Okay
+[561.82–563.75] Speaker 03: That was fun
+[563.86–571.88] Speaker 03: Right um finance wise we've got uh selling price at 25 euros which I don't actually know what
+[572.14–573.72] Speaker 03: That isn't potent at all
+[574.37–575.70] Speaker 01: Any ideas?
+[576.27–578.33] Speaker 01: 17.4 something like that
+[578.64–583.00] Speaker 01: 1.4 euro would make a pound or something yeah yeah same
+[583.73–588.04] Speaker 01: Yeah about 17 17 pounds okay that's expensive
+[588.33–597.63] Speaker 03: should we be making notes with this we can just refer to this later come on i think so yeah i think i'd be able to um pull that up or i could have it in the shared folder or something having said that though if you want to get one of those
+[598.00–600.08] Speaker 01: the the ones on the market at the moment they're still
+[600.19–600.82] Speaker 01: thereabout
+[600.92–602.10] Speaker 01: 20 pounds anyway
+[603.25–607.66] Speaker 01: right yeah we have to buy one
+[607.98–618.16] Speaker 04: So I suppose later it depends if we want to undercut the price or or is it going to make our product look a cheapy cheapy option Yeah um production costs at 1250 so Okay
+[618.31–619.61] Speaker 01: Pretty huge margin Half
+[620.12–622.82] Speaker 03: of the selling prices yeah taken out by
+[622.93–623.50] Speaker 01: building it
+[623.76–625.00] Speaker 03: um
+[625.10–629.48] Speaker 03: and profit aim is 15 million euros which is a
+[630.28–632.12] Unknown Speaker: in our first year y-yes
+[632.40–633.11] Speaker 03: um
+[633.16–633.71] Speaker 02: yeah
+[633.93–635.98] Speaker 03: I presume so mmhmm
+[636.34–637.14] Speaker 01: Um
+[637.51–645.72] Speaker 04: You've got market range international and you did say earlier it's got to be um accessible and usable by sort of all age groups just
+[646.07–652.38] Speaker 04: we're not focusing on business market any particular thing it's everyone user friendly to everyone okay
+[652.83–658.15] Speaker 03: Big target group Yes, yes I don't think we have to I don't think it's a case of
+[658.34–659.27] Speaker 03: worrying about
+[659.46–661.54] Speaker 03: different languages and things like that
+[661.72–663.83] Speaker 03: No Um making that key point
+[664.31–668.79] Speaker 03: just that it's going to be in the international market like Australia, America, things like that
+[669.59–670.54] Speaker 03: Okay
+[674.04–675.00] Speaker 02: you
+[675.11–677.64] Speaker 03: What are your experiences with remote controls?
+[678.62–681.46] Speaker 03: I mean I've got we got um
+[681.90–685.01] Speaker 03: we had three videos a TV and a
+[685.25–685.73] Speaker 01: Sorry
+[685.88–686.48] Speaker 03: um
+[686.74–696.36] Speaker 03: thing all set up so we got one of the universal remote controls um that you program each of your things into but that kept losing
+[696.53–704.57] Speaker 03: the signals so we'd have to reprogram it every now and again I think it was quite cheapy as well yeah so that might have had something to do with it but that was quite good the fact that you could
+[705.11–710.95] Speaker 01: You saw the ones in the second didn't have six remote controls in the front you want to integrate everything into one like
+[711.16–717.02] Speaker 04: Yeah Okay My experience has only been being given the remote control with the object I buy
+[717.09–729.55] Speaker 04: not doing any tampering with it in programming using it to program TV or videos and things but basically on off volume up and down channel one two that basic functions I don't think I could go any further with it
+[730.42–737.96] Speaker 04: than that so I suppose it's got to be something usable by someone like me as well yeah the main that's the main stuff anyway I mean
+[738.55–742.75] Speaker 03: and you don't want to I hate I hate looking at a control
+[742.92–756.98] Speaker 03: and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that and symbols that you don't necessarily understand symbols you're meant to understand that you don't
+[756.98–761.71] Speaker 03: When they're when you've got the main things on the front of it
+[761.77–764.57] Speaker 03: and a section opens up or something
+[764.64–765.41] Speaker 01: to the
+[765.52–769.36] Speaker 03: Other functions when you can do sound or options kind of
+[770.02–776.16] Speaker 03: recording things like that inside it mm-hmm because it doesn't make when you pick it up it doesn't make it really complicated to look at
+[777.04–778.74] Speaker 03: obvious what you're doing
+[778.93–793.34] Speaker 04: Um Actually that just raises a point I wonder what our design people think but you know on a mobile phone you can press a key and it gives you a menu it's got a menu display I wonder if incorporating that into the design of a remote control might be useful so you've got a little
+[793.34–803.62] Speaker 01: LCD display Right I was thinking on the same lines you instead of having too many buttons and make it complicated for the user may maybe have an LCD display or something like that like a mobile
+[803.71–811.59] Speaker 01: with menus and with menus yeah and if it's somewhat similar to what you have on mobile phone people might find it easier to browse in Navigad also yeah
+[811.71–814.90] Speaker 03: Maybe What about the older generation? What about granny and grandad?
+[816.09–823.50] Speaker 03: Um My grad can answer his mobile phone But he couldn't even dream of texting or something like that
+[823.72–834.17] Speaker 04: Can he program his remote controller or is he basic with that too? I don't think they tape things Yeah Right My granddad's actually better than me using teletext so Right
+[834.24–848.49] Speaker 04: So that's a problem regardless of any design modifications you you come up with yeah that's going to be a problem anyway with the older generation perhaps and that's another issue how we tackle that Well it just needs to be as long as it's so self intuitive and you can
+[848.83–849.66] Speaker 01: can work out
+[850.92–853.38] Speaker 01: Why everything's doing because I'm in menus
+[854.27–854.95] Speaker 01: on
+[855.12–855.88] Speaker 01: sovni
+[856.18–862.77] Speaker 01: phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do
+[863.12–863.62] Speaker 02: Mm-hmm
+[864.22–865.80] Speaker 03: I don't know I don't know how
+[866.19–869.75] Speaker 03: I don't like the you know the new phones that kind of got a Windows base
+[869.84–871.82] Speaker 03: Oh yeah Running system
+[872.11–872.68] Speaker 02: Mmhmm
+[872.86–875.78] Speaker 03: I find it really confusing I kept getting lost
+[875.84–879.54] Speaker 03: in the phone I did I have not got a new one but um my friend got a new one
+[879.76–883.26] Speaker 03: I was trying to do things with it and I just kept getting lost but
+[884.30–888.18] Speaker 01: That's just meYeah I don't I don't know how for
+[888.47–891.68] Speaker 01: 25 or 12 euros 50 how much were
+[892.16–895.14] Speaker 01: excellent screen you could get you'd have to so
+[895.27–905.00] Speaker 04: Keep it down to um black and white LCD thing anyway Is it possible that for the older generation you could have like an extra button that you press for large print like you do in large print books
+[905.24–907.71] Speaker 04: opposite displays left on the screen
+[908.20–912.67] Speaker 04: It displays less on the screen but as long as they can read it that's the main thing Yeah
+[913.13–915.04] Speaker 03: Oh what bank
+[915.14–916.41] Speaker 03: Kind of a Jew
+[916.71–921.67] Speaker 03: function in that you've got the basic buttons just for your play volume
+[921.80–924.14] Speaker 03: program things
+[924.21–938.41] Speaker 03: And also and then a menu to go into with obvious pictures, obvious symbols and that's where you control recording and things like that The other thing is just tacking into mobile phones
+[938.41–947.15] Speaker 04: design features again you could have a flip top remote control so that when you flip over the top your screen is you can have a bigger screen in the flip over
+[947.81–950.40] Speaker 03: I think that's a cost thing I don't
+[950.65–959.28] Speaker 01: yeah I don't know how much we're gonna know by it might save a bit of space it's instead of looking bulky it might look small yeah but it might have cost implications
+[959.42–966.09] Speaker 04: And there's no reason we need to make it look as fashionable and stylish as a mobile phone it can still be lightweight plastic you know
+[966.14–967.86] Speaker 04: something that's easily molded and
+[968.25–978.53] Speaker 03: Produced Sorry I'm trading on your territory guys Right okay we've got half an hour before the next meeting so we're all gonna go off and do our individual things
+[978.73–980.05] Speaker 03: Um
+[980.67–983.07] Speaker 03: I think that's probably about it
+[983.38–987.12] Speaker 03: and then we'll come back in the ease again yeah and I get to do another
+[987.46–989.60] Speaker 03: Fantastic PowerPoint presentation
+[989.69–992.11] Speaker 01: Just a quick thing about the um
+[992.89–997.15] Speaker 01: by what you're saying about the it doesn't doesn't need to be fashionable the
+[997.25–1001.37] Speaker 01: So if I had a quick look at the company website and it's like the
+[1001.99–1013.09] Speaker 01: the uh we put the fashion into electronics ah right okay so I think I think the whole design thing might be but sure I mean you don't you yeah you can still have plastic in it look
+[1013.56–1024.47] Speaker 04: quite good but yeah i mean it doesn't have to be that you know but that was my main point we do have to use metal i don't know if using plastic does make it cheaper i presume it would yeah i would yeah probably yeah
+[1024.97–1031.28] Speaker 03: I mean the sky remote controls and everything they're kind of molded and look a bit different and the tally west remote controls are
+[1031.42–1034.84] Speaker 03: silver plastic which looks a bit smarter
+[1035.11–1035.70] Speaker 02: So
+[1035.77–1038.48] Speaker 04: Yeah I guess that's definitely okay
+[1038.57–1039.20] Speaker 03: Okay
+[1039.65–1040.17] Speaker 03: So
+[1040.58–1044.43] Speaker 03: Let's break it up there Okay Okay So see you in half an hour
+[1045.11–1049.35] Speaker 04: Do we go back to our room? Thanks, Joanna Yeah

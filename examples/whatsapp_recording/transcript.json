@@ -1,0 +1,750 @@
+{
+  "meeting_id": "AUD-20261218-WA0072",
+  "model": "multilingual",
+  "asr_model": "openai/whisper-base",
+  "duration": 128.182875,
+  "sample_rate": 16000,
+  "vad": [
+    {
+      "segment_id": "V00000",
+      "start": 0.77,
+      "end": 2.575,
+      "duration": 1.8050000000000002
+    },
+    {
+      "segment_id": "V00001",
+      "start": 4.65,
+      "end": 6.065,
+      "duration": 1.415
+    },
+    {
+      "segment_id": "V00002",
+      "start": 7.4,
+      "end": 10.545,
+      "duration": 3.1449999999999996
+    },
+    {
+      "segment_id": "V00003",
+      "start": 10.6,
+      "end": 11.595,
+      "duration": 0.995000000000001
+    },
+    {
+      "segment_id": "V00004",
+      "start": 13.780000000000001,
+      "end": 16.205,
+      "duration": 2.424999999999997
+    },
+    {
+      "segment_id": "V00005",
+      "start": 17.84,
+      "end": 20.585,
+      "duration": 2.745000000000001
+    },
+    {
+      "segment_id": "V00006",
+      "start": 22.7,
+      "end": 25.065,
+      "duration": 2.365000000000002
+    },
+    {
+      "segment_id": "V00007",
+      "start": 26.979999999999997,
+      "end": 28.165,
+      "duration": 1.1850000000000023
+    },
+    {
+      "segment_id": "V00008",
+      "start": 29.729999999999997,
+      "end": 32.725,
+      "duration": 2.9950000000000045
+    },
+    {
+      "segment_id": "V00009",
+      "start": 34.48,
+      "end": 36.335,
+      "duration": 1.855000000000004
+    },
+    {
+      "segment_id": "V00010",
+      "start": 38.03,
+      "end": 41.055,
+      "duration": 3.0249999999999986
+    },
+    {
+      "segment_id": "V00011",
+      "start": 42.94,
+      "end": 46.325,
+      "duration": 3.385000000000005
+    },
+    {
+      "segment_id": "V00012",
+      "start": 48.32,
+      "end": 52.305,
+      "duration": 3.9849999999999994
+    },
+    {
+      "segment_id": "V00013",
+      "start": 54.36,
+      "end": 56.865,
+      "duration": 2.5050000000000026
+    },
+    {
+      "segment_id": "V00014",
+      "start": 58.48,
+      "end": 60.695,
+      "duration": 2.2150000000000034
+    },
+    {
+      "segment_id": "V00015",
+      "start": 62.55,
+      "end": 65.345,
+      "duration": 2.7950000000000017
+    },
+    {
+      "segment_id": "V00016",
+      "start": 67.65,
+      "end": 70.495,
+      "duration": 2.844999999999999
+    },
+    {
+      "segment_id": "V00017",
+      "start": 72.19000000000001,
+      "end": 73.485,
+      "duration": 1.2949999999999875
+    },
+    {
+      "segment_id": "V00018",
+      "start": 75.02000000000001,
+      "end": 77.875,
+      "duration": 2.8549999999999898
+    },
+    {
+      "segment_id": "V00019",
+      "start": 79.52000000000001,
+      "end": 81.615,
+      "duration": 2.0949999999999847
+    },
+    {
+      "segment_id": "V00020",
+      "start": 83.13000000000001,
+      "end": 83.895,
+      "duration": 0.7649999999999864
+    },
+    {
+      "segment_id": "V00021",
+      "start": 84.15,
+      "end": 87.115,
+      "duration": 2.964999999999989
+    },
+    {
+      "segment_id": "V00022",
+      "start": 88.89,
+      "end": 91.415,
+      "duration": 2.5250000000000057
+    },
+    {
+      "segment_id": "V00023",
+      "start": 93.18,
+      "end": 94.285,
+      "duration": 1.1049999999999898
+    },
+    {
+      "segment_id": "V00024",
+      "start": 94.66000000000001,
+      "end": 95.065,
+      "duration": 0.4049999999999869
+    },
+    {
+      "segment_id": "V00025",
+      "start": 95.48,
+      "end": 97.535,
+      "duration": 2.0549999999999926
+    },
+    {
+      "segment_id": "V00026",
+      "start": 99.12,
+      "end": 100.095,
+      "duration": 0.9749999999999943
+    },
+    {
+      "segment_id": "V00027",
+      "start": 101.59,
+      "end": 103.585,
+      "duration": 1.9949999999999903
+    },
+    {
+      "segment_id": "V00028",
+      "start": 103.85000000000001,
+      "end": 106.145,
+      "duration": 2.2949999999999875
+    },
+    {
+      "segment_id": "V00029",
+      "start": 108.37,
+      "end": 110.925,
+      "duration": 2.5549999999999926
+    },
+    {
+      "segment_id": "V00030",
+      "start": 112.54,
+      "end": 115.145,
+      "duration": 2.6049999999999898
+    },
+    {
+      "segment_id": "V00031",
+      "start": 116.75,
+      "end": 119.315,
+      "duration": 2.5649999999999977
+    },
+    {
+      "segment_id": "V00032",
+      "start": 120.33000000000001,
+      "end": 121.645,
+      "duration": 1.3149999999999835
+    },
+    {
+      "segment_id": "V00033",
+      "start": 122.61,
+      "end": 124.005,
+      "duration": 1.394999999999996
+    },
+    {
+      "segment_id": "V00034",
+      "start": 125.35000000000001,
+      "end": 126.735,
+      "duration": 1.384999999999991
+    }
+  ],
+  "speaker_turns": [
+    {
+      "start": 0.77,
+      "end": 2.575,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 4.65,
+      "end": 6.065,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 7.4,
+      "end": 10.545,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 10.6,
+      "end": 11.595,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 13.780000000000001,
+      "end": 16.205,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 17.84,
+      "end": 20.585,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 22.7,
+      "end": 25.065,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 26.979999999999997,
+      "end": 28.165,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 29.729999999999997,
+      "end": 32.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 34.48,
+      "end": 36.335,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 38.03,
+      "end": 41.055,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 42.94,
+      "end": 46.325,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 48.32,
+      "end": 52.305,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 54.36,
+      "end": 56.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 58.48,
+      "end": 60.695,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 62.55,
+      "end": 65.345,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 67.65,
+      "end": 70.495,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 72.19000000000001,
+      "end": 73.485,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 75.02000000000001,
+      "end": 77.875,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 79.52000000000001,
+      "end": 81.615,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 83.13000000000001,
+      "end": 83.895,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 84.15,
+      "end": 87.115,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 88.89,
+      "end": 91.415,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 93.18,
+      "end": 94.285,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 94.66000000000001,
+      "end": 95.065,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 95.48,
+      "end": 97.535,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 99.12,
+      "end": 100.095,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 101.59,
+      "end": 103.585,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 103.85000000000001,
+      "end": 106.145,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 108.37,
+      "end": 110.925,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 112.54,
+      "end": 115.145,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 116.75,
+      "end": 119.315,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 120.33000000000001,
+      "end": 121.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 122.61,
+      "end": 124.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 125.35000000000001,
+      "end": 126.735,
+      "speaker": "Speaker 01"
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.77,
+      "end": 2.575,
+      "text": "الدرسر رابع عشر",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 4.65,
+      "end": 6.050000000000001,
+      "text": "البحث عن بيت",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 7.4,
+      "end": 10.4,
+      "text": "وصل محمد الطالب العراقي",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 10.6,
+      "end": 11.595,
+      "text": "إلى عمان",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 13.780000000000001,
+      "end": 16.16,
+      "text": "ثم بدأ بالبحث عن بيت",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 17.84,
+      "end": 20.54,
+      "text": "فذهاب إلى المكتب العقاري",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 22.7,
+      "end": 25.0,
+      "text": "أنا أبحث عن بيت جيد",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 26.979999999999997,
+      "end": 28.119999999999997,
+      "text": "بيكلي سورور",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 29.729999999999997,
+      "end": 32.61,
+      "text": "Halt auch die beiden Kabieren am Sagerern.",
+      "language": "de",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "de",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 34.48,
+      "end": 36.335,
+      "text": "وما هي مواصفاته",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 38.03,
+      "end": 41.03,
+      "text": "أريد بيتا صغيرا ومفروشاً",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 42.94,
+      "end": 46.325,
+      "text": "فيه هاتف وحاسوب وطلفاز",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 48.32,
+      "end": 52.26,
+      "text": "ويقع في منطقة هذه أتن وجميلة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 54.36,
+      "end": 56.86,
+      "text": "يوجد بيطون قريبون منهنا",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 58.48,
+      "end": 60.68,
+      "text": "ويقعوا في منطقة عبدون",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 62.55,
+      "end": 65.25,
+      "text": "وحيا من تقاط جميلة وحدعة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 67.65,
+      "end": 70.49000000000001,
+      "text": "محمد والموظفة في البي",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 72.19000000000001,
+      "end": 73.485,
+      "text": "هذا هو البعض",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 75.02000000000001,
+      "end": 77.875,
+      "text": "ويتكونا من غرفة أو من واحدة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 79.52000000000001,
+      "end": 81.52000000000001,
+      "text": "وغرفة جلوس وحمام",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 83.13000000000001,
+      "end": 83.83000000000001,
+      "text": "ومتبخ",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 84.15,
+      "end": 87.115,
+      "text": "وفيها هاتف وحسوب وطلفاز",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 88.89,
+      "end": 91.41,
+      "text": "وتدفعة مركزية وتكيف",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 93.18,
+      "end": 94.285,
+      "text": "كم إيجاره",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 94.66000000000001,
+      "end": 95.065,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 95.48,
+      "end": 97.48,
+      "text": "مئة وطسونة دينورة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 99.12,
+      "end": 100.02000000000001,
+      "text": "يا إلهي",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 101.59,
+      "end": 103.585,
+      "text": "مئة وثعون ديناراً",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 103.85000000000001,
+      "end": 106.145,
+      "text": "هذا غالج الدنيا أنيسة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 108.37,
+      "end": 110.87,
+      "text": "هذه هي المنطقة تجميلة جداً",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 112.54,
+      "end": 115.04,
+      "text": "وفيها مكتبة كبيرة جدا",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 116.75,
+      "end": 119.25,
+      "text": "¿Uamar casuntis de arllón o madresa ton?",
+      "language": "es",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "es",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 120.33000000000001,
+      "end": 121.645,
+      "text": "ومركزوا أمنين",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 122.61,
+      "end": 124.005,
+      "text": "ومتاع مكسيرة",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 125.35000000000001,
+      "end": 126.69000000000001,
+      "text": "توقلنا على الله",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    }
+  ],
+  "energy_threshold": 0.019914556289270784,
+  "speech_seconds": 74.83499999999987
+}

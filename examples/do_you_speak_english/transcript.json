@@ -1,0 +1,2659 @@
+{
+  "meeting_id": "Learn_Arabic_Arabic_in_3_Minutes_Do_you_speak_English_MP3_160K_1",
+  "model": "multilingual",
+  "asr_model": "openai/whisper-base",
+  "duration": 313.549,
+  "sample_rate": 16000,
+  "vad": [
+    {
+      "segment_id": "V00000",
+      "start": 1.96,
+      "end": 2.365,
+      "duration": 0.40500000000000025
+    },
+    {
+      "segment_id": "V00001",
+      "start": 3.46,
+      "end": 12.955,
+      "duration": 9.495000000000001
+    },
+    {
+      "segment_id": "V00002",
+      "start": 13.290000000000001,
+      "end": 16.045,
+      "duration": 2.755000000000001
+    },
+    {
+      "segment_id": "V00003",
+      "start": 16.189999999999998,
+      "end": 18.155,
+      "duration": 1.9650000000000034
+    },
+    {
+      "segment_id": "V00004",
+      "start": 18.439999999999998,
+      "end": 21.845,
+      "duration": 3.405000000000001
+    },
+    {
+      "segment_id": "V00005",
+      "start": 23.029999999999998,
+      "end": 26.975,
+      "duration": 3.945000000000004
+    },
+    {
+      "segment_id": "V00006",
+      "start": 27.24,
+      "end": 28.345,
+      "duration": 1.1050000000000004
+    },
+    {
+      "segment_id": "V00007",
+      "start": 28.79,
+      "end": 30.615,
+      "duration": 1.8249999999999993
+    },
+    {
+      "segment_id": "V00008",
+      "start": 30.709999999999997,
+      "end": 32.675,
+      "duration": 1.9649999999999999
+    },
+    {
+      "segment_id": "V00009",
+      "start": 32.92,
+      "end": 34.625,
+      "duration": 1.7049999999999983
+    },
+    {
+      "segment_id": "V00010",
+      "start": 34.839999999999996,
+      "end": 36.045,
+      "duration": 1.2050000000000054
+    },
+    {
+      "segment_id": "V00011",
+      "start": 36.53,
+      "end": 39.595,
+      "duration": 3.0649999999999977
+    },
+    {
+      "segment_id": "V00012",
+      "start": 39.91,
+      "end": 41.225,
+      "duration": 1.3150000000000048
+    },
+    {
+      "segment_id": "V00013",
+      "start": 41.809999999999995,
+      "end": 44.105,
+      "duration": 2.2950000000000017
+    },
+    {
+      "segment_id": "V00014",
+      "start": 44.19,
+      "end": 46.105,
+      "duration": 1.9149999999999991
+    },
+    {
+      "segment_id": "V00015",
+      "start": 46.19,
+      "end": 48.115,
+      "duration": 1.9250000000000043
+    },
+    {
+      "segment_id": "V00016",
+      "start": 48.54,
+      "end": 53.845,
+      "duration": 5.305
+    },
+    {
+      "segment_id": "V00017",
+      "start": 54.01,
+      "end": 55.575,
+      "duration": 1.5650000000000048
+    },
+    {
+      "segment_id": "V00018",
+      "start": 56.43,
+      "end": 58.325,
+      "duration": 1.8950000000000031
+    },
+    {
+      "segment_id": "V00019",
+      "start": 58.66,
+      "end": 61.745,
+      "duration": 3.085000000000001
+    },
+    {
+      "segment_id": "V00020",
+      "start": 62.19,
+      "end": 64.255,
+      "duration": 2.0649999999999977
+    },
+    {
+      "segment_id": "V00021",
+      "start": 64.43,
+      "end": 66.005,
+      "duration": 1.5749999999999886
+    },
+    {
+      "segment_id": "V00022",
+      "start": 66.27000000000001,
+      "end": 66.905,
+      "duration": 0.6349999999999909
+    },
+    {
+      "segment_id": "V00023",
+      "start": 67.09,
+      "end": 71.445,
+      "duration": 4.35499999999999
+    },
+    {
+      "segment_id": "V00024",
+      "start": 71.98,
+      "end": 73.685,
+      "duration": 1.7049999999999983
+    },
+    {
+      "segment_id": "V00025",
+      "start": 73.75,
+      "end": 75.295,
+      "duration": 1.5450000000000017
+    },
+    {
+      "segment_id": "V00026",
+      "start": 75.78,
+      "end": 78.685,
+      "duration": 2.905000000000001
+    },
+    {
+      "segment_id": "V00027",
+      "start": 79.39,
+      "end": 80.875,
+      "duration": 1.4849999999999994
+    },
+    {
+      "segment_id": "V00028",
+      "start": 81.33000000000001,
+      "end": 83.805,
+      "duration": 2.4749999999999943
+    },
+    {
+      "segment_id": "V00029",
+      "start": 83.97,
+      "end": 85.145,
+      "duration": 1.1749999999999972
+    },
+    {
+      "segment_id": "V00030",
+      "start": 85.2,
+      "end": 85.935,
+      "duration": 0.7349999999999994
+    },
+    {
+      "segment_id": "V00031",
+      "start": 86.13000000000001,
+      "end": 87.845,
+      "duration": 1.7149999999999892
+    },
+    {
+      "segment_id": "V00032",
+      "start": 87.96000000000001,
+      "end": 88.825,
+      "duration": 0.8649999999999949
+    },
+    {
+      "segment_id": "V00033",
+      "start": 89.2,
+      "end": 91.395,
+      "duration": 2.194999999999993
+    },
+    {
+      "segment_id": "V00034",
+      "start": 91.45,
+      "end": 95.415,
+      "duration": 3.9650000000000034
+    },
+    {
+      "segment_id": "V00035",
+      "start": 95.91000000000001,
+      "end": 100.545,
+      "duration": 4.634999999999991
+    },
+    {
+      "segment_id": "V00036",
+      "start": 100.79,
+      "end": 101.735,
+      "duration": 0.9449999999999932
+    },
+    {
+      "segment_id": "V00037",
+      "start": 102.03,
+      "end": 104.955,
+      "duration": 2.924999999999997
+    },
+    {
+      "segment_id": "V00038",
+      "start": 105.26,
+      "end": 105.995,
+      "duration": 0.7349999999999994
+    },
+    {
+      "segment_id": "V00039",
+      "start": 106.32000000000001,
+      "end": 107.865,
+      "duration": 1.5449999999999875
+    },
+    {
+      "segment_id": "V00040",
+      "start": 109.03,
+      "end": 111.235,
+      "duration": 2.2049999999999983
+    },
+    {
+      "segment_id": "V00041",
+      "start": 111.34,
+      "end": 112.055,
+      "duration": 0.7150000000000034
+    },
+    {
+      "segment_id": "V00042",
+      "start": 112.35000000000001,
+      "end": 113.615,
+      "duration": 1.2649999999999864
+    },
+    {
+      "segment_id": "V00043",
+      "start": 113.68,
+      "end": 114.305,
+      "duration": 0.625
+    },
+    {
+      "segment_id": "V00044",
+      "start": 114.43,
+      "end": 115.775,
+      "duration": 1.3449999999999989
+    },
+    {
+      "segment_id": "V00045",
+      "start": 116.0,
+      "end": 119.695,
+      "duration": 3.694999999999993
+    },
+    {
+      "segment_id": "V00046",
+      "start": 120.19000000000001,
+      "end": 124.765,
+      "duration": 4.574999999999989
+    },
+    {
+      "segment_id": "V00047",
+      "start": 124.9,
+      "end": 125.645,
+      "duration": 0.7449999999999903
+    },
+    {
+      "segment_id": "V00048",
+      "start": 126.13000000000001,
+      "end": 127.675,
+      "duration": 1.5449999999999875
+    },
+    {
+      "segment_id": "V00049",
+      "start": 127.94,
+      "end": 131.005,
+      "duration": 3.0649999999999977
+    },
+    {
+      "segment_id": "V00050",
+      "start": 131.6,
+      "end": 133.365,
+      "duration": 1.7650000000000148
+    },
+    {
+      "segment_id": "V00051",
+      "start": 133.45000000000002,
+      "end": 134.255,
+      "duration": 0.8049999999999784
+    },
+    {
+      "segment_id": "V00052",
+      "start": 134.53,
+      "end": 136.745,
+      "duration": 2.2150000000000034
+    },
+    {
+      "segment_id": "V00053",
+      "start": 136.8,
+      "end": 137.635,
+      "duration": 0.8349999999999795
+    },
+    {
+      "segment_id": "V00054",
+      "start": 138.36,
+      "end": 140.645,
+      "duration": 2.2849999999999966
+    },
+    {
+      "segment_id": "V00055",
+      "start": 140.8,
+      "end": 142.165,
+      "duration": 1.3649999999999807
+    },
+    {
+      "segment_id": "V00056",
+      "start": 142.45000000000002,
+      "end": 143.315,
+      "duration": 0.8649999999999807
+    },
+    {
+      "segment_id": "V00057",
+      "start": 143.56,
+      "end": 147.995,
+      "duration": 4.435000000000002
+    },
+    {
+      "segment_id": "V00058",
+      "start": 148.72,
+      "end": 153.815,
+      "duration": 5.094999999999999
+    },
+    {
+      "segment_id": "V00059",
+      "start": 154.08,
+      "end": 157.305,
+      "duration": 3.2249999999999943
+    },
+    {
+      "segment_id": "V00060",
+      "start": 157.46,
+      "end": 159.625,
+      "duration": 2.164999999999992
+    },
+    {
+      "segment_id": "V00061",
+      "start": 159.76000000000002,
+      "end": 161.795,
+      "duration": 2.034999999999968
+    },
+    {
+      "segment_id": "V00062",
+      "start": 162.1,
+      "end": 165.315,
+      "duration": 3.2150000000000034
+    },
+    {
+      "segment_id": "V00063",
+      "start": 165.85,
+      "end": 167.705,
+      "duration": 1.8550000000000182
+    },
+    {
+      "segment_id": "V00064",
+      "start": 167.87,
+      "end": 171.015,
+      "duration": 3.144999999999982
+    },
+    {
+      "segment_id": "V00065",
+      "start": 171.54,
+      "end": 173.025,
+      "duration": 1.4850000000000136
+    },
+    {
+      "segment_id": "V00066",
+      "start": 173.39000000000001,
+      "end": 174.005,
+      "duration": 0.6149999999999807
+    },
+    {
+      "segment_id": "V00067",
+      "start": 174.13,
+      "end": 175.305,
+      "duration": 1.1750000000000114
+    },
+    {
+      "segment_id": "V00068",
+      "start": 176.01000000000002,
+      "end": 177.355,
+      "duration": 1.3449999999999704
+    },
+    {
+      "segment_id": "V00069",
+      "start": 177.66,
+      "end": 182.375,
+      "duration": 4.715000000000003
+    },
+    {
+      "segment_id": "V00070",
+      "start": 183.29,
+      "end": 186.275,
+      "duration": 2.9850000000000136
+    },
+    {
+      "segment_id": "V00071",
+      "start": 186.86,
+      "end": 187.605,
+      "duration": 0.7449999999999761
+    },
+    {
+      "segment_id": "V00072",
+      "start": 187.70000000000002,
+      "end": 188.375,
+      "duration": 0.674999999999983
+    },
+    {
+      "segment_id": "V00073",
+      "start": 188.84,
+      "end": 189.795,
+      "duration": 0.9549999999999841
+    },
+    {
+      "segment_id": "V00074",
+      "start": 190.41,
+      "end": 191.525,
+      "duration": 1.115000000000009
+    },
+    {
+      "segment_id": "V00075",
+      "start": 191.69,
+      "end": 192.385,
+      "duration": 0.6949999999999932
+    },
+    {
+      "segment_id": "V00076",
+      "start": 192.95000000000002,
+      "end": 194.165,
+      "duration": 1.214999999999975
+    },
+    {
+      "segment_id": "V00077",
+      "start": 195.1,
+      "end": 198.065,
+      "duration": 2.9650000000000034
+    },
+    {
+      "segment_id": "V00078",
+      "start": 198.46,
+      "end": 199.195,
+      "duration": 0.7349999999999852
+    },
+    {
+      "segment_id": "V00079",
+      "start": 199.29,
+      "end": 199.925,
+      "duration": 0.6350000000000193
+    },
+    {
+      "segment_id": "V00080",
+      "start": 200.05,
+      "end": 200.735,
+      "duration": 0.6850000000000023
+    },
+    {
+      "segment_id": "V00081",
+      "start": 201.42000000000002,
+      "end": 202.175,
+      "duration": 0.7549999999999955
+    },
+    {
+      "segment_id": "V00082",
+      "start": 202.24,
+      "end": 203.775,
+      "duration": 1.5349999999999966
+    },
+    {
+      "segment_id": "V00083",
+      "start": 204.03,
+      "end": 205.205,
+      "duration": 1.1750000000000114
+    },
+    {
+      "segment_id": "V00084",
+      "start": 205.4,
+      "end": 207.875,
+      "duration": 2.4749999999999943
+    },
+    {
+      "segment_id": "V00085",
+      "start": 208.53,
+      "end": 209.245,
+      "duration": 0.7150000000000034
+    },
+    {
+      "segment_id": "V00086",
+      "start": 209.52,
+      "end": 212.075,
+      "duration": 2.5549999999999784
+    },
+    {
+      "segment_id": "V00087",
+      "start": 212.14000000000001,
+      "end": 213.625,
+      "duration": 1.4849999999999852
+    },
+    {
+      "segment_id": "V00088",
+      "start": 214.13,
+      "end": 216.995,
+      "duration": 2.865000000000009
+    },
+    {
+      "segment_id": "V00089",
+      "start": 217.28,
+      "end": 218.785,
+      "duration": 1.5049999999999955
+    },
+    {
+      "segment_id": "V00090",
+      "start": 219.29,
+      "end": 220.855,
+      "duration": 1.5649999999999977
+    },
+    {
+      "segment_id": "V00091",
+      "start": 221.20000000000002,
+      "end": 222.865,
+      "duration": 1.664999999999992
+    },
+    {
+      "segment_id": "V00092",
+      "start": 223.34,
+      "end": 225.415,
+      "duration": 2.0749999999999886
+    },
+    {
+      "segment_id": "V00093",
+      "start": 225.65,
+      "end": 226.285,
+      "duration": 0.6349999999999909
+    },
+    {
+      "segment_id": "V00094",
+      "start": 226.39000000000001,
+      "end": 228.465,
+      "duration": 2.0749999999999886
+    },
+    {
+      "segment_id": "V00095",
+      "start": 229.06,
+      "end": 234.755,
+      "duration": 5.694999999999993
+    },
+    {
+      "segment_id": "V00096",
+      "start": 234.86,
+      "end": 235.665,
+      "duration": 0.8049999999999784
+    },
+    {
+      "segment_id": "V00097",
+      "start": 235.94,
+      "end": 237.565,
+      "duration": 1.625
+    },
+    {
+      "segment_id": "V00098",
+      "start": 237.74,
+      "end": 240.585,
+      "duration": 2.844999999999999
+    },
+    {
+      "segment_id": "V00099",
+      "start": 240.69,
+      "end": 242.875,
+      "duration": 2.1850000000000023
+    },
+    {
+      "segment_id": "V00100",
+      "start": 243.34,
+      "end": 246.155,
+      "duration": 2.8149999999999977
+    },
+    {
+      "segment_id": "V00101",
+      "start": 246.21,
+      "end": 247.895,
+      "duration": 1.6850000000000023
+    },
+    {
+      "segment_id": "V00102",
+      "start": 248.03,
+      "end": 249.155,
+      "duration": 1.125
+    },
+    {
+      "segment_id": "V00103",
+      "start": 249.27,
+      "end": 250.525,
+      "duration": 1.2549999999999955
+    },
+    {
+      "segment_id": "V00104",
+      "start": 251.20000000000002,
+      "end": 254.675,
+      "duration": 3.4749999999999943
+    },
+    {
+      "segment_id": "V00105",
+      "start": 254.85,
+      "end": 257.065,
+      "duration": 2.2150000000000034
+    },
+    {
+      "segment_id": "V00106",
+      "start": 257.31,
+      "end": 258.665,
+      "duration": 1.3550000000000182
+    },
+    {
+      "segment_id": "V00107",
+      "start": 259.02,
+      "end": 261.105,
+      "duration": 2.0850000000000364
+    },
+    {
+      "segment_id": "V00108",
+      "start": 261.22999999999996,
+      "end": 262.675,
+      "duration": 1.44500000000005
+    },
+    {
+      "segment_id": "V00109",
+      "start": 263.12,
+      "end": 264.965,
+      "duration": 1.8449999999999704
+    },
+    {
+      "segment_id": "V00110",
+      "start": 265.46,
+      "end": 268.355,
+      "duration": 2.8950000000000387
+    },
+    {
+      "segment_id": "V00111",
+      "start": 268.46,
+      "end": 271.695,
+      "duration": 3.2350000000000136
+    },
+    {
+      "segment_id": "V00112",
+      "start": 272.25,
+      "end": 276.725,
+      "duration": 4.475000000000023
+    },
+    {
+      "segment_id": "V00113",
+      "start": 276.88,
+      "end": 278.295,
+      "duration": 1.4150000000000205
+    },
+    {
+      "segment_id": "V00114",
+      "start": 278.83,
+      "end": 280.145,
+      "duration": 1.3149999999999977
+    },
+    {
+      "segment_id": "V00115",
+      "start": 280.34999999999997,
+      "end": 282.085,
+      "duration": 1.7350000000000136
+    },
+    {
+      "segment_id": "V00116",
+      "start": 282.25,
+      "end": 284.625,
+      "duration": 2.375
+    },
+    {
+      "segment_id": "V00117",
+      "start": 284.84,
+      "end": 287.005,
+      "duration": 2.1650000000000205
+    },
+    {
+      "segment_id": "V00118",
+      "start": 287.25,
+      "end": 290.245,
+      "duration": 2.9950000000000045
+    },
+    {
+      "segment_id": "V00119",
+      "start": 290.32,
+      "end": 292.595,
+      "duration": 2.275000000000034
+    },
+    {
+      "segment_id": "V00120",
+      "start": 293.28999999999996,
+      "end": 296.995,
+      "duration": 3.705000000000041
+    },
+    {
+      "segment_id": "V00121",
+      "start": 297.27,
+      "end": 300.425,
+      "duration": 3.1550000000000296
+    },
+    {
+      "segment_id": "V00122",
+      "start": 300.60999999999996,
+      "end": 303.075,
+      "duration": 2.465000000000032
+    },
+    {
+      "segment_id": "V00123",
+      "start": 303.44,
+      "end": 312.845,
+      "duration": 9.40500000000003
+    }
+  ],
+  "speaker_turns": [
+    {
+      "start": 1.96,
+      "end": 2.365,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 3.46,
+      "end": 8.335,
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 8.335,
+      "end": 12.955,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 13.290000000000001,
+      "end": 16.045,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 16.189999999999998,
+      "end": 18.155,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 18.439999999999998,
+      "end": 21.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 23.029999999999998,
+      "end": 26.975,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 27.24,
+      "end": 28.345,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 28.79,
+      "end": 30.615,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 30.709999999999997,
+      "end": 32.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 32.92,
+      "end": 34.625,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 34.839999999999996,
+      "end": 36.045,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 36.53,
+      "end": 39.595,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 39.91,
+      "end": 41.225,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 41.809999999999995,
+      "end": 44.105,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 44.19,
+      "end": 46.105,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 46.19,
+      "end": 48.115,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 48.54,
+      "end": 53.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 54.01,
+      "end": 55.575,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 56.43,
+      "end": 58.325,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 58.66,
+      "end": 61.745,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 62.19,
+      "end": 64.255,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 64.43,
+      "end": 66.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 66.27000000000001,
+      "end": 66.905,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 67.09,
+      "end": 71.445,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 71.98,
+      "end": 73.685,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 73.75,
+      "end": 75.295,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 75.78,
+      "end": 78.685,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 79.39,
+      "end": 80.875,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 81.33000000000001,
+      "end": 83.805,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 83.97,
+      "end": 85.145,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 85.2,
+      "end": 85.935,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 86.13000000000001,
+      "end": 87.845,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 87.96000000000001,
+      "end": 88.825,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 89.2,
+      "end": 91.395,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 91.45,
+      "end": 95.415,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 95.91000000000001,
+      "end": 100.545,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 100.79,
+      "end": 101.735,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 102.03,
+      "end": 104.955,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 105.26,
+      "end": 105.995,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 106.32000000000001,
+      "end": 107.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 109.03,
+      "end": 111.235,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 111.34,
+      "end": 112.055,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 112.35000000000001,
+      "end": 113.615,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 113.68,
+      "end": 114.305,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 114.43,
+      "end": 115.775,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 116.0,
+      "end": 119.695,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 120.19000000000001,
+      "end": 124.765,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 124.9,
+      "end": 125.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 126.13000000000001,
+      "end": 127.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 127.94,
+      "end": 131.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 131.6,
+      "end": 133.365,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 133.45000000000002,
+      "end": 134.255,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 134.53,
+      "end": 136.745,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 136.8,
+      "end": 137.635,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 138.36,
+      "end": 140.645,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 140.8,
+      "end": 142.165,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 142.45000000000002,
+      "end": 143.315,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 143.56,
+      "end": 147.995,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 148.72,
+      "end": 153.815,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 154.08,
+      "end": 157.305,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 157.46,
+      "end": 159.625,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 159.76000000000002,
+      "end": 161.795,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 162.1,
+      "end": 165.315,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 165.85,
+      "end": 167.705,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 167.87,
+      "end": 171.015,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 171.54,
+      "end": 173.025,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 173.39000000000001,
+      "end": 174.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 174.13,
+      "end": 175.305,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 176.01000000000002,
+      "end": 177.355,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 177.66,
+      "end": 182.375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 183.29,
+      "end": 186.275,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 186.86,
+      "end": 187.605,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 187.70000000000002,
+      "end": 188.375,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 188.84,
+      "end": 189.795,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 190.41,
+      "end": 191.525,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 191.69,
+      "end": 192.385,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 192.95000000000002,
+      "end": 194.165,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 195.1,
+      "end": 198.065,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 198.46,
+      "end": 199.195,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 199.29,
+      "end": 199.925,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 200.05,
+      "end": 200.735,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 201.42000000000002,
+      "end": 202.175,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 202.24,
+      "end": 203.775,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 204.03,
+      "end": 205.205,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 205.4,
+      "end": 207.875,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 208.53,
+      "end": 209.245,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 209.52,
+      "end": 212.075,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 212.14000000000001,
+      "end": 213.625,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 214.13,
+      "end": 216.995,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 217.28,
+      "end": 218.785,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 219.29,
+      "end": 220.855,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 221.20000000000002,
+      "end": 222.865,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 223.34,
+      "end": 225.415,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 225.65,
+      "end": 226.285,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 226.39000000000001,
+      "end": 228.465,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 229.06,
+      "end": 234.755,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 234.86,
+      "end": 235.665,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 235.94,
+      "end": 237.565,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 237.74,
+      "end": 240.585,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 240.69,
+      "end": 242.875,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 243.34,
+      "end": 246.155,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 246.21,
+      "end": 247.895,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 248.03,
+      "end": 249.155,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 249.27,
+      "end": 250.525,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 251.20000000000002,
+      "end": 254.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 254.85,
+      "end": 257.065,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 257.31,
+      "end": 258.665,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 259.02,
+      "end": 261.105,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 261.22999999999996,
+      "end": 262.675,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 263.12,
+      "end": 264.965,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 265.46,
+      "end": 268.355,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 268.46,
+      "end": 271.695,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 272.25,
+      "end": 276.725,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 276.88,
+      "end": 278.295,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 278.83,
+      "end": 280.145,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 280.34999999999997,
+      "end": 282.085,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 282.25,
+      "end": 284.625,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 284.84,
+      "end": 287.005,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 287.25,
+      "end": 290.245,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 290.32,
+      "end": 292.595,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 293.28999999999996,
+      "end": 296.995,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 297.27,
+      "end": 300.425,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 300.60999999999996,
+      "end": 303.075,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 303.44,
+      "end": 308.315,
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 308.315,
+      "end": 312.845,
+      "speaker": "Speaker 01"
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.96,
+      "end": 2.365,
+      "text": "you",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 3.46,
+      "end": 5.46,
+      "text": "مرحباً زميعاً أنا كرول",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 5.46,
+      "end": 7.46,
+      "text": "هاي Everybody I'm Kau",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 01"
+    },
+    {
+      "start": 13.290000000000001,
+      "end": 16.01,
+      "text": "Welcome to ArabicPod101.com",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 16.189999999999998,
+      "end": 18.155,
+      "text": "العربي في سلاس دقائق",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 18.439999999999998,
+      "end": 21.799999999999997,
+      "text": "The fastest, easiest and most fun way to learn Arabic.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 23.029999999999998,
+      "end": 26.975,
+      "text": "In the last lesson we learned the most common forms of greetings in Arabic.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 27.24,
+      "end": 28.345,
+      "text": "Do you remember them?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 28.79,
+      "end": 30.615,
+      "text": "We introduced Marhaban.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 30.709999999999997,
+      "end": 32.675,
+      "text": "السلام عليكم",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 32.92,
+      "end": 34.625,
+      "text": "as well as Shukran.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 34.839999999999996,
+      "end": 36.04,
+      "text": "and Ilani Karp.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 36.53,
+      "end": 39.57,
+      "text": "In this lesson, we're going to learn a very useful phrase.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 39.91,
+      "end": 41.225,
+      "text": "Do you speak English?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 41.809999999999995,
+      "end": 43.809999999999995,
+      "text": "If you find yourself in a situation",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 44.19,
+      "end": 46.105,
+      "text": "Where you need assistance in English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 46.19,
+      "end": 48.115,
+      "text": "This phrase can be a lifesaver.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 48.54,
+      "end": 53.845,
+      "text": "And because you're asking it in Arabic, you can be sure that everyone will understand what you're saying.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 54.01,
+      "end": 55.575,
+      "text": "Even if their answer is no.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 56.43,
+      "end": 58.325,
+      "text": "Are you ready? Then let's start!",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 58.66,
+      "end": 61.699999999999996,
+      "text": "Here's the basic way to ask if someone speaks English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 62.19,
+      "end": 64.19,
+      "text": "هل تتقل لمولئنجزية؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 64.43,
+      "end": 66.005,
+      "text": "se você está falando do meu email.",
+      "language": "pt",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "pt",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 66.27000000000001,
+      "end": 66.77000000000001,
+      "text": "And...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 67.09,
+      "end": 71.33,
+      "text": "Halta tata callamina al inglesia if you are talking to a female.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 71.98,
+      "end": 73.685,
+      "text": "هل تتقل لامو؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 73.75,
+      "end": 75.295,
+      "text": "الانجليزية",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 75.78,
+      "end": 78.685,
+      "text": "هل تتكلمينة الانجليزية؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 79.39,
+      "end": 80.875,
+      "text": "هل ينزل؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 81.33000000000001,
+      "end": 83.73000000000002,
+      "text": "You and Speak are merged in the same word.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 83.97,
+      "end": 85.145,
+      "text": "Takaatlah mu",
+      "language": "id",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "id",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 85.2,
+      "end": 85.92,
+      "text": "for mails.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 86.13000000000001,
+      "end": 87.845,
+      "text": "Enta a calla mina!",
+      "language": "it",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "it",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 87.96000000000001,
+      "end": 88.80000000000001,
+      "text": "for females.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 89.2,
+      "end": 91.395,
+      "text": "Inglisia, minas engolhas.",
+      "language": "pt",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "pt",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 91.45,
+      "end": 95.415,
+      "text": "This is an indirect way of asking someone to speak to you in English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 95.91000000000001,
+      "end": 100.545,
+      "text": "There are many ways of making it clear that you're asking the person to speak English to you.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 100.79,
+      "end": 101.735,
+      "text": "For example,",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 102.03,
+      "end": 104.91,
+      "text": "هل بإمكانك التكلم بالإنجليزية؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 105.26,
+      "end": 105.995,
+      "text": "means",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 106.32000000000001,
+      "end": 107.865,
+      "text": "Could you speak English?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 109.03,
+      "end": 111.19,
+      "text": "Halve M. Khanika means...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 111.34,
+      "end": 112.055,
+      "text": "Could you?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 112.35000000000001,
+      "end": 113.615,
+      "text": "Are you able to?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 113.68,
+      "end": 114.305,
+      "text": "or",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 114.43,
+      "end": 115.775,
+      "text": "Is it possible, too?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 116.0,
+      "end": 119.695,
+      "text": "and is referring to the ability of the person to speak English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 120.19000000000001,
+      "end": 124.765,
+      "text": "Again, if you're talking to a female, you should change the last accent of K.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 124.9,
+      "end": 125.645,
+      "text": "2K",
+      "language": "ko",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ko",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 126.13000000000001,
+      "end": 127.675,
+      "text": "So the question becomes",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 127.94,
+      "end": 130.94,
+      "text": "هل بمكانيكي التقللون بالإنجليزية؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 131.6,
+      "end": 133.365,
+      "text": "atacarlo mienz",
+      "language": "es",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "es",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 133.45000000000002,
+      "end": 134.255,
+      "text": "Speaking.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 134.53,
+      "end": 136.53,
+      "text": "And, Bill Englishia is...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 136.8,
+      "end": 137.52,
+      "text": "English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 138.36,
+      "end": 140.62,
+      "text": "To be more formal, we could add the word",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 140.8,
+      "end": 142.08,
+      "text": "Please do the request.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 142.45000000000002,
+      "end": 143.315,
+      "text": "to make it.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 143.56,
+      "end": 147.96,
+      "text": "هل بإمكانك التكلوم بالإنقليزية من خضلكة؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 148.72,
+      "end": 153.815,
+      "text": "In this case, the question cannot mean the person's ability to speak English anymore.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 154.08,
+      "end": 157.28,
+      "text": "because they are obviously asking them to speak English to you.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 157.46,
+      "end": 159.46,
+      "text": "Since an Arabic, the word please.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 159.76000000000002,
+      "end": 161.76000000000002,
+      "text": "Literally means from your favor.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 162.1,
+      "end": 165.29999999999998,
+      "text": "It should also be changed according to the person's gender.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 165.85,
+      "end": 167.705,
+      "text": "So, in case of a female.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 167.87,
+      "end": 171.015,
+      "text": "We should also change the car ending of please.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 171.54,
+      "end": 173.025,
+      "text": "Innen fordlikker.",
+      "language": "no",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "no",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 173.39000000000001,
+      "end": 173.89000000000001,
+      "text": "Chu!",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 174.13,
+      "end": 175.305,
+      "text": "من فضل كي",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 176.01000000000002,
+      "end": 177.355,
+      "text": "The question becomes",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 177.66,
+      "end": 182.375,
+      "text": "هل بمكانكي التقلل بالإنجليزية من فضلكي؟",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 183.29,
+      "end": 186.275,
+      "text": "The responses you'll receive could be one of these three.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 186.86,
+      "end": 187.605,
+      "text": "Nam",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 187.70000000000002,
+      "end": 188.34,
+      "text": "Yes.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 188.84,
+      "end": 189.795,
+      "text": "نعم",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 190.41,
+      "end": 191.525,
+      "text": "قليلاً",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 191.69,
+      "end": 192.32999999999998,
+      "text": "Eleto.",
+      "language": "es",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "es",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 192.95000000000002,
+      "end": 194.165,
+      "text": "คอลี แล้ว!",
+      "language": "th",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "th",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 195.1,
+      "end": 198.065,
+      "text": "There are a few ways of saying no in Arabic.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 198.46,
+      "end": 199.195,
+      "text": "Là !",
+      "language": "fr",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "fr",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 199.29,
+      "end": 199.925,
+      "text": "or",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 200.05,
+      "end": 200.735,
+      "text": "Kalla!",
+      "language": "sv",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "sv",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 201.42000000000002,
+      "end": 202.14000000000001,
+      "text": "No!",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 202.24,
+      "end": 203.76000000000002,
+      "text": "I don't speak English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 204.03,
+      "end": 205.19,
+      "text": "Is la?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 205.4,
+      "end": 207.875,
+      "text": "أنا لا أتقال لموة الإنجليزية",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 208.53,
+      "end": 209.245,
+      "text": "La !",
+      "language": "fr",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "fr",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 209.52,
+      "end": 212.075,
+      "text": "أنا لا أتكلم",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 212.14000000000001,
+      "end": 213.625,
+      "text": "الانجليزية",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 214.13,
+      "end": 216.93,
+      "text": "It is exactly the same structure as in English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 217.28,
+      "end": 218.76,
+      "text": "La is no.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 219.29,
+      "end": 220.81,
+      "text": "Anna is I.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 221.20000000000002,
+      "end": 222.865,
+      "text": "Là, minces donnent.",
+      "language": "fr",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "fr",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 223.34,
+      "end": 225.34,
+      "text": "أتكلم للموء بأسفك",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 225.65,
+      "end": 226.15,
+      "text": "And...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 226.39000000000001,
+      "end": 228.39000000000001,
+      "text": "El Inglisia is English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 229.06,
+      "end": 234.755,
+      "text": "Since this last one is a negative statement, we need to say la before the verb atakalamu.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 234.86,
+      "end": 235.66000000000003,
+      "text": "or speak.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 235.94,
+      "end": 237.54,
+      "text": "La literally means no.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 237.74,
+      "end": 240.54000000000002,
+      "text": "But when placed before a verb it negates this verb.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 240.69,
+      "end": 242.87,
+      "text": "Becoming don't or doesn't.",
+      "language": "pt",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "pt",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 243.34,
+      "end": 246.14000000000001,
+      "text": "نوطيس also that the verb ata kalamu",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 246.21,
+      "end": 247.81,
+      "text": "is slightly different then.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 248.03,
+      "end": 249.155,
+      "text": "Taka kal lalu.",
+      "language": "id",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "id",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 249.27,
+      "end": 250.525,
+      "text": "What's we learned before?",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 251.20000000000002,
+      "end": 254.675,
+      "text": "Remember, the verb change is depending on the pronoun used.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 254.85,
+      "end": 257.065,
+      "text": "We are not talking about Anna.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 257.31,
+      "end": 258.59,
+      "text": "Arabic for I.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 259.02,
+      "end": 261.02,
+      "text": "Thus, I do not speak is...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 261.22999999999996,
+      "end": 262.675,
+      "text": "أنا لا أتقال للم",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 263.12,
+      "end": 264.965,
+      "text": "Now it's time for Carol's tips!",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 265.46,
+      "end": 268.355,
+      "text": "For those of you who are not native English speakers,",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 268.46,
+      "end": 271.695,
+      "text": "You can obviously use this question with any language you need.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 272.25,
+      "end": 276.65,
+      "text": "Arab people study other languages at school, depending on the country they live in.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 276.88,
+      "end": 278.295,
+      "text": "So maybe you get lucky.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 278.83,
+      "end": 280.10999999999996,
+      "text": "Just substitute.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 280.34999999999997,
+      "end": 282.085,
+      "text": "I'm in Lisiya with...",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 282.25,
+      "end": 284.625,
+      "text": "Alfa Rancia for French.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 284.84,
+      "end": 286.84,
+      "text": "الإطالية for Italian",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 287.25,
+      "end": 289.57,
+      "text": "¿El España es para Spanish?",
+      "language": "es",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "es",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 289.57,
+      "end": 290.245,
+      "text": "¿O?",
+      "language": "es",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "es",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 290.32,
+      "end": 292.52,
+      "text": "al-Almania for German.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 293.28999999999996,
+      "end": 296.995,
+      "text": "In this lesson you learned how to ask if someone can speak English.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 297.27,
+      "end": 300.39,
+      "text": "In the next lesson, we'll learn how to say, excuse me.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 300.60999999999996,
+      "end": 303.00999999999993,
+      "text": "and other ways to apologize in Arabic.",
+      "language": "en",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "en",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 303.44,
+      "end": 306.84,
+      "text": "أسيء في the next العربية في سلاسي دقاء كلسن",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    },
+    {
+      "start": 306.84,
+      "end": 308.14,
+      "text": "إلى الليكاء",
+      "language": "ar",
+      "timestamp_resolution": "asr_segment",
+      "source_language": "ar",
+      "task": "transcribe",
+      "speaker": "Speaker 02"
+    }
+  ],
+  "energy_threshold": 0.004537421869339993,
+  "speech_seconds": 269.28999999999996
+}

@@ -1,0 +1,6 @@
+# Preserve submission bytes across checkouts, including hashed dataset manifests.
+* -text whitespace=cr-at-eol
+*.wav binary
+*.safetensors binary
+*.pdf binary
+*.png binary
